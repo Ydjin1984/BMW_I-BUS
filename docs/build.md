@@ -118,20 +118,44 @@ export ANDROID_HOME=~/Android/Sdk ANDROID_NDK_HOME=~/Android/Sdk/ndk/26.3.115792
 `cargo-apk` подписывает release только ключом из окружения:
 
 ```text
-CARGO_APK_RELEASE_KEYSTORE=E:\i-bus\dist\android\ibus-release.jks
+CARGO_APK_RELEASE_KEYSTORE=E:\i-bus\android\ibus-release.jks
 CARGO_APK_RELEASE_KEYSTORE_PASSWORD=ibusrelease
 ```
 
-Ключ создаётся скриптом сборки при первом запуске (`keytool -genkeypair`,
-10 000 дней, RSA 2048) и лежит в `dist/` — **не в репозитории**. Для публикации
-в магазине замените его своим и храните пароль вне репозитория.
+Ключ лежит в репозитории (`android/ibus-release.jks`, PKCS12, RSA 2048, алиас
+`ibus`) **намеренно**: обновление APK ставится поверх старой версии только при
+совпадающей подписи, а в Google Play приложение не публикуется. Для публикации
+в магазине замените ключ своим и храните пароль вне репозитория.
+
+## Установщики
+
+| Платформа | Чем собирается | Результат |
+|---|---|---|
+| Windows | `installer/windows/ibus-re.iss` (Inno Setup 6, `ISCC.exe`) | `dist/installers/I-BUS-RE-Setup-<версия>-x64.exe` |
+| Linux | `installer/linux/build-packages.sh` (`dpkg-deb` + `appimagetool`) | `.deb` и `.AppImage` |
+| Android | `scripts/build-android.ps1` / `.sh` (`cargo apk`) | `dist/android/ibus-re.apk` |
+
+Иконки и логотип для всех трёх платформ собираются из двух исходников
+дизайнера (`assets/src/`) одной командой:
+
+```bash
+python tools/make-assets.py
+```
+
+Она пишет `assets/windows/ibus-app.ico` (16…256), PNG для Linux,
+`mipmap-*` для Android, копию `.ico` рядом с `.rc` для `rc.exe` и
+`rust/crates/ibus-app/assets/logo.png` — логотип без фона для экрана запуска.
+Иконка EXE и версия файла вшиваются ресурсами (`rust/crates/ibus-app/win/ibus-app.rc`
+через `build.rs`, вызывается только при цели `*-windows-*`).
 
 ## CI
 
-`.github/workflows/build.yml`:
+`.github/workflows/build.yml` — три параллельные сборки и релиз:
 
-* `build` — матрица Windows + Ubuntu: тесты ядра, релизная сборка, артефакты;
-* `android` — установка SDK/NDK 26.1, `cargo-apk`, сборка APK, артефакт.
+* `windows` — тесты, `cargo build`, портативный ZIP, Inno Setup → установщик;
+* `linux` — тесты, сборка, `.deb` + AppImage;
+* `android` — SDK/NDK 26.3, `cargo-apk`, подписанный APK с иконкой;
+* `release` — на тег `v*` или ручной запуск с тегом прикрепляет все файлы к релизу.
 
 ## Тесты
 
