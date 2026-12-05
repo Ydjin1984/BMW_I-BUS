@@ -1,0 +1,27 @@
+package c.b.a.b.m;
+
+import android.graphics.Matrix;
+import android.util.Property;
+import android.widget.ImageView;
+
+/* JADX INFO: compiled from: ImageMatrixProperty.java */
+/* JADX INFO: loaded from: classes.dex */
+public class f extends Property<ImageView, Matrix> {
+    private final Matrix f4104a;
+
+    public f() {
+        super(Matrix.class, "imageMatrixProperty");
+        this.f4104a = new Matrix();
+    }
+
+    @Override // android.util.Property
+    public Matrix get(ImageView imageView) {
+        this.f4104a.set(imageView.getImageMatrix());
+        return this.f4104a;
+    }
+
+    @Override // android.util.Property
+    public void set(ImageView imageView, Matrix matrix) {
+        imageView.setImageMatrix(matrix);
+    }
+}

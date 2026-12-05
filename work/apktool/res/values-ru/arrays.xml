@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="MaximumTorque">
+        <item>165</item>
+        <item>180</item>
+        <item>175</item>
+        <item>200</item>
+        <item>190</item>
+        <item>245</item>
+        <item>280</item>
+        <item>210</item>
+        <item>245</item>
+        <item>300</item>
+        <item>360</item>
+        <item>320</item>
+        <item>345</item>
+        <item>420</item>
+        <item>440</item>
+        <item>480</item>
+        <item>500</item>
+        <item>280</item>
+        <item>230</item>
+        <item>280</item>
+        <item>350</item>
+        <item>390</item>
+        <item>410</item>
+        <item>410</item>
+        <item>560</item>
+    </string-array>
+    <string-array name="PowerEngineSpeed">
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>5900</item>
+        <item>5600</item>
+        <item>5600</item>
+        <item>6200</item>
+        <item>6100</item>
+        <item>6800</item>
+        <item>8000</item>
+        <item>5800</item>
+        <item>6000</item>
+        <item>5800</item>
+        <item>5600</item>
+        <item>5800</item>
+        <item>6600</item>
+        <item>4100</item>
+        <item>4900</item>
+        <item>4700</item>
+        <item>4150</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>2000</item>
+    </string-array>
+    <string-array name="WB_array">
+        <item>Одиночное мигание</item>
+        <item>Двойное мигание</item>
+    </string-array>
+    <string-array name="ZFactor1">
+        <item>0.74</item>
+        <item>0.74</item>
+        <item>0.76</item>
+        <item>0.84</item>
+        <item>0.95</item>
+        <item>0.9</item>
+        <item>0.89</item>
+        <item>0.95</item>
+        <item>0.93</item>
+        <item>0.93</item>
+        <item>0.89</item>
+        <item>0.9</item>
+        <item>0.86</item>
+        <item>0.84</item>
+        <item>0.85</item>
+        <item>0.89</item>
+        <item>0.85</item>
+        <item>0.85</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.83</item>
+        <item>0.83</item>
+        <item>0.88</item>
+        <item>0.8</item>
+    </string-array>
+    <string-array name="ZFactor2">
+        <item>0.75</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.65</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.65</item>
+        <item>0.69</item>
+        <item>0.85</item>
+        <item>0.7</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.72</item>
+        <item>0.78</item>
+        <item>0.5</item>
+        <item>0.43</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.48</item>
+        <item>0.4</item>
+    </string-array>
+    <string-array name="coming_home_lights_array">
+        <item>Выбрать</item>
+        <item>Головной свет</item>
+        <item>Задний свет</item>
+        <item>Освещение салона</item>
+        <item>ПТФ</item>
+        <item>Дальний свет</item>
+        <item>Ближний свет</item>
+        <item>Стоп-сигнал</item>
+        <item>Освещение номерного знака</item>
+        <item>Задний ход</item>
+        <item>Задние ПТФ</item>
+    </string-array>
+    <string-array name="coming_home_time_array">
+        <item>0с</item>
+        <item>30с</item>
+        <item>60с</item>
+        <item>90с</item>
+        <item>120с</item>
+        <item>150с</item>
+    </string-array>
+    <array name="empty_array" />
+    <string-array name="light_array">
+        <item>Выбрать свет</item>
+        <item>Сигнал переднего левого поворота</item>
+        <item>Сигнал переднего правого поворота</item>
+        <item>Сигнал заднего левого поворота</item>
+        <item>Сигнал заднего правого поворота</item>
+        <item>Габаритные огни спереди слева</item>
+        <item>Габаритные огни спереди справа</item>
+        <item>Габаритный фонарь сзади слева</item>
+        <item>Габаритный фонарь сзади справа</item>
+        <item>Дальний слева</item>
+        <item>Дальний справа</item>
+        <item>Ближний свет слева</item>
+        <item>Ближний свет справа</item>
+        <item>ПТФ слева</item>
+        <item>ПТФ справа</item>
+        <item>Задний противотуманный фонарь слева</item>
+        <item>Задний противотуманный фонарь справа</item>
+        <item>Тормозной фонарь слева</item>
+        <item>Тормозной фонарь справа</item>
+        <item>Третий стоп-сигнал</item>
+        <item>Задний свет слева</item>
+        <item>Задний свет справа</item>
+        <item>Подсветка номера</item>
+        <item>Подсветка салона</item>
+    </string-array>
+    <string-array name="listentries_Close">
+        <item>Отключен</item>
+        <item>15км/ч</item>
+        <item>20км/ч</item>
+        <item>25км/ч</item>
+        <item>30км/ч</item>
+    </string-array>
+    <string-array name="listentries_Close_mph">
+        <item>Отключено</item>
+        <item>10 миль/ч</item>
+        <item>15 миль/ч</item>
+        <item>20 миль/ч</item>
+        <item>25 миль/ч</item>
+    </string-array>
+    <string-array name="listentries_DRL">
+        <item>Головной свет</item>
+        <item>ПТФ</item>
+        <item>Задний свет</item>
+        <item>Дальний свет</item>
+    </string-array>
+    <string-array name="listentries_EngineType">
+        <item>M43B16</item>
+        <item>M43B18</item>
+        <item>N42B18</item>
+        <item>N42B20</item>
+        <item>M52B20</item>
+        <item>M52B25</item>
+        <item>M25B28</item>
+        <item>M54B22</item>
+        <item>M54B25</item>
+        <item>M54B30</item>
+        <item>S54B32</item>
+        <item>M62B35</item>
+        <item>M62B35TU</item>
+        <item>M62B44</item>
+        <item>M62B44TU</item>
+        <item>M62B46</item>
+        <item>S62B50</item>
+        <item>M47D20</item>
+        <item>M51D25</item>
+        <item>M51D25TU</item>
+        <item>M57D30 VFL</item>
+        <item>M57D30 FL</item>
+        <item>M57D30 E39</item>
+        <item>M57D30 E46</item>
+        <item>M67D39</item>
+    </string-array>
+    <string-array name="listentries_GPS">
+        <item>Адрес</item>
+        <item>Высота</item>
+        <item>Скорость</item>
+        <item>Компасс</item>
+    </string-array>
+    <string-array name="listentries_PDC">
+        <item>BMW E38 Saloon</item>
+        <item>BMW E39 Saloon</item>
+        <item>BMW E39 Touring</item>
+        <item>BMW E46 Compact</item>
+        <item>BMW E46 Cabriolet</item>
+        <item>BMW E46 Coupé</item>
+        <item>BMW E46 Saloon</item>
+        <item>BMW E46 Touring</item>
+        <item>BMW E53 X5</item>
+        <item>BMW E83 X3</item>
+        <item>BMW E85 Z4 Roadster</item>
+        <item>BMW E86 Z4 Coupé</item>
+        <item>Range Rover L322</item>
+    </string-array>
+    <string-array name="listentries_bc">
+        <item>BC High(большой БК)</item>
+        <item>BC High(большой БК) wide</item>
+        <item>BC Low(маленький БК)</item>
+        <item>Old BC high design</item>
+        <item>Old BC low design</item>
+        <item>Splitscreen</item>
+    </string-array>
+    <string-array name="listentries_comfort">
+        <item>Выключен</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="listentries_cornerl">
+        <item>Отключен</item>
+        <item>до 40км/ч</item>
+        <item>до 60км/ч</item>
+        <item>до 80км/ч</item>
+        <item>Всегда активен</item>
+    </string-array>
+    <string-array name="listentries_cornerl_mph">
+        <item>Отключено</item>
+        <item>До 30 миль/ч</item>
+        <item>До 50 миль/ч</item>
+        <item>До 80 миль/ч</item>
+        <item>Всегда Активно</item>
+    </string-array>
+    <string-array name="listentries_drlstart">
+        <item>Положение ключа 1</item>
+        <item>Положение ключа 2 (зажигание включено)</item>
+    </string-array>
+    <string-array name="listentries_flowcontrol">
+        <item>disabled</item>
+        <item>CTS</item>
+    </string-array>
+    <string-array name="listentries_fontsize">
+        <item>Очень маленький</item>
+        <item>Маленький</item>
+        <item>Средний</item>
+        <item>Большой</item>
+        <item>Очень большой</item>
+    </string-array>
+    <string-array name="listentries_fuelOpTemp">
+        <item>Бензин</item>
+        <item>Дизель</item>
+        <item>Газ</item>
+    </string-array>
+    <string-array name="listentries_gong">
+        <item>Только текст</item>
+        <item>Гонг и текст</item>
+        <item>Стрелки и текст</item>
+        <item>Мигающие стрелки и текст</item>
+        <item>Гонг, стрелки и текст</item>
+    </string-array>
+    <string-array name="listentries_ikescreen">
+        <item>Не показывать</item>
+        <item>Скорость</item>
+        <item>Температура охлождающей жидкости</item>
+        <item>Температура масла</item>
+        <item>Напряжение АКБ</item>
+    </string-array>
+    <string-array name="listentries_memo_cominghome">
+        <item>Память 2</item>
+        <item>Память 3</item>
+        <item>Память 4</item>
+        <item>Память 5</item>
+        <item>Память 6</item>
+    </string-array>
+    <string-array name="listentries_oil">
+        <item>Не показывать</item>
+        <item>LCM 2/3</item>
+        <item>LCM 4</item>
+        <item>eKombi</item>
+        <item>Deep OBD</item>
+    </string-array>
+    <string-array name="listentries_oilAmountOpTemp">
+        <item>Fewer than 5 L</item>
+        <item>More than 5 L</item>
+        <item>More than 7 L</item>
+    </string-array>
+    <string-array name="listentries_oilVisOpTemp">
+        <item>0W30</item>
+        <item>5W30</item>
+        <item>0W40</item>
+        <item>5W40</item>
+        <item>10WX</item>
+    </string-array>
+    <string-array name="listentries_prog">
+        <item>Время</item>
+        <item>Дата</item>
+        <item>Расход 1</item>
+        <item>Расход 2</item>
+        <item>Запас хода</item>
+        <item>Расстояние</item>
+        <item>Вр.прибытия</item>
+        <item>Лимит</item>
+        <item>Ср.скорость</item>
+        <item>Вр.стоянки</item>
+        <item>Таймер 1</item>
+        <item>Таймер 2</item>
+    </string-array>
+    <string-array name="listentries_texttime">
+        <item>0с</item>
+        <item>3с</item>
+        <item>5с</item>
+        <item>7с</item>
+        <item>9с</item>
+    </string-array>
+    <string-array name="listentries_theme">
+        <item>Тёмная</item>
+        <item>Светлая</item>
+        <item>Белая</item>
+        <item>Красная</item>
+        <item>Синяя</item>
+        <item>Зелёная</item>
+        <item>Желтый</item>
+    </string-array>
+    <string-array name="listentries_unit_consumption">
+        <item>л/100</item>
+        <item>MPG</item>
+        <item>км/л</item>
+    </string-array>
+    <string-array name="listentries_unit_distance">
+        <item>мили</item>
+        <item>км</item>
+    </string-array>
+    <string-array name="listentries_unit_speed">
+        <item>км/ч</item>
+        <item>mph</item>
+    </string-array>
+    <string-array name="listentries_unit_temperatur">
+        <item>°C</item>
+        <item>°F</item>
+    </string-array>
+    <string-array name="listentries_unit_time">
+        <item>24h</item>
+        <item>12h</item>
+    </string-array>
+    <string-array name="us_sidemark_array">
+        <item>Не активно</item>
+        <item>Активно</item>
+    </string-array>
+</resources>

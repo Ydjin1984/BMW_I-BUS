@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/low_beam_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/low_beam_left" />
+    <ImageView android:id="@id/low_beam_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/low_beam_right" />
+    <ImageView android:id="@id/park_front_left" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/front_park_lights_left" />
+    <ImageView android:id="@id/park_front_right" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/front_park_lights_right" />
+    <ImageView android:id="@id/fog_front_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/front_fog_lights_left" />
+    <ImageView android:id="@id/fog_front_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/front_fog_lights_right" />
+    <ImageView android:id="@id/high_beam_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/high_beam_left" />
+    <ImageView android:id="@id/high_beam_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/high_beam_right" />
+</RelativeLayout>

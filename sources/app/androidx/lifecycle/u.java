@@ -1,0 +1,53 @@
+package androidx.lifecycle;
+
+import java.io.Closeable;
+import java.io.IOException;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
+/* JADX INFO: compiled from: ViewModel.java */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class u {
+    private final Map<String, Object> f1776a = new HashMap();
+    private volatile boolean f1777b = false;
+
+    private static void b(Object obj) {
+        if (obj instanceof Closeable) {
+            try {
+                ((Closeable) obj).close();
+            } catch (IOException e2) {
+                throw new RuntimeException(e2);
+            }
+        }
+    }
+
+    final void a() {
+        this.f1777b = true;
+        Map<String, Object> map = this.f1776a;
+        if (map != null) {
+            synchronized (map) {
+                Iterator<Object> it = this.f1776a.values().iterator();
+                while (it.hasNext()) {
+                    b(it.next());
+                }
+            }
+        }
+        d();
+    }
+
+    <T> T c(String str) {
+        T t;
+        Map<String, Object> map = this.f1776a;
+        if (map == null) {
+            return null;
+        }
+        synchronized (map) {
+            t = (T) this.f1776a.get(str);
+        }
+        return t;
+    }
+
+    protected void d() {
+    }
+}

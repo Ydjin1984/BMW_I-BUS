@@ -1,0 +1,693 @@
+f5751a	17	Innenraumtemperaturfuehler	6
+f5751a	18	Aussentemperatur	6
+f5751a	19	Verdampferfuehler	6
+f5751a	20	Waermetauscherfuehler	6
+f5751a	33	Solarsensor links	6
+f5751a	34	Solarsensor rechts	6
+f5751a	49	Temperatur-Mischklappenmotor oder Potentiometer links	6
+f5751a	50	Temperatur-Mischklappenmotor oder Potentiometer rechts	6
+f5751a	51	Luftverteilungsklappenmotor oder Potentiometer	6
+f5751a	255	unbekannter Fehlerort	6
+f5752b	0	Belueftungsklappenmotor links IHKA	7
+f5752b	1	Belueftungsklappenmotor rechts IHKA	7
+f5752b	2	Umluftklappenmotor IHKA	7
+f5752b	3	Entfrostungsklappenmotor IHKA	7
+f5752b	4	Fussraumklappenmotor links IHKA	7
+f5752b	5	Fussraumklappenmotor rechts IHKA	7
+f5752b	6	Schichtungsklappenmotor links IHKA	7
+f5752b	7	Schichtungsklappenmotor rechts IHKA	7
+f5752b	8	Fondraumklappenmotor IHKA	7
+f5752b	9	frei 0x09	7
+f5752b	10	Frischluftklappenmotor IHKA	7
+f5752b	11	Frischluftklappenmotor	7
+f5752b	12	Zentralantrieb	7
+f5752b	13	Geblaesepotentiometer links IHKA	7
+f5752b	14	Geblaesepotentiometer rechts IHKA	7
+f5752b	15	AUC Sensor	7
+f5752b	16	Waermetauscherfuehler links	7
+f5752b	17	Waermetauscherfuehler rechts	7
+f5752b	18	Verdampferfuehler	7
+f5752b	19	Innenraumtemperaturfuehler	7
+f5752b	20	Geblaesepotentiometer	7
+f5752b	21	Klemme 30	7
+f5752b	22	Potentiometer Luftverteilung	7
+f5752b	23	Innenfuehlergeblaese	7
+f5752b	24	frei 0x018	7
+f5752b	25	AUC Heizung	7
+f5752b	26	DME-KO	7
+f5752b	27	DME-AC	7
+f5752b	28	frei 0x1C	7
+f5752b	29	Fondraumschalter	7
+f5752b	30	frei 0x1E	7
+f5752b	31	frei 0x1F	7
+f5752b	32	Belueftungstemperaturfuehler links IHKA	7
+f5752b	33	Belueftungstemperaturfuehler rechts IHKA	7
+f5752b	34	Schichtungspotentiometer vorne IHKA	7
+f5752b	35	Schichtungspotentiometer hinten IHKA	7
+f5752b	36	LED Heckscheibenheizung	7
+f5752b	37	LED Klima	7
+f5752b	38	LED Umluft	7
+f5752b	39	frei 0x27	7
+f5752b	40	AUC Heizung	7
+f5752b	41	Relais Zusatzluefter	7
+f5752b	42	Relais Frontscheibenheizung	7
+f5752b	43	Relais Heckscheibenheizung	7
+f5752b	44	Magnetkupplung Klimakompressor	7
+f5752b	45	Zusatzwasserpumpe	7
+f5752b	46	Wasserventil links	7
+f5752b	47	Wasserventil rechts	7
+f5752b	48	Standheizung Sperrventil	7
+f5752b	49	Standheizung Weckleitung	7
+f5752b	50	Stellgroesse Y links	7
+f5752b	51	Stellgroesse Y rechts	7
+f5752b	52	Waermetauschersolltemperatur links	7
+f5752b	53	Waermetauschersolltemperatur rechts	7
+f5752b	54	Aussentemperatur	7
+f5752b	55	Fahrzeuggeschwindigkeit	7
+f5752b	56	Kuehlwassertemperatur	7
+f5752b	57	Motordrehzahl	7
+f5752b	58	Klemme 58 g	7
+f5752b	59	Motorhaube offen	7
+f5752b	60	Rueckwaertsgang eingelegt	7
+f5752b	61	Motor laeuft	7
+f5752b	62	Standlueftung ein/aus	7
+f5752b	63	Standheizung ein/aus	7
+f5752b	64	AUC Sensor	7
+f5752b	65	Eichschalter	7
+f5752b	66	Geblaesesteuerspannung	7
+f5752b	255	unbekannter Fehlerort	7
+f5753c	0	Belueftungsklappenmotor links	8
+f5753c	1	Belueftungsklappenmotor rechts	8
+f5753c	2	Umluftklappenmotor	8
+f5753c	3	Entfrostungsklappenmotor	8
+f5753c	4	Fussraumklappenmotor links	8
+f5753c	5	Fussraumklappenmotor rechts	8
+f5753c	6	Schichtungsklappenmotor links	8
+f5753c	7	Schichtungsklappenmotor rechts	8
+f5753c	8	Fondraumklappenmotor	8
+f5753c	9	frei 0x09	8
+f5753c	10	Frischluftklappenmotor	8
+f5753c	11	Frischluftklappenmotor IHKR	8
+f5753c	12	Zentralantrieb IHKR	8
+f5753c	13	Geblaesepotentiometer links	8
+f5753c	14	Geblaesepotentiometer rechts	8
+f5753c	15	AUC Sensor	8
+f5753c	16	Waermetauscherfuehler links	8
+f5753c	17	Waermetauscherfuehler rechts	8
+f5753c	18	Verdampferfuehler	8
+f5753c	19	Innenraumtemperaturfuehler	8
+f5753c	20	Geblaesepotentiometer IHKR	8
+f5753c	21	Klemme 30	8
+f5753c	22	Potentiometer Luftverteilung IHKR	8
+f5753c	23	Innenfuehlergeblaese	8
+f5753c	24	frei 0x18	8
+f5753c	25	AUC Heizung	8
+f5753c	26	DME-KO	8
+f5753c	27	DME-AC	8
+f5753c	28	frei 0x1C	8
+f5753c	29	Fondraumschalter	8
+f5753c	30	frei 0x1E	8
+f5753c	31	frei 0x1F	8
+f5753c	32	Belueftungstemperaturfuehler links	8
+f5753c	33	Belueftungstemperaturfuehler rechts	8
+f5753c	34	Schichtungspotentiometer vorne	8
+f5753c	35	Schichtungspotentiometer hinten	8
+f5753c	36	LED Heckscheibenheizung IHKR	8
+f5753c	37	LED Klima IHKR	8
+f5753c	38	LED Umluft IHKR	8
+f5753c	39	frei 0x27	8
+f5753c	40	AUC Heizung	8
+f5753c	41	Relais Zusatzluefter	8
+f5753c	42	Relais Frontscheibenheizung	8
+f5753c	43	Relais Heckscheibenheizung	8
+f5753c	44	Magnetkupplung Klimakompressor	8
+f5753c	45	Zusatzwasserpumpe	8
+f5753c	46	Wasserventil links	8
+f5753c	47	Wasserventil rechts	8
+f5753c	48	Standheizung Sperrventil	8
+f5753c	49	Standheizung Weckleitung	8
+f5753c	50	Stellgroesse Y links	8
+f5753c	51	Stellgroesse Y rechts	8
+f5753c	52	Waermetauschersolltemperatur links	8
+f5753c	53	Waermetauschersolltemperatur rechts	8
+f5753c	54	Aussentemperatur	8
+f5753c	55	Fahrzeuggeschwindigkeit	8
+f5753c	56	Kuehlwassertemperatur	8
+f5753c	57	Motordrehzahl	8
+f5753c	58	Klemme 58 g	8
+f5753c	59	Motorhaube offen	8
+f5753c	60	Rueckwaertsgang eingelegt	8
+f5753c	61	Motor laeuft	8
+f5753c	62	Standlueftung ein/aus	8
+f5753c	63	Standheizung ein/aus	8
+f5753c	64	AUC Sensor	8
+f5753c	65	Eichschalter IHKR	8
+f5753c	66	Geblaesesteuerspannung	8
+f5753c	255	unbekannter Fehlerort	8
+f5754d	0	Belueftungsklappenmotor links	9
+f5754d	1	Belueftungsklappenmotor rechts	9
+f5754d	2	Umluftklappenmotor	9
+f5754d	3	Entfrostungsklappenmotor	9
+f5754d	4	Fussraumklappenmotor links	9
+f5754d	5	Fussraumklappenmotor rechts	9
+f5754d	6	Schichtungsklappenmotor links	9
+f5754d	7	Schichtungsklappenmotor rechts	9
+f5754d	8	Fondraumklappenmotor	9
+f5754d	9	frei 0x09	9
+f5754d	10	Frischluftklappenmotor	9
+f5754d	11	frei 0x0B	9
+f5754d	12	Innenraumtemperaturfuehler	9
+f5754d	13	Verdampferfuehler	9
+f5754d	14	Waermetauscherfuehler rechts	9
+f5754d	15	Waermetauscherfuehler links	9
+f5754d	16	frei 0x10	9
+f5754d	17	frei 0x11	9
+f5754d	18	frei 0x12	9
+f5754d	19	frei 0x13	9
+f5754d	20	Schichtungspotentiometer hinten	9
+f5754d	21	Schichtungspotentiometer vorne	9
+f5754d	22	Belueftungstemperaturfuehler rechts	9
+f5754d	23	Belueftungstemperaturfuehler links	9
+f5754d	24	frei 0x18	9
+f5754d	25	frei 0x19	9
+f5754d	26	frei 0x1A	9
+f5754d	27	frei 0x1B	9
+f5754d	28	frei 0x1C	9
+f5754d	29	frei 0x1D	9
+f5754d	30	frei 0x1E	9
+f5754d	31	frei 0x1F	9
+f5754d	32	frei 0x20	9
+f5754d	33	frei 0x21	9
+f5754d	34	frei 0x22	9
+f5754d	35	frei 0x23	9
+f5754d	36	frei 0x24	9
+f5754d	37	frei 0x25	9
+f5754d	38	frei 0x26	9
+f5754d	39	frei 0x27	9
+f5754d	40	frei 0x28	9
+f5754d	41	Relais Zusatzluefter	9
+f5754d	42	Relais Frontscheibenheizung	9
+f5754d	43	Relais Heckscheibenheizung	9
+f5754d	44	Magnetkupplung Klimakompressor	9
+f5754d	45	Zusatzwasserpumpe	9
+f5754d	46	Wasserventil links	9
+f5754d	47	Wasserventil rechts	9
+f5754d	48	Standheizung Sperrventil	9
+f5754d	49	frei 0x31	9
+f5754d	50	frei 0x32	9
+f5754d	51	frei 0x33	9
+f5754d	52	frei 0x34	9
+f5754d	53	frei 0x35	9
+f5754d	54	frei 0x36	9
+f5754d	55	frei 0x37	9
+f5754d	56	frei 0x38	9
+f5754d	57	frei 0x39	9
+f5754d	58	frei 0x3A	9
+f5754d	59	frei 0x3B	9
+f5754d	60	frei 0x3C	9
+f5754d	61	frei 0x3D	9
+f5754d	62	frei 0x3E	9
+f5754d	63	frei 0x3F	9
+f5754d	64	AUC Sensor	9
+f5754d	65	frei 0x41	9
+f5754d	66	Geblaesesteuerspannung	9
+f5754d	67	frei 0x43	9
+f5754d	68	frei 0x44	9
+f5754d	69	frei 0x45	9
+f5754d	255	unbekannter Fehlerort	9
+f5755e	0	Belueftungsklappenmotor links	10
+f5755e	1	Belueftungsklappenmotor rechts	10
+f5755e	2	Umluftklappenmotor	10
+f5755e	3	Entfrostungsklappenmotor	10
+f5755e	4	Fussraumklappenmotor links	10
+f5755e	5	Fussraumklappenmotor rechts	10
+f5755e	6	Schichtungsklappenmotor links	10
+f5755e	7	Schichtungsklappenmotor rechts	10
+f5755e	8	Fondraumklappenmotor	10
+f5755e	9	frei 0x09	10
+f5755e	10	Frischluftklappenmotor	10
+f5755e	11	frei 0x0B	10
+f5755e	12	Innenraumtemperaturfuehler	10
+f5755e	13	Verdampferfuehler	10
+f5755e	14	Waermetauscherfuehler rechts	10
+f5755e	15	Waermetauscherfuehler links	10
+f5755e	16	frei 0x10	10
+f5755e	17	Drucksensor	10
+f5755e	18	frei 0x12	10
+f5755e	19	Solarsensor rechts	10
+f5755e	20	Schichtungspotentiometer hinten	10
+f5755e	21	Schichtungspotentiometer vorne	10
+f5755e	22	Belueftungstemperaturfuehler rechts	10
+f5755e	23	Belueftungstemperaturfuehler links	10
+f5755e	24	frei 0x18	10
+f5755e	25	frei 0x19	10
+f5755e	26	frei 0x1A	10
+f5755e	27	Solarsensor links	10
+f5755e	28	frei 0x1C	10
+f5755e	29	frei 0x1D	10
+f5755e	30	frei 0x1E	10
+f5755e	31	frei 0x1F	10
+f5755e	32	Zuheizer	10
+f5755e	33	Standheizung Unterspannung	10
+f5755e	34	Standheizung Stoerung	10
+f5755e	35	frei 0x23	10
+f5755e	36	frei 0x24	10
+f5755e	37	frei 0x25	10
+f5755e	38	frei 0x26	10
+f5755e	39	frei 0x27	10
+f5755e	40	frei 0x28	10
+f5755e	41	Relais Zusatzluefter	10
+f5755e	42	Relais Frontscheibenheizung	10
+f5755e	43	Relais Heckscheibenheizung	10
+f5755e	44	Magnetkupplung Klimakompressor	10
+f5755e	45	Zusatzwasserpumpe	10
+f5755e	46	Wasserventil links	10
+f5755e	47	Wasserventil rechts	10
+f5755e	48	Standheizung Sperrventil	10
+f5755e	49	frei 0x31	10
+f5755e	50	frei 0x32	10
+f5755e	51	frei 0x33	10
+f5755e	52	frei 0x34	10
+f5755e	53	frei 0x35	10
+f5755e	54	frei 0x36	10
+f5755e	55	frei 0x37	10
+f5755e	56	frei 0x38	10
+f5755e	57	frei 0x39	10
+f5755e	58	frei 0x3A	10
+f5755e	59	frei 0x3B	10
+f5755e	60	frei 0x3C	10
+f5755e	61	frei 0x3D	10
+f5755e	62	frei 0x3E	10
+f5755e	63	frei 0x3F	10
+f5755e	64	AUC Sensor	10
+f5755e	65	frei 0x41	10
+f5755e	66	Geblaesesteuerspannung	10
+f5755e	67	frei 0x43	10
+f5755e	68	frei 0x44	10
+f5755e	69	frei 0x45	10
+f5755e	255	unbekannter Fehlerort	10
+f5756f	0	Belueftungsklappenmotor	11
+f5756f	1	Umluftklappenmotor	11
+f5756f	2	Fussraumklappenmotor	11
+f5756f	3	Entfrostungsklappenmotor	11
+f5756f	4	Fondraumklappenmotor	11
+f5756f	5	Frischluftklappenmotor	11
+f5756f	6	Latentwaermespeicher Temperaturfuehler	11
+f5756f	7	Waermetauscherfuehler links	11
+f5756f	8	Waermetauscherfuehler rechts	11
+f5756f	9	Verdampferfuehler	11
+f5756f	10	AUC Sensor	11
+f5756f	11	Klemme 30	11
+f5756f	12	frei 0x0C	11
+f5756f	13	Innenraumtemperaturfuehler	11
+f5756f	14	AUC Heizung	11
+f5756f	15	Relais Zusatzluefter	11
+f5756f	16	Relais Spritzduesenheizung	11
+f5756f	17	Relais Heckscheibenheizung	11
+f5756f	18	Magnetkupplung Klimakompressor	11
+f5756f	19	DME-KO	11
+f5756f	20	DME-AC	11
+f5756f	21	Zusatzwasserpumpe	11
+f5756f	22	Wasserventil links	11
+f5756f	23	Wasserventil rechts	11
+f5756f	24	Standheizung Sperrventil, Latentwaermespeicher Umschaltventil	11
+f5756f	25	Standheizung Weckleitung	11
+f5756f	26	Geblaesesteuerspannung	11
+f5756f	27	Stellgroesse Y links	11
+f5756f	28	Stellgroesse Y rechts	11
+f5756f	29	Waermetauschersolltemperatur links	11
+f5756f	30	Waermetauschersolltemperatur rechts	11
+f5756f	31	Aussentemperatur	11
+f5756f	32	Fahrzeuggeschwindigkeit	11
+f5756f	33	Kuehlwassertemperatur	11
+f5756f	34	Motordrehzahl	11
+f5756f	35	Klemme 58g	11
+f5756f	36	LCD Hinterleuchtung	11
+f5756f	37	Latentwaermespeicher Absperrventil	11
+f5756f	38	Motor laeuft	11
+f5756f	39	Standlueftung ein/aus	11
+f5756f	39	Standheizung ein/aus	11
+f5756f	41	Zuheizer	11
+f5756f	42	Innenfuehlergeblaese	11
+f5756f	43	Versorgungsspannung Fondraumpotentiometer	11
+f5756f	44	frei 0x2C	11
+f5756f	45	Fondraumpotentiometer	11
+f5756f	46	Drucksensor	11
+f5756f	47	unbekannter Fehlerort	11
+f5757g	0	Belueftungsklappenmotor	12
+f5757g	1	Staudruckklappenmotor	12
+f5757g	2	Fussraumklappenmotor	12
+f5757g	3	Entfrostungsklappenmotor	12
+f5757g	4	Fondraumklappenmotor	12
+f5757g	5	Frischluft/Umluftklappenmotor	12
+f5757g	6	Reserve-Motor	12
+f5757g	7	Geblaesesteuerspannung	12
+f5757g	8	Innenraumtemperaturfuehler im Bedienteil	12
+f5757g	9	Phototransistor im Bedienteil	12
+f5757g	10	AUC Sensor	12
+f5757g	11	Waermetauscherfuehler rechts	12
+f5757g	12	Latentwaermespeicher Temperaturfuehler	12
+f5757g	13	Beschlagsensor	12
+f5757g	14	Fondraumpotentiometer	12
+f5757g	15	Fondgeblaese	12
+f5757g	16	Klemme 30	12
+f5757g	17	Solarsensor rechts	12
+f5757g	18	Verdampferfuehler	12
+f5757g	19	Waermetauscherfuehler links	12
+f5757g	20	Solarsensor links	12
+f5757g	21	Drucksensor	12
+f5757g	22	Versorgungsspannung Fondraumpotentiometer	12
+f5757g	23	AUC Heizung	12
+f5757g	24	Relais Zusatzluefter	12
+f5757g	25	Relais Spritzduesenheizung	12
+f5757g	26	Relais Heckscheibenheizung	12
+f5757g	27	Magnetkupplung Klimakompressor	12
+f5757g	28	frei 28	12
+f5757g	29	frei 29	12
+f5757g	30	Zusatzwasserpumpe	12
+f5757g	31	Wasserventil links	12
+f5757g	32	Wasserventil rechts	12
+f5757g	33	Standheizung Sperrventil, Latentwaermespeicher Umschaltventil	12
+f5757g	34	frei 34	12
+f5757g	35	Geblaesesteuerspannung	12
+f5757g	36	Stellgroesse Y links	12
+f5757g	37	Stellgroesse Y rechts	12
+f5757g	38	Waermetauschersolltemperatur links	12
+f5757g	39	Waermetauschersolltemperatur rechts	12
+f5757g	39	Aussentemperatur	12
+f5757g	41	Fahrzeuggeschwindigkeit	12
+f5757g	42	Kuehlwassertemperatur	12
+f5757g	43	Motordrehzahl	12
+f5757g	44	Klemme 58g	12
+f5757g	45	LCD Hinterleuchtung	12
+f5757g	46	Latentwaermespeicher Absperrventil	12
+f5757g	47	Motor laeuft	12
+f5757g	48	Standlueftung ein/aus	12
+f5757g	49	Standheizung ein/aus	12
+f5757g	50	Zuheizer	12
+f5757g	51	Innenfuehlergeblaese	12
+f5757g	52	Energiesparmode aktiviert	12
+f5757g	53	unbekannter Fehlerort	12
+f5758h	11	Frischluftklappenmotor	13
+f5758h	13	Sollwertsteller links	13
+f5758h	14	Sollwertsteller rechts	13
+f5758h	16	Waermetauscherfuehler links	13
+f5758h	17	Waermetauscherfuehler rechts	13
+f5758h	32	Fussraumtemperaturfuehler links	13
+f5758h	33	Fussraumtemperaturfuehler rechts	13
+f5758h	36	Heckscheibenheizung Taste mit LED	13
+f5758h	38	Umluft Taste mit LED	13
+f5758h	42	Relais Spritzduesenheizung	13
+f5758h	43	Relais Heckscheibenheizung	13
+f5758h	45	Zusatzwasserpumpe	13
+f5758h	46	Wasserventil links	13
+f5758h	47	Wasserventil rechts	13
+f5758h	48	Standheizung Sperrventil, Latentwaermespeicher Umschaltventil	13
+f5758h	49	Standheizung Weckleitung, Latentwaermespeicher Geblaeserelais	13
+f5758h	50	Latentwaermespeicher Temperaturfuehler	13
+f5758h	51	Latentwaermespeicher Absperrventil	13
+f5758h	255	unbekannter Fehlerort	13
+f5759i	0	frei 0x00	14
+f5759i	1	Frischluftklappenmotor	14
+f5759i	2	Innenraumtemperaturfuehler ( Fussraum )	14
+f5759i	3	Waermetauscherfuehler	14
+f5759i	4	Verdampferfuehler	14
+f5759i	5	Drucksensor	14
+f5759i	6	Latentwaermespeicher Temperaturfuehler	14
+f5759i	7	Klemme 30	14
+f5759i	8	Geblaesepotentiometer	14
+f5759i	9	Sollwertsteller	14
+f5759i	10	Relais Zusatzluefter	14
+f5759i	11	Relais Spritzduesenheizung	14
+f5759i	12	Relais Heckscheibenheizung	14
+f5759i	13	Magnetkupplung Klimakompressor	14
+f5759i	14	Zusatzwasserpumpe	14
+f5759i	15	Wasserventil	14
+f5759i	16	Standheizung Sperrventil	14
+f5759i	17	Standheizung Weckleitung	14
+f5759i	18	Latentwaermespeicher Absperrventil	14
+f5759i	19	Zuheizer	14
+f5759i	20	Geblaesesteuerspannung	14
+f5759i	21	Versorgungsspannung Sensor	14
+f5759i	22	Stellgroesse Y	14
+f5759i	23	Waermetauschersolltemperatur	14
+f5759i	24	DME-KO	14
+f5759i	25	DME-AC	14
+f5759i	26	Aussentemperatur	14
+f5759i	27	Fahrzeuggeschwindigkeit	14
+f5759i	28	Kuehlwassertemperatur	14
+f5759i	29	Motordrehzahl	14
+f5759i	30	Klemme 58g	14
+f5759i	31	frei 0x1F	14
+f5759i	32	Motor laeuft	14
+f5759i	33	Standlueftung ein/aus	14
+f5759i	34	Standheizung ein/aus	14
+f5759i	35	Energiesparmode aktiviert	14
+f5759i	255	unbekannter Fehlerort	14
+j	0	Belueftungsklappenmotor	15
+j	1	Entfrostungsklappenmotor	15
+j	2	Fussraumklappenmotor	15
+j	3	Frischluft/Umluftklappenmotor links	15
+j	4	Frischluft/Umluftklappenmotor rechts	15
+j	5	frei 5	15
+j	6	Drucksensor, AUC Versorgung	15
+j	7	frei 7	15
+j	8	frei 8	15
+j	9	frei 9	15
+j	10	frei 10	15
+j	11	Verdampferfuehler	15
+j	12	frei 12	15
+j	13	Waermetauscherfuehler	15
+j	14	frei 14	15
+j	15	frei 15	15
+j	16	frei 16	15
+j	17	frei 17	15
+j	18	Innenraumtemperaturfuehler	15
+j	19	frei 19	15
+j	20	frei 20	15
+j	21	Relais Heckscheibenheizung	15
+j	22	Zuheizer, Relais Frontscheibenheizung	15
+j	23	Zusatzwasserpumpe	15
+j	24	Wasserventil	15
+j	25	Geblaesesteuerspannung	15
+j	26	Innenfuehlergeblaese	15
+j	27	Kommunikation mit dem Zuheizer	15
+j	28	AUC Sensor	15
+j	29	Drucksensor	15
+j	30	AUC Heizung	15
+j	31	Latentwaermespeicher Umschaltventil	15
+j	32	Latentwaermespeicher Absperrventil	15
+j	33	Solarsensor oder Latentwaermespeicher Temperaturfuehler	15
+j	34	frei 34	15
+j	35	frei 35	15
+j	36	frei 36	15
+j	37	frei 37	15
+j	38	frei 38	15
+j	39	frei 39	15
+j	40	frei 40	15
+j	41	frei 41	15
+j	42	frei 42	15
+j	43	frei 43	15
+j	44	frei 44	15
+j	45	frei 45	15
+j	46	frei 46	15
+j	47	frei 47	15
+j	48	frei 48	15
+j	49	frei 49	15
+j	50	Falscher Klimakasten verbaut	15
+j	255	Energiesparmode aktiviert	15
+j	51	unbekannter Fehlerort	15
+k	0	Belueftungsklappenmotor	16
+k	1	Entfrostungsklappenmotor	16
+k	2	Fussraumklappenmotor	16
+k	3	Frischluft/Umluftklappenmotor links	16
+k	4	Frischluft/Umluftklappenmotor rechts	16
+k	5	Falsches Klimageraet IHKR	16
+k	6	Drucksensor, AUC Versorgung	16
+k	11	Verdampferfuehler	16
+k	13	Waermetauscherfuehler	16
+k	18	Innenraumtemperaturfuehler	16
+k	23	Relais Heckscheibenheizung	16
+k	24	Zuheizer Relais	16
+k	25	Zusatzwasserpumpe	16
+k	26	Wasserventil	16
+k	27	Geblaesesteuerspannung	16
+k	28	Innenfuehlergeblaese	16
+k	29	Kommunikation mit dem Zuheizer	16
+k	30	AUC Sensor	16
+k	31	Drucksensor	16
+k	32	AUC Heizung	16
+k	33	Solarsensor	16
+k	255	Energiesparmode aktiv	16
+k	34	unbekannter Fehlerort	16
+l	0	Frischluft/Umluftklappenmotor links	17
+l	1	Frischluft/Umluftklappenmotor rechts	17
+l	2	Luftverteilung Motor	17
+l	3	Waermetauscherfuehler	17
+l	4	Verdampferfuehler	17
+l	5	Drucksensor	17
+l	6	Luftverteilung Potentiometer	17
+l	7	frei 0x07	17
+l	8	frei 0x08	17
+l	9	frei 0x09	17
+l	10	Gebläseendstufe oder Gebläsemotor	17
+l	11	Sollwertsteller	17
+l	12	Geblaesesteuerspannung	17
+l	13	frei 0x0D	17
+l	14	frei 0x0E	17
+l	15	frei 0x0F	17
+l	16	frei 0x10	17
+l	17	Relais Heckscheibenheizung	17
+l	18	Wasserventil	17
+l	19	frei 0x13	17
+l	20	frei 0x14	17
+l	21	Zusatzwasserpumpe	17
+l	22	frei 0x16	17
+l	23	frei 0x17	17
+l	24	frei 0x18	17
+l	25	frei 0x19	17
+l	26	frei 0x1A	17
+l	27	frei 0x1B	17
+l	28	frei 0x1C	17
+l	29	frei 0x1D	17
+l	30	Luftverteilung Schalter	17
+l	50	Falscher Klimakasten verbaut	17
+l	255	Energiesparmode aktiviert	17
+l	51	unbekannter Fehlerort	17
+m	0	Fussraumklappenmotor	18
+m	1	Entfrostungsklappenmotor	18
+m	2	Umluftklappenmotor	18
+m	3	Belueftungsklappenmotor	18
+m	4	Temperatur-Mischklappenmotor	18
+m	5	Frischluftklappenmotor	18
+m	6	Drucksensor	18
+m	7	Verdampferfuehler	18
+m	8	Klemme 30	18
+m	9	Versorgungsspannung Sensor	18
+m	10	Programmwahl Schalter Potentiometer	18
+m	11	Potentiometer Luftverteilung	18
+m	12	Sollwertsteller	18
+m	13	frei 0x0D	18
+m	14	Relais Heckscheibenheizung	18
+m	15	Relais Geblaese max	18
+m	16	Zusatzwasserpumpe	18
+m	17	Standheizung Sperrventil	18
+m	18	frei 0x12	18
+m	19	frei 0x13	18
+m	255	unbekannter Fehlerort	18
+n	0	Belueftungsklappenmotor	19
+n	1	Entfrostungsklappenmotor	19
+n	2	Fussraumklappenmotor	19
+n	3	Frischluft/Umluftklappenmotor links	19
+n	4	Frischluft/Umluftklappenmotor rechts	19
+n	5	Falsches Klimageraet IHKR	19
+n	6	Drucksensor, AUC Versorgung	19
+n	11	Verdampferfuehler	19
+n	13	Waermetauscherfuehler	19
+n	18	Innenraumtemperaturfuehler	19
+n	23	Relais Heckscheibenheizung	19
+n	24	Zuheizer Relais	19
+n	25	Zusatzwasserpumpe	19
+n	26	Wasserventil	19
+n	27	Geblaesesteuerspannung	19
+n	28	Innenfuehlergeblaese	19
+n	29	Kommunikation mit dem Zuheizer	19
+n	30	AUC Sensor	19
+n	31	Drucksensor	19
+n	32	AUC Heizung	19
+n	33	Solarsensor	19
+n	255	Energiesparmode aktiv	19
+n	34	unbekannter Fehlerort	19
+o	0	Info Relais 1 HHS Monitor	20
+o	1	Info Wasserventil Monitor	20
+o	2	Kompressorkupplung	20
+o	3	Info Klemme 15	20
+o	4	Info Zusatzwasserpumpe Monitor	20
+o	5	Info Klemme 30	20
+o	6	Versorgung Drucksensor AUC	20
+o	7	Info Geblaesesteuerspannung Ueberlast	20
+o	8	Drucksensor	20
+o	9	Info Verdampferfühler	20
+o	10	Info Mischluftsensor 1	20
+o	11	Info Relais 2 HHS Monitor	20
+o	12	frei 0x0C	20
+o	13	Info Innentemperatursensor	20
+o	14	Geblaesesteuerspannung	20
+o	15	AUC Sensor	20
+o	16	Info Potentiometer Luftverteilung	20
+o	17	Potentiometer Geblaese	20
+o	18	Potentiometer Temperatur	20
+o	19	frei 0x13	20
+o	20	frei 0x14	20
+o	21	frei 0x15	20
+o	22	Relais 1 Heckscheibenheizung	20
+o	23	Relais 2 Heckscheibenheizung	20
+o	24	Zusatzwasserpumpe	20
+o	25	Info Kompressorkupplung	20
+o	26	Wasserventil	20
+o	27	frei 0x1B	20
+o	28	frei 0x1C	20
+o	29	frei 0x1D	20
+o	30	frei 0x1E	20
+o	31	Motor Defrostklappe	20
+o	32	Motor Belueftungsklappe	20
+o	33	Motor Fussraumklappe	20
+o	34	Motor Frischluft/Umluftklappe	20
+o	35	Motor Temperaturmischklappe	20
+o	36	Motor Luftverteilung Kulissenscheibe	20
+o	37	Innentemperatursensor	20
+o	38	Verdampfertemperatursensor	20
+o	39	Mischlufttemperatursensor	20
+o	40	frei 0x28	20
+o	41	frei 0x29	20
+o	42	frei 0x2A	20
+o	43	frei 0x2B	20
+o	44	frei 0x2C	20
+o	45	Info Innentemperatur Sollwert	20
+o	46	Info Reglergroesse Y 300	20
+o	47	Info Reglergroesse Y 100	20
+o	48	Info Ausblas-Solltemperatur	20
+o	49	frei 0x31	20
+o	50	frei 0x32	20
+o	51	K-Bus Aussentemperatur	20
+o	52	K-Bus Geschwindigkeit	20
+o	53	K-Bus Drehzahl	20
+o	54	K-Bus Kuehlmitteltemperatur	20
+o	55	Microschalter Kulissenscheibe	20
+o	80	falscher Klimakasten verbaut	20
+o	81	LL / RL unplausible Kodierung	20
+o	86	Info falsche Checksumme	20
+o	255	Energiesparmode aktiv	20
+o	87	unbekannter Fehlerort	20
+p	1	Solarsensor Fehler	21
+p	2	Innenraumtemperaturfuehler Fehler	21
+p	3	Heizluft aus Fehler	21
+p	4	Verteilung Fehler	21
+p	5	Mischklappe Fehler	21
+p	6	Geblaese (-) Fehler	21
+p	7	Geblaese (+) Fehler	21
+p	8	Absauggeraet Fehler	21
+p	9	Luftverteilungsmotor Fehler	21
+p	10	Mischklappenmotor Fehler	21
+p	254	Energiesparmode aktiviert	21
+p	255	unbekannter Fehlerort	21
+q	0	Waermetauscherfuehler	22
+q	1	RMP Motor Temperaturmischklappe	22
+q	4	Solarsensor	22
+q	6	RMP Motor Luftverteilungsklappe	22
+q	7	Innenraumtemperaturfuehler	22
+q	8	Versorgungsspannung RMP	22
+q	9	Geblaesesteuerspannung	22
+q	10	Innenfuehlergeblaese	22
+q	11	Motor Luftverteilungsklappe	22
+q	12	Motor Temperaturmischklappe	22
+q	99	Energiesparmode aktiv	22
+q	255	unbekannter Fehlerort	22
+r	0	--	23
+r	1	Kurzschluss gegen U-Batt	23
+r	2	Kurzschluss gegen Masse	23
+r	4	Leitungsunterbrechung	23
+r	8	unplausibler Wert, ungueltiger Arbeitsbereich	23
+r	64	Fehler momentan vorhanden	23
+r	128	sporadischer Fehler	23
+r	255	unbekannte Fehlerart	23

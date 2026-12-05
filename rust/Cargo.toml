@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ibus-core",
+    "crates/ibus-app",
+    "crates/ibus-usb",
+    "crates/ibus-android",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+license = "MIT"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+codegen-units = 1

@@ -1,0 +1,90 @@
+=== DSP ===
+[f5739a] n=5 line=6 last:255=unbekannter Fehlerort
+   first: 1=I-BUS-Kollision | 2=kein polling des DSP | 4=kein I-BUS Echo am DSP | 5=unbekannten Diagnosebefehl erhalten | 255=unbekannter Fehlerort
+[f5740b] n=14 line=7 last:255=unbekannter Fehlerort
+   first: 1=Fehler DSP_1 | 2=Fehler DSP_2 | 3=Fehler externes RAM | 4=Checksummenfehler Controller-Flash | 5=Checksummenfehler im internen EEPROM
+[f5741c] n=13 line=8 last:255=unbekannter Fehlerort
+   first: 1=Fehler DSP_1 | 2=Fehler DSP_2 | 3=Fehler externes RAM | 4=Checksummenfehler Controller-Flash | 5=Checksummenfehler im internen EEPROM
+[f5742d] n=12 line=9 last:255=unbekannter Fehlerort
+   first: 1=Fehler DSP Funktion links | 2=Fehler DSP Funktion rechts | 3=Fehler externes RAM links | 4=Fehler externes RAM rechts | 5=DSP konnte nicht initialisiert werden
+[f5743e] n=2 line=10 last:32=Fehler momentan vorhanden
+   first: 0=Fehler momentan nicht vorhanden | 32=Fehler momentan vorhanden
+=== GM ===
+[f5744a] n=160 line=6 last:0=unbekannter Fehlerort
+   first: 180=Energiesparmode gesetzt | 1=Sicherung Fensterheber hinten | 2=Sicherung Innenraumbeleuchtung | 3=Sicherung DWA-Horn | 4=Leitung Klemme R am GM III
+[f5745b] n=2 line=7 last:32=statischer Fehler
+   first: 0=sporadischer Fehler | 32=statischer Fehler
+[f5746c] n=2 line=8 last:128=Fehler inaktiv
+   first: 0=Fehler aktiv | 128=Fehler inaktiv
+[f5747d] n=85 line=9 last:0=unbekannter Fehlerort
+   first: 180=Energiesparmode gesetzt | 1=Sicherung Fensterheber hinten | 2=Sicherung Innenraumbeleuchtung | 4=Leitung Klemme R am GM III | 8=Codierung Block 0 nicht erfolgt
+[f5748e] n=92 line=10 last:120=unbekannter Fehlerort
+   first: 0=Interner Fehler im Grundmodul V: interne Spannung | 4=Energiesparmode gesetzt | 32=Interner Fehler im Grundmodul V: Prozessor Watchdog | 33=Interner Fehler im Grundmodul V: Prozessor ROM | 34=Interner Fehler im Grundmodul V: Taktgeber
+[f5749f] n=58 line=11 last:255=Unbekannter Fehler
+   first: 0=DATENBUS FEHLER | 1=FAHRER-RELAIS NC FEHLER | 2=GEMEINS. RELAIS NC FEHLER | 3=RUHERELAIS NC FEHLER | 4=SUPER-RELAIS NC FEHLER
+[f5750g] n=171 line=12 last:255=unbekannter Fehlerort
+   first: 0=Interner Fehler: interne Spannung | 1=Wischer: Sicherung fuer Pumpe, Innenlicht, Verbraucherabschaltung | 2=Zentralverriegelung: Sicherung | 3=Zentralverriegelung: Crash-Eingang dauernd aktiv/Crash-Sensor ausgelöst | 4=Energiesparmode gesetzt
+=== IHKA ===
+[f5751a] n=10 line=6 last:255=unbekannter Fehlerort
+   first: 17=Innenraumtemperaturfuehler | 18=Aussentemperatur | 19=Verdampferfuehler | 20=Waermetauscherfuehler | 33=Solarsensor links
+[f5752b] n=68 line=7 last:255=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor links IHKA | 1=Belueftungsklappenmotor rechts IHKA | 2=Umluftklappenmotor IHKA | 3=Entfrostungsklappenmotor IHKA | 4=Fussraumklappenmotor links IHKA
+[f5753c] n=68 line=8 last:255=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor links | 1=Belueftungsklappenmotor rechts | 2=Umluftklappenmotor | 3=Entfrostungsklappenmotor | 4=Fussraumklappenmotor links
+[f5754d] n=71 line=9 last:255=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor links | 1=Belueftungsklappenmotor rechts | 2=Umluftklappenmotor | 3=Entfrostungsklappenmotor | 4=Fussraumklappenmotor links
+[f5755e] n=71 line=10 last:255=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor links | 1=Belueftungsklappenmotor rechts | 2=Umluftklappenmotor | 3=Entfrostungsklappenmotor | 4=Fussraumklappenmotor links
+[f5756f] n=48 line=11 last:47=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor | 1=Umluftklappenmotor | 2=Fussraumklappenmotor | 3=Entfrostungsklappenmotor | 4=Fondraumklappenmotor
+[f5757g] n=54 line=12 last:53=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor | 1=Staudruckklappenmotor | 2=Fussraumklappenmotor | 3=Entfrostungsklappenmotor | 4=Fondraumklappenmotor
+[f5758h] n=19 line=13 last:255=unbekannter Fehlerort
+   first: 11=Frischluftklappenmotor | 13=Sollwertsteller links | 14=Sollwertsteller rechts | 16=Waermetauscherfuehler links | 17=Waermetauscherfuehler rechts
+[f5759i] n=37 line=14 last:255=unbekannter Fehlerort
+   first: 0=frei 0x00 | 1=Frischluftklappenmotor | 2=Innenraumtemperaturfuehler ( Fussraum ) | 3=Waermetauscherfuehler | 4=Verdampferfuehler
+[j] n=53 line=15 last:51=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor | 1=Entfrostungsklappenmotor | 2=Fussraumklappenmotor | 3=Frischluft/Umluftklappenmotor links | 4=Frischluft/Umluftklappenmotor rechts
+[k] n=23 line=16 last:34=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor | 1=Entfrostungsklappenmotor | 2=Fussraumklappenmotor | 3=Frischluft/Umluftklappenmotor links | 4=Frischluft/Umluftklappenmotor rechts
+[l] n=34 line=17 last:51=unbekannter Fehlerort
+   first: 0=Frischluft/Umluftklappenmotor links | 1=Frischluft/Umluftklappenmotor rechts | 2=Luftverteilung Motor | 3=Waermetauscherfuehler | 4=Verdampferfuehler
+[m] n=21 line=18 last:255=unbekannter Fehlerort
+   first: 0=Fussraumklappenmotor | 1=Entfrostungsklappenmotor | 2=Umluftklappenmotor | 3=Belueftungsklappenmotor | 4=Temperatur-Mischklappenmotor
+[n] n=23 line=19 last:34=unbekannter Fehlerort
+   first: 0=Belueftungsklappenmotor | 1=Entfrostungsklappenmotor | 2=Fussraumklappenmotor | 3=Frischluft/Umluftklappenmotor links | 4=Frischluft/Umluftklappenmotor rechts
+[o] n=61 line=20 last:87=unbekannter Fehlerort
+   first: 0=Info Relais 1 HHS Monitor | 1=Info Wasserventil Monitor | 2=Kompressorkupplung | 3=Info Klemme 15 | 4=Info Zusatzwasserpumpe Monitor
+[p] n=12 line=21 last:255=unbekannter Fehlerort
+   first: 1=Solarsensor Fehler | 2=Innenraumtemperaturfuehler Fehler | 3=Heizluft aus Fehler | 4=Verteilung Fehler | 5=Mischklappe Fehler
+[q] n=12 line=22 last:255=unbekannter Fehlerort
+   first: 0=Waermetauscherfuehler | 1=RMP Motor Temperaturmischklappe | 4=Solarsensor | 6=RMP Motor Luftverteilungsklappe | 7=Innenraumtemperaturfuehler
+[r] n=8 line=23 last:255=unbekannte Fehlerart
+   first: 0=-- | 1=Kurzschluss gegen U-Batt | 2=Kurzschluss gegen Masse | 4=Leitungsunterbrechung | 8=unplausibler Wert, ungueltiger Arbeitsbereich
+=== LCMLSZ ===
+[f5760a] n=95 line=6 last:255=unbekannter Fehlerort
+   first: 10=RAM-Fehler des Mikro-Prozessors | 11=ROM-Fehler des Mikro-Prozessors | 12=EEPROM-Fehler des Mikro-Prozessors | 13=redundante Eingaenge melden Widerspruch | 14=PowerMOS-Statusleitung 1 staendig aktiv
+[f5761b] n=65 line=7 last:255=unbekannter Fehlerort
+   first: 10=RAM-Fehler des Mikro-Prozessors | 11=ROM-Fehler des Mikro-Prozessors | 12=EEPROM-Fehler des Mikro-Prozessors | 13=Diagnose-Leitung U12/2 defekt | 14=Diagnose-Leitung U12/1 defekt
+[f5762c] n=9 line=8 last:255=unbekannte Fehlerart
+   first: 0=Bremslichtschalter defekt | 1=Leitung Dimmerpoti, Unterbrechung | 2=Klemme 15 | 3=Klemme 30, A oder B fehlt | 4=Kommunikation Anhaengermodul unterbrochen
+[f5763d] n=2 line=9 last:32=Fehler momentan vorhanden
+   first: 0=Fehler momentan nicht vorhanden | 32=Fehler momentan vorhanden
+=== PDC ===
+[f5764a] n=14 line=6 last:255=unbekannter Fehlerort
+   first: 1=Wandler vorne Mitte rechts | 2=Wandler vorne Mitte links | 4=Wandler vorne rechts | 5=Weggeber | 6=Wandler vorne links
+[f5765b] n=19 line=7 last:255=unbekannter Fehlerort
+   first: 16=Wandler hinten links | 17=Wandler hinten rechts | 18=Wandler hinten Mitte links | 19=Wandler hinten Mitte rechts | 20=Wandler vorne links
+[f5766c] n=14 line=8 last:255=--
+   first: 0=-- | 2=Wandlerleitung: Kurzschluss gegen Masse | 3=Leitungsunterbrechung | 4=Ausschwingfehler (Wandler schwingt zu lange nach) | 5=Schirm: Kurzschluss gegen Masse
+[f5767d] n=18 line=9 last:255=--
+   first: 0=-- | 1=Kurzschluss Datenleitung gegen U-Batt | 2=Kurzschluss Versorgungs-/Datenleitung gegen Masse | 3=Leitungsunterbrechung | 4=Ausschwingfehler
+=== e.java line 10 : j entries = 13
+   key=13 map=[255, 255, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6, 0, 7, 0, 8]
+   key=12 map=[255, 255, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6, 0, 7, 0, 8]
+   key=10 map=[255, 255, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6, 0, 7, 0, 8]
+=== e.java line 11 : j entries = 18
+   key=16 map=[0, 1, 0, 2, 0, 3, 0, 4, 0, 0, 0, 0, 0, 5, 0, 6]
+   key=17 map=[0, 1, 0, 2, 0, 3, 0, 4, 0, 0, 0, 0, 0, 5, 0, 6]
+   key=18 map=[0, 1, 0, 2, 0, 3, 0, 4, 0, 0, 0, 0, 0, 5, 0, 6]
+

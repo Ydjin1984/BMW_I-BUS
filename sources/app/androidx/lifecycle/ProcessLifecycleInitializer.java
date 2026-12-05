@@ -1,0 +1,20 @@
+package androidx.lifecycle;
+
+import android.content.Context;
+import java.util.Collections;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class ProcessLifecycleInitializer implements androidx.startup.b<k> {
+    @Override // androidx.startup.b
+    public List<Class<? extends androidx.startup.b<?>>> a() {
+        return Collections.emptyList();
+    }
+
+    @Override // androidx.startup.b
+    public k create(Context context) {
+        h.a(context);
+        s.l(context);
+        return s.k();
+    }
+}

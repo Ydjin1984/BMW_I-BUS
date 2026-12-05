@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:padding="40.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TableLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="4.0">
+            <TableRow android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:gravity="center" android:id="@id/Hz80" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/balance" android:layout_weight="1.0" />
+            <TableRow android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:gravity="center" android:id="@id/Hz200" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fader" android:layout_weight="1.0" />
+            <TableRow android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:gravity="center" android:id="@id/Hz500" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/treble" android:layout_weight="1.0" />
+            <TableRow android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:gravity="center" android:id="@id/kHz1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bass" android:layout_weight="1.0" />
+        </TableLayout>
+        <TableLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TableRow android:layout_width="match_parent" android:layout_height="match_parent" />
+            <SeekBar android:id="@id/seekBar_balance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:progressDrawable="@drawable/seekbar_background_fader" android:thumb="@drawable/custom_thumb" android:layout_weight="5.0" />
+            <TableRow android:layout_width="match_parent" android:layout_height="match_parent" />
+            <SeekBar android:id="@id/seekBar_fader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:progressDrawable="@drawable/seekbar_background_fader" android:thumb="@drawable/custom_thumb" android:layout_weight="5.0" />
+            <TableRow android:layout_width="match_parent" android:layout_height="match_parent" />
+            <SeekBar android:id="@id/seekBar_treble" android:layout_width="wrap_content" android:layout_height="wrap_content" android:progressDrawable="@drawable/seekbar_background" android:thumb="@drawable/custom_thumb" android:layout_weight="5.0" />
+            <TableRow android:layout_width="match_parent" android:layout_height="match_parent" />
+            <SeekBar android:id="@id/seekBar_bass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:progressDrawable="@drawable/seekbar_background" android:thumb="@drawable/custom_thumb" android:layout_weight="5.0" />
+        </TableLayout>
+    </LinearLayout>
+    <Button android:id="@id/reset_tone" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_margin="@dimen/font_button_12" android:text="@string/reset" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" />
+</RelativeLayout>

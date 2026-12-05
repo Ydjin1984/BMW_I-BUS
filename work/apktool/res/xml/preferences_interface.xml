@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="main screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/V7Settings" android:key="@string/Key_V7Settings">
+        <PreferenceScreen android:title="@string/MirrorControl" android:key="@string/MirrorControl" android:summary="@string/MirrorSettings_summary">
+            <ListPreference android:entries="@array/empty_array" android:title="@string/title_mirror_fold" android:key="@string/Key_MirrorSettings" android:summary="@string/MirrorSettings_summary" android:defaultValue="0" android:entryValues="@array/empty_array" />
+            <CheckBoxPreference android:title="@string/MirrorViceVersa" android:key="@string/Key_MirrorViceVersa" android:summary="@string/MirrorViceVersa_summary" />
+            <CheckBoxPreference android:title="@string/MirrorUnfoldingIgnition" android:key="@string/Key_MirrorUnfoldingIgnition" android:summary="@string/MirrorUnfoldingIgnition_summary" />
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/ComingLeavingHome_category" android:key="@string/Key_ComingLeavingHome_category" android:summary="@string/ComingLeavingHome_summary">
+            <Preference android:key="@string/Key_SetCHLHLights" android:summary="@string/SetCHLHLights_summary" app:title="@string/SetCHLHLights" />
+            <SwitchPreference android:title="@string/CHLHAlwaysOn" android:key="@string/Key_CHLHAlwaysOn" android:summary="@string/CHLHAlwaysOn_summary" />
+            <SwitchPreference android:title="@string/CHLHAlwaysOff" android:key="@string/Key_CHLHAlwaysOff" android:summary="@string/CHLHAlwaysOff_summary" />
+            <SwitchPreference android:title="@string/CHLHManualTimes" android:key="@string/Key_CHLHManualTimes" android:summary="@string/CHLHManualTimes_summary" android:defaultValue="false" />
+            <SwitchPreference android:title="@string/DaytimeCalculationActive" android:key="@string/Key_DaytimeCalculationActive" android:summary="@string/DaytimeCalculationActive_summary" android:defaultValue="false" />
+            <Preference android:title="@string/ComingHomeTimeEvening" android:key="@string/Key_ComingHomeTimeEvening" android:summary="@string/ComingHomeTimeEvening_summary" android:dependency="@string/Key_CHLHManualTimes" />
+            <Preference android:title="@string/ComingHomeTimeMorning" android:key="@string/Key_ComingHomeTimeMorning" android:summary="@string/ComingHomeTimeMorning_summary" android:dependency="@string/Key_CHLHManualTimes" />
+            <ListPreference android:entries="@array/empty_array" android:title="@string/DaytimeCalculation" android:key="@string/Key_DaytimeCalculation" android:summary="@string/NoCalculation_summary" android:dependency="@string/Key_DaytimeCalculationActive" android:defaultValue="1" android:entryValues="@array/empty_array" />
+            <EditTextPreference android:title="@string/CHLHStartDelay" android:key="@string/Key_CHLHStartDelay" android:summary="@string/CHLHStartDelay_summary" android:dependency="@string/Key_DaytimeCalculationActive" android:defaultValue="0" android:inputType="numberSigned" />
+            <EditTextPreference android:title="@string/CHLHEndDelay" android:key="@string/Key_CHLHEndDelay" android:summary="@string/CHLHEndDelay_summary" android:dependency="@string/Key_DaytimeCalculationActive" android:defaultValue="0" android:inputType="numberSigned" />
+            <PreferenceScreen android:title="@string/CHStart" android:key="@string/CHStart">
+                <CheckBoxPreference android:title="@string/CHLHIgnition" android:key="@string/Key_CHLHIgnition" android:summary="@string/CHLHIgnition_summary" />
+                <CheckBoxPreference android:title="@string/CHStartDoor" android:key="@string/Key_CHStartDoor" android:summary="@string/CHStartDoor_summary" />
+                <CheckBoxPreference android:title="@string/LHStopDoor" android:key="@string/Key_LHStopDoor" android:summary="@string/LHStopDoor_summary" />
+                <CheckBoxPreference android:title="@string/CHLHUndergroundParking" android:key="@string/Key_CHLHUndergroundParking" android:summary="@string/CHLHUndergroundParking_summary" />
+            </PreferenceScreen>
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/LightFunctionsModule" android:key="@string/key_category_light" android:summary="@string/summary_category_Light">
+            <SwitchPreference android:title="@string/ModuleLightFunctions" android:key="@string/Key_ModuleLightFunctions" android:summary="@string/ModuleLightFunctions_summary_module" android:defaultValue="false" />
+            <SwitchPreference android:title="@string/AppLightFunctions" android:key="@string/Key_AppLightFunctions" android:summary="@string/ModuleLightFunctions_summary_app" android:defaultValue="true" />
+            <PreferenceCategory android:title="@string/Comfort_number" android:key="@string/Key_CategoryComfortBlink">
+                <ListPreference android:entries="@array/listentries_comfort" android:title="@string/Comfort_number" android:key="@string/Key_Comfort_number_module" android:summary="@string/Comfortblinknr" android:defaultValue="0" android:entryValues="@array/listvalues_comfort" />
+                <CheckBoxPreference android:title="@string/CorneringComfortBlink" android:key="@string/Key_CorneringComfortBlink_module" android:summary="@string/CorneringComfortBlink_summary" android:defaultValue="false" />
+            </PreferenceCategory>
+            <PreferenceCategory android:title="@string/title_Turn_Light" android:key="@string/Key_CategoryTurnLight">
+                <Preference android:title="@string/title_Turn_Light" android:key="@string/Key_Turn_Light_module" android:summary="@string/Turnlight" android:defaultValue="0" />
+                <CheckBoxPreference android:title="@string/CorneringLightAlwaysOn" android:key="@string/Key_CorneringLightAlwaysOn_module" android:summary="@string/CorneringLightAlwaysOn_summary" android:defaultValue="false" />
+                <Preference android:title="@string/TurnLight_OT" android:key="@string/Key_TurnLight_OT_module" android:summary="@string/TurnLight_OT_summary" />
+            </PreferenceCategory>
+            <PreferenceCategory android:title="@string/title_DRL" android:key="@string/Key_CategoryDRL">
+                <MultiSelectListPreference android:entries="@array/listentries_DRL" android:title="@string/title_DRL" android:key="@string/Key_DRL_module" android:summary="@string/DRL" android:defaultValue="@array/empty_array" android:entryValues="@array/listvalues_DRL" />
+                <ListPreference android:entries="@array/listentries_drlstart" android:title="@string/DRL_ignition_pref" android:key="@string/key_DRL_ignition_module" android:summary="@string/DRL_ignition" android:defaultValue="1" android:entryValues="@array/listvalues_drlstart" />
+            </PreferenceCategory>
+            <PreferenceCategory android:title="@string/HighwayLights" android:key="@string/Key_CategoryHighwayLight">
+                <CheckBoxPreference android:title="@string/HighwayLights" android:key="@string/Key_HighWayLights_module" android:summary="@string/HighwayLights_summary" android:defaultValue="false" />
+            </PreferenceCategory>
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/HeatingOrVentilation" android:key="Standheizung" android:summary="@string/HeatingOrVentilation_summary">
+            <ListPreference android:entries="@array/empty_array" android:title="@string/AuxVentType" android:key="@string/Key_AuxVentType" android:summary="@string/AuxVentType_summary" android:defaultValue="0" android:entryValues="@array/empty_array" />
+            <SwitchPreference android:title="@string/HeatingOrVentilation" android:key="@string/Key_HeatingOrVentilation" android:summary="@string/HeatingOrVentilation_vent" />
+            <PreferenceScreen android:title="@string/TimerHeatVent" android:key="@string/Key_TimerHeatVent" android:summary="@string/TimerHeatVent_summary">
+                <PreferenceCategory android:title="@string/TimerHeatVent">
+                    <PreferenceScreen android:title="@string/Timer_1" android:key="@string/Key_Timer1">
+                        <PreferenceCategory android:title="@string/Timer_1">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer1Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer1Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer1Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="30" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer1Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer1Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer1Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                    <PreferenceScreen android:title="@string/Timer_2" android:key="@string/Key_Timer2">
+                        <PreferenceCategory android:title="@string/Timer_2">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer2Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer2Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer2Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="0" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer2Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer2Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer2Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                    <PreferenceScreen android:title="@string/Timer_3" android:key="@string/Key_Timer3">
+                        <PreferenceCategory android:title="@string/Timer_3">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer3Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer3Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer3Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="0" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer3Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer3Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer3Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                    <PreferenceScreen android:title="@string/Timer_4" android:key="@string/Key_Timer4">
+                        <PreferenceCategory android:title="@string/Timer_4">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer4Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer4Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer4Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="0" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer4Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer4Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer4Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                    <PreferenceScreen android:title="@string/Timer_5" android:key="@string/Key_Timer5">
+                        <PreferenceCategory android:title="@string/Timer_5">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer5Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer5Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer5Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="0" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer5Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer5Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer5Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                    <PreferenceScreen android:title="@string/Timer_6" android:key="@string/Key_Timer6">
+                        <PreferenceCategory android:title="@string/Timer_6">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer6Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer6Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer6Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="0" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer6Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer6Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer6Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                    <PreferenceScreen android:title="@string/Timer_7" android:key="@string/Key_Timer7">
+                        <PreferenceCategory android:title="@string/Timer_7">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer7Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer7Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer7Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="0" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer7Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer7Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer7Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                    <PreferenceScreen android:title="@string/Timer_8" android:key="@string/Key_Timer8">
+                        <PreferenceCategory android:title="@string/Timer_8">
+                            <SwitchPreference android:title="@string/TimerActive" android:key="@string/Key_Timer8Active" android:summaryOn="@string/TimerActive_summary_on" android:summaryOff="@string/TimerActive_summary_off" />
+                            <Preference android:title="@string/TimerStart" android:key="@string/Key_Timer8Start" android:summary="@string/TimerStart_summary" />
+                            <EditTextPreference android:title="@string/TimerDuration" android:key="@string/Key_Timer8Duration" android:summary="@string/TimerDuration_summary" android:defaultValue="0" android:inputType="number" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerDays" android:key="@string/Key_Timer8Days" android:summary="@string/TimerDays_summary" android:entryValues="@array/empty_array" />
+                            <CheckBoxPreference android:title="@string/TimerRepeat" android:key="@string/Key_Timer8Repeat" android:summary="@string/TimerRepeat_summary" />
+                            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/TimerType" android:key="@string/Key_Timer8Type" android:summary="@string/TimerType_summary" android:defaultValue="@array/defaultheatvent" android:entryValues="@array/empty_array" />
+                        </PreferenceCategory>
+                    </PreferenceScreen>
+                </PreferenceCategory>
+            </PreferenceScreen>
+        </PreferenceScreen>
+        <ListPreference android:title="@string/BMWModel" android:key="@string/Key_BMWModel" android:summary="E39" />
+        <SwitchPreference android:title="@string/OldGMType" android:key="@string/Key_OldGMType" android:summary="@string/OldGMType_summary" />
+        <ListPreference android:title="@string/ModuleMode" android:key="@string/Key_ModuleMode" android:summary="@string/ModuleMode_summary" />
+        <Preference android:title="@string/ModuleStates" android:key="@string/Key_ModuleStates" android:summary="@string/ReslerModuleStatus_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

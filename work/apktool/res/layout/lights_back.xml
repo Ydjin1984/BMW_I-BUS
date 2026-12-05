@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/brake_lights" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:srcCompat="@drawable/brake_lights" />
+    <ImageView android:id="@id/park_rear_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:srcCompat="@drawable/rear_park_lights_left" />
+    <ImageView android:id="@id/park_rear_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:srcCompat="@drawable/rear_park_lights_right" />
+    <ImageView android:id="@id/fog_rear_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:srcCompat="@drawable/rear_fog_lights_left" />
+    <ImageView android:id="@id/fog_rear_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:srcCompat="@drawable/rear_fog_lights_right" />
+    <ImageView android:id="@id/reverse_lights_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:srcCompat="@drawable/reverse_lights_left" />
+    <ImageView android:id="@id/reverse_lights_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:srcCompat="@drawable/reverse_lights_right" />
+</RelativeLayout>

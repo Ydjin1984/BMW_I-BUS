@@ -1,0 +1,14 @@
+.class synthetic Lcom/e39/ak/e39ibus/app/d3/b/c$a;
+.super Ljava/lang/Object;
+.source "CH34xSerialDevice.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/e39/ak/e39ibus/app/d3/b/c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation

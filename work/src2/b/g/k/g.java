@@ -1,0 +1,30 @@
+package b.g.k;
+
+/* JADX INFO: compiled from: Pools.java */
+/* JADX INFO: loaded from: classes.dex */
+public class g<T> extends f<T> {
+    private final Object f3139c;
+
+    public g(int i2) {
+        super(i2);
+        this.f3139c = new Object();
+    }
+
+    @Override // b.g.k.f, b.g.k.e
+    public boolean a(T t) {
+        boolean zA;
+        synchronized (this.f3139c) {
+            zA = super.a(t);
+        }
+        return zA;
+    }
+
+    @Override // b.g.k.f, b.g.k.e
+    public T b() {
+        T t;
+        synchronized (this.f3139c) {
+            t = (T) super.b();
+        }
+        return t;
+    }
+}

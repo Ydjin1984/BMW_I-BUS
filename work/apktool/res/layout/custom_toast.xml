@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/custom_toast_container" android:background="@drawable/toast_background" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/logo" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/logo_nobg" android:layout_centerVertical="true" />
+    <TextView android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="test" android:layout_centerVertical="true" android:paddingStart="@dimen/space_bc" android:paddingEnd="@dimen/space_bc" android:layout_toEndOf="@id/logo" />
+</RelativeLayout>

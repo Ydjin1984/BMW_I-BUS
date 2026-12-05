@@ -1,0 +1,13 @@
+package b.g.l;
+
+import android.view.View;
+
+/* JADX INFO: compiled from: ViewPropertyAnimatorListener.java */
+/* JADX INFO: loaded from: classes.dex */
+public interface g0 {
+    void a(View view);
+
+    void b(View view);
+
+    void c(View view);
+}

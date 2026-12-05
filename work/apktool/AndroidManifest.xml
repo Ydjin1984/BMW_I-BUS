@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="31" android:compileSdkVersionCodename="12" package="com.e39.ak.e39ibus.app" platformBuildVersionCode="31" platformBuildVersionName="12">
+    <uses-feature android:name="android.hardware.usb.host" android:required="true"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-feature android:name="android.hardware.location.gps"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:fullBackupContent="true" android:icon="@mipmap/ibus_icon" android:label="@string/app_name" android:largeHeap="true" android:name="com.e39.ak.e39ibus.app.MyApplication" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/AppTheme.Dark">
+        <activity android:excludeFromRecents="true" android:finishOnTaskLaunch="true" android:launchMode="singleInstance" android:name="com.e39.ak.e39ibus.app.DialogActivity" android:process=":acra"/>
+        <activity android:directBootAware="true" android:exported="true" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.e39.ak.e39ibus.app.MainActivity" android:resizeableActivity="true" android:supportsPictureInPicture="true" android:theme="@style/Launcher">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" android:resource="@xml/usb_device_filter"/>
+        </activity>
+        <activity android:label="@string/title_activity_info" android:name="com.e39.ak.e39ibus.app.ActivityE" android:parentActivityName="com.e39.ak.e39ibus.app.MainActivity">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.e39.ak.e39ibus.app.MainActivity"/>
+        </activity>
+        <activity android:label="@string/title_activity_settings" android:name="com.e39.ak.e39ibus.app.ActivityA" android:parentActivityName="com.e39.ak.e39ibus.app.MainActivity" android:theme="@style/AppTheme">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.e39.ak.e39ibus.app.MainActivity"/>
+        </activity>
+        <activity android:label="@string/title_activity_unlock" android:name="com.e39.ak.e39ibus.app.p028.TestActivity" android:parentActivityName="com.e39.ak.e39ibus.app.MainActivity">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.e39.ak.e39ibus.app.MainActivity"/>
+        </activity>
+        <activity android:label="@string/action_settings" android:name="com.e39.ak.e39ibus.app.Widget.ActivityWidget" android:parentActivityName="com.e39.ak.e39ibus.app.MainActivity">
+            <meta-data android:name="android.support.PARENT_ACTIVITY" android:value="com.e39.ak.e39ibus.app.MainActivity"/>
+        </activity>
+        <activity android:label="@string/oss_license_title" android:name="com.google.android.gms.oss.licenses.OssLicensesMenuActivity" android:theme="@style/Theme.AppCompat"/>
+        <activity android:name="com.google.android.gms.oss.licenses.OssLicensesActivity" android:theme="@style/Theme.AppCompat"/>
+        <service android:enabled="true" android:name="com.e39.ak.e39ibus.app.UsbService"/>
+        <service android:exported="false" android:label="@string/app_name" android:name="com.e39.ak.e39ibus.app.NotificationListener.NotificationService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <receiver android:directBootAware="true" android:exported="true" android:label="StartMainServiceAtBootReceiver" android:name="com.e39.ak.e39ibus.app.StartMainActivityAtBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="com.ts.main.uiaccon&gt;"/>
+            </intent-filter>
+        </receiver>
+        <activity android:name="com.e39.ak.e39ibus.app.ListFileActivity"/>
+        <receiver android:exported="false" android:icon="@drawable/ibus_icon_nobg" android:label="I-BUS APP Widget" android:name="com.e39.ak.e39ibus.app.Widget.IBUSAppWidget">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name="com.e39.ak.e39ibus.app.APPWIDGET_DATA"/>
+                <action android:name="com.e39.ak.e39ibus.app.APPWIDGET_SETTINGS"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/ibusapp_widget_info"/>
+        </receiver>
+        <service android:name="com.e39.ak.e39ibus.app.Widget.WidgetService" android:permission="android.permission.BIND_REMOTEVIEWS"/>
+        <provider android:authorities="com.e39.ak.e39ibus.app.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider"/>
+        </provider>
+        <activity android:excludeFromRecents="true" android:finishOnTaskLaunch="true" android:launchMode="singleInstance" android:name="org.acra.dialog.CrashReportDialog" android:process=":acra" android:theme="@android:style/Theme.Dialog"/>
+        <service android:enabled="@bool/acra_enable_legacy_service" android:exported="false" android:name="org.acra.sender.LegacySenderService" android:process=":acra"/>
+        <service android:enabled="@bool/acra_enable_job_service" android:exported="false" android:name="org.acra.sender.JobSenderService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":acra"/>
+        <provider android:authorities="com.e39.ak.e39ibus.app.acra" android:exported="false" android:grantUriPermissions="true" android:name="org.acra.attachment.AcraContentProvider" android:process=":acra"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <provider android:authorities="com.e39.ak.e39ibus.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity" android:theme="@android:style/Theme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity" android:theme="@android:style/Theme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity" android:theme="@android:style/Theme.Dialog">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

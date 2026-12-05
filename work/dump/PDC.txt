@@ -1,0 +1,65 @@
+f5764a	1	Wandler vorne Mitte rechts	6
+f5764a	2	Wandler vorne Mitte links	6
+f5764a	4	Wandler vorne rechts	6
+f5764a	5	Weggeber	6
+f5764a	6	Wandler vorne links	6
+f5764a	8	Wandler hinten Mitte rechts	6
+f5764a	9	Tongeber vorne	6
+f5764a	10	Wandler hinten Mitte links	6
+f5764a	12	Wandler hinten rechts	6
+f5764a	13	Wandler hinten links	6
+f5764a	19	Taste	6
+f5764a	21	Tongeber hinten	6
+f5764a	22	Kontrollsignal	6
+f5764a	255	unbekannter Fehlerort	6
+f5765b	16	Wandler hinten links	7
+f5765b	17	Wandler hinten rechts	7
+f5765b	18	Wandler hinten Mitte links	7
+f5765b	19	Wandler hinten Mitte rechts	7
+f5765b	20	Wandler vorne links	7
+f5765b	21	Wandler vorne rechts	7
+f5765b	22	Wandler vorne Mitte links	7
+f5765b	23	Wandler vorne Mitte rechts	7
+f5765b	24	Spannung Wandler allgemein	7
+f5765b	32	Tongeber hinten aus	7
+f5765b	33	Tongeber hinten ein	7
+f5765b	34	Tongeber vorne aus	7
+f5765b	35	Tongeber vorne ein	7
+f5765b	36	Funktionsanzeige aus	7
+f5765b	37	Funktionsanzeige ein	7
+f5765b	38	Weggeber	7
+f5765b	39	Taste	7
+f5765b	40	Mikrocomputer	7
+f5765b	255	unbekannter Fehlerort	7
+f5766c	0	--	8
+f5766c	2	Wandlerleitung: Kurzschluss gegen Masse	8
+f5766c	3	Leitungsunterbrechung	8
+f5766c	4	Ausschwingfehler (Wandler schwingt zu lange nach)	8
+f5766c	5	Schirm: Kurzschluss gegen Masse	8
+f5766c	6	Kurzschluss Schirm Wandlerleitung	8
+f5766c	7	Fehler momentan vorhanden	8
+f5766c	8	sporadischer Fehler	8
+f5766c	16	Kurzschluss gegen U-Batt	8
+f5766c	32	Kurzschluss gegen Masse	8
+f5766c	48	Leitungsunterbrechung	8
+f5766c	112	Fehler momentan vorhanden	8
+f5766c	128	sporadischer Fehler	8
+f5766c	255	--	8
+f5767d	0	--	9
+f5767d	1	Kurzschluss Datenleitung gegen U-Batt	9
+f5767d	2	Kurzschluss Versorgungs-/Datenleitung gegen Masse	9
+f5767d	3	Leitungsunterbrechung	9
+f5767d	4	Ausschwingfehler	9
+f5767d	5	Fehler momentan vorhanden	9
+f5767d	6	sporadischer Fehler	9
+f5767d	7	Kurzschluss gegen U-Batt	9
+f5767d	8	Kurzschluss gegen Masse	9
+f5767d	9	Leitungsunterbrechung	9
+f5767d	10	Fehler momentan vorhanden	9
+f5767d	11	sporadischer Fehler	9
+f5767d	12	Fehler im RAM	9
+f5767d	13	Fehler Checksumme ROM	9
+f5767d	14	Fehler Checksumme EEPROM	9
+f5767d	15	Fehler momentan vorhanden	9
+f5767d	16	sporadischer Fehler	9
+f5767d	255	--	9

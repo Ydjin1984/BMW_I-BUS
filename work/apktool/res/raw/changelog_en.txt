@@ -1,0 +1,417 @@
+﻿I-BUS App 
+
+Changelog
+
+2.2.1.4
+- Fixed some Bugs & Crashs
+- Average value for tank content of Deep OBD inactive again for the moment
+
+2.2.1.3
+- Bugfixes
+- Fixed Crash in Android 12
+- New theme: Yellow
+- Time in OBC screen can now also be hidden
+- Consumer shutdown (VA) functions added again if module is present
+- Average value for fuel level from Deep OBD
+- Workaround for RK3566 PX4 head units (e.g. Eonon R49)
+- CPU temperature averaged, CPU temperature for IQ series
+- Full ECU identification in coding screen
+
+2.2.1.2
+- Bugfixes
+- Firmware and activation are also displayed under "About"
+- Crash when selecting OBC Layout in English fixed
+- Fixed error "Download failed" from Android 10 onwards
+- Crash on negative EHC values fixed
+- No GPS dialog can be hidden
+- Internet check before determining address (led to system crash on certain devices)
+- Display of IBUS status on failed activation
+- USB connection check before reading encoding data
+
+2.2.1.1
+- Bugfix for background color & crash reports
+
+2.2.1.0
+- Bugfix server connection for Android < 7.1
+- Bugfixes for underground parking mode
+- Bugfix for LSZ light control (change instrument cluster light, LWR)
+- Search function for settings
+- Portrait mode can only be activated by setting
+- Position of interior temperature adjustable
+- Winter mode (starts with double click on vehicle picture if light sequence is selected, this can be empty)
+- function double click and long click editable
+- all light memories selectable for double click or long click
+- height change of the offset of the height control (EHC) (experimental feature! Start values must be read out via Deep OBD, Inpa recommended for correction)
+- BC background can now be customized (background image, transparency, background color)
+- Automatic adjustment of spacing and font size for Wide Layout
+- USB dialog if supported device connected but not selected for port
+- Option to ignore USB port when selecting USB devices
+- Detection if vehicle type in module differs from app
+- Module can now be activated and configured without BC license
+- Module mode added to disable single or all functions of the module
+- Import light sequences possible in all languages
+
+2.2.0.3
+- Automatically activate CH/LH in underground car park if no GPS Fix available
+- Smaller bug fixes
+
+2.2.0.2
+- Bug fixes, including activation with V6 interface
+- Input fields for e-mail address and error description for crash reports
+- Do not remove module added as hint during firmware update
+- Firmware update is only checked with module and no longer with interface
+
+2.2.0.1
+- Validation for entering the e-mail address when sending log files
+- Fixed some crashes and bugs
+- Added English translation for German texts
+- CD changer start/stop via button from radio
+- New language: Swedish
+
+2.2
+- Resler Module change settings & functions
+- App writes logs permanently to a file (can optionally be switched off, logs are automatically deleted after 7 days)
+- Send app logs from 'About' screen
+- Send logs directly without additional e-mail app
+- Assign functions for MFL control buttons via the app 
+- Adjustment of sliders in settings as in DSP
+- Improvements for DSP with fixed volume
+- DSP source automatically switches to CD changer on play
+- Functions for long press change to vehicle image (sport mode, light show, hydraulic tailgate open/close)
+- Toolbar in settings removed
+- Additional update check after WLAN has been connected
+- Change name of a service in Service screen
+- Lights that are controlled via diagnostics can also be seen in the app
+- New language: Serbian
+- Bugfixes
+
+2.1.4.2
+- Bugfixes (Crashs, Setting of units in vehicle information)
+- Automatic theme change via light switch
+- Light theme extended
+- Languages updated
+
+2.1.4.1
+- Bugfixes
+- Option to disable interior temperature
+
+2.1.4
+- Wide Screen Layout for middle vehicle can be selected and resized by double-clicking
+- Vehicle image no longer becomes pixelated
+- Calculation of tank capacity from range and consumption if no tank capacity is available (only High OBC)
+- consumption monitor with consumption reset every few minutes
+- Calculation of consumption and range from tank capacity and distance travelled at Low OBC possible
+- Oil temperature of Deep OBD also in IKE
+- GPS bugfix for Hal9k 4.0.1/4.0.2
+- Bugfix for turn signal indicator (hazard, fast flashing, double impulse)
+- Bugfix for oil level via Deep OBD at E46
+- Bugfix for some display errors
+- Bugfix for fixed DSP volume
+- Bug fixes for some crashes
+- Theme adjustments and adaptations for 10.25" display
+- Vehicle image also adapts to the theme colour
+- languages updated, sorted
+- New languages: Italian, Lithuanian
+- Hal9k Media Broadcast added
+- Selection of oil temperature or oil level is stored
+- No more double volume changes via steering wheel buttons
+- Display of the eKombi setup after clicking on value of oil temperature
+- Show I-BUS App data in iDrive launcher
+- CPU temperature and load in OBC screen
+- Display interior temperature for vehicles with LSZ (all others via Deep OBD, suitable config required)
+- Display fuel level via Deep OBD (suitable config required)
+- Automatic switch to front camera via PDC Switch on
+
+2.1.3.6
+- Request for notification access comes at each setting of the setting
+- Bugfixes at navi info from Google Maps on Android 6, loading language in vehicle information
+- Fixed some crashes
+- Vehicle image in the middle with wide screen
+
+2.1.3.5
+- Fixed crashes with hidden quick start bar, messages, reaching maximum light sequence, sports mode under Android < 6
+- Bugfixes for language selection and PDC screen switching
+- Prevents PDC switch from engaging reverse gear immediately
+- Bugfix for highway lights
+- Prevents overwriting of status from SHD
+- Show navigation information in IKE (Google Maps, Here WeGo, Magic Earth, Sygic)
+- Smooth volume transition when doors are closed
+- IKE requests can be deactivated individually 
+- Oil level can be calibrated to middle (short click) or max (long click) in vehicle information
+- Fuel level can be calibrated to the maximum with a short click on the value (offset to the set maximum value is set), reset with long click
+- Show CO2 emissions from consumption (click on unit) and CO2 mass emitted from total mileage (click on "Mileage")
+- Extended texts for activation
+- Display gearbox temperature and gear (Deep OBD)
+- Light Theme in sports mode completed
+- Launch screen at app start
+- Show Amazon Music title from notification
+
+2.1.3.4
+- Fixes a bug with the track bar in the OBC screen
+- Bugfix reset buttons in Russian language, language selection in English language
+- Russian and Spanish language updates
+
+2.1.3.3
+- Bugfixes PDC switch, communication to the interface, indicator display on PDC screen, Coding Coming home lights LSZ Facelift
+- Assign up to 10 apps via quick launch bar at bottom of screen (sipe up to open it)
+- Vehicle image only moves with 2 clicks within one second
+- Settings for track bar summarized
+
+2.1.3.2
+- Bugfixes PDC switch to foreground, Comfort closing, PDC overlay
+- Volume is reduced to reverse volume when doors are open
+- Stop app after ignition is switched off
+- Power calculation for R6 petrol engine via data from Deep OBD 
+
+2.1.3.1
+- Bugfixes oil temp. from ekombi&Deep OBD, pause at track change with SWB, times for aux heater, 
+- Delete app data via Settings
+- Button for sport mode in the menu
+- Some BC data can be stored until the next app start
+- 2nd automatically app start
+- Create loops in light control
+
+2.1.3
+
+- Bugfixes: Warnings (Oil level, service, voltage), button control(CD changer, light memory), back switch to I-BUS App, a.o.
+- Selection for BFD lights
+- DSP restart after DSP reset
+- Status of central locking is displayed in a small lock icon
+- Function and stability improvements
+- Engine temperature calculation with oil temperature, if available
+- Defective lights are not displayed in the vehicle image
+- Translations updated
+- PDC overlay shifts only after a long click
+- Default values for power calculation for first vehicle selection
+- Torque in OBC screen
+- Sport mode with analogue displays and 3 different layouts
+- Measure different times and display maximum values
+- Slave pointers show last maximum power and torque
+- New vehicle pictures: E46 Cabrio, E85 Roadster, E86 Coupé
+
+2.1.2.1
+
+- Bugfixes: Crashs at restart of the app, low beam when active lights are disabled
+
+2.1.2
+
+- Bugfixes control E46 FL parking light rear left, Widget, CD changer display, Low BC light display, shift of distances at hidden speed, last BC data
+- Christmas features removed
+- TFL, highway lights in vehicle picture
+- Select USB interface
+- Hide rear open windows
+- Graphics for rear open windows on E46 Compact and Coupé
+- Backswitch to I-BUS App from AVIN App when starting the CD changer
+- Show PDC popup via other apps and RFK (moveable, change size with 2x click)
+- Gong warning when temperatures show red
+- DSP button for Low BC
+- Last consumption reset is at current time at first app start
+- Update files have a version name and can be overwritten.
+- Polish update
+- Show/hide PDC buttons via settings
+- DSP Improvements
+- Oil temperature/level can be retrieved via Deep OBD from all E46 (TÖNS must work)
+- Activated license visible under Unlock
+
+2.1.1
+
+- Read complete Deep OBD configurations
+- Change Deep OBD pages via the I-BUS app (replace !PAGE_NAME with real page name)
+- Move and hide/show data in the on-board computer
+- Show open windows in the vehicle graphic
+- Bugfixes, e.g. for E46 sunroof display, panic function, E46 coolant temperature for engine off 
+- Language updates, Croatian, Norwegian added
+- Highway light (automatic low beam from a certain speed)
+- Panic button is also triggered by long click on vehicle image and extra button in control screen
+- Display current lighting + cornering light in vehicle image
+- Delay for waiting for dimmer values during automatic app start can be deactivated
+- Christmas features
+
+2.1.0.1
+
+- Bugfixes (DSP, lights display, crashs)
+- Updated languages
+
+2.1
+
+- MFL control extended (works like with Canbusbox)
+- Bugfix comfort blinking + unlocking at P + minor errors
+- 1. characters in music information in the IKE remain in place longer
+- OEM CD changer control (connection via AV-IN, CD changer via buttons 1-6 possible)
+- Automatic reset of consumption/average only after at least 30 minutes of standstill
+- DSP button enlarged
+- New DSP button function: short click -> start DSP, long click -> open DSP screen
+- DSP delay is also active at first start
+- fixed DSP volume improved
+- Mileage adjustable up to 255 km
+- Vehicle information extended by tabs: Service, Check Control, Lights
+- Service display (similar to iDrive) with self-selectable intervals (month and/or km)
+- Gong and notification at startup when service expires
+- Display and delete last Check Control messages (Not for E46/E83/E85, Low BC)
+- show defective and active lights
+- automatic playback during automatic app start of Poweramp or Spotify
+- Start light memory 1-6 with buttons 1-6 (only if CD changer is not playing)
+- PDC setting, for PDC switch in the foreground
+- Comfort closing without window (SHD only)
+- Dimming value of ambient lighting always at maximum with active TFL
+- New languages: Czech, trad. Chinese
+- Query time for voltage+oil temperature reduced again
+- OEM memo function for beeping every hour
+- Spotify title display improved
+- Play time as a bar for Spotify
+- 4-digit range indicator
+- Automatic export of settings/data at each start (App must have access to memory)
+- fixed USB permission window and automatic start after reboot for Android > 7 (thanks to MikhailZap)
+- Option for LM E38 (BJ < 96)
+- Revision of the programmable times for auxiliary heating/ventilation
+- MID screen for control as with MID (start via control screen)
+- Programming auxiliary heating and times with Low BC
+- Set clock and date via MID for High and Low BC
+- Hide limit in Low BC
+- Hide mirror fold/unfold buttons
+- Hide mirror moving buttons in PDC screen
+- Mirror moving buttons are switching the side if RHD is active
+- Change DSP source to CD changer
+- Added current values of some settings in summary
+- Added current speed unit for limit
+
+
+
+2.0.3
+
+- Amazon Music music informations
+- Language adaptions for Dutch, Hungarian
+- Slovenian + Turkish added (Italian partially, only selectable via system language)
+- Information on consumption values and average (last reset, travel time/distance, automatic reset)
+- Adjustable font size of clock, GPS data and title information
+- Clock formatting customizable
+- Change between oil level and oil temperature with a click
+- Deep OBD values in the OBC screen: Engine speed, Speed, Voltage + Boost, Power, Lambda (M57 only)
+- Bugfixes: PDC, if control is hidden + control mirrors on E46 + change of the tabs + warning of voltage + comfort blinking
+- Added about screen in the menu 
+- Unlocking with "P" as an additional function
+- Automatic start of another app + switch back after 5 s
+- New widget + selection which data in the widget
+- Split screen revised + data selectable in the split screen
+- PDC in split screen upright
+
+
+
+2.0.2
+
+- Bugfix permanent activation + Spanish + low voltage + start signal ignition off + start delay + toolbar size + volume with steering wheel buttons
+- Added Dutch, Greek and Hungarian languages
+- Vehicle image for controlled lights in the lighting control system (E39 Sedan)
+- Language adaptations
+- Display title information in the top or bottom of the onboard computer 
+- Sunroof comfort closing can be deactivated separately
+- New telegram for E46 sunroof module + comfort closing
+- Automatic curb and mirror folding for E46 (mirror modules must be available)
+- Time stamp in expert mode + send log by e-mail
+- Test the selected consumer shutdown telegram in the settings
+- Modification to the comfort closing
+- A2DP music information via Bluetooth
+- Hide PDC and/or control screen
+
+2.0.1
+
+- Bugfix radio frequencies
+- Bugfix PDC display + extended PDC display
+- Bugfix activation on Android 4.4/5.1
+- Bugfixes for crashes
+- Bugfixes DSP + optional volume buttons + DSP start button + revision of volume controls + DSP start delay over consumer shutdown
+- Code entry only with numeric keypad
+- Sunroof adjustment for E46
+- Power and operating temperature can be faded out separately
+- Toolbar size adjustable
+- Garage mode (disconnects the interface as long as it is active)
+- Time for comfort closing adjustable
+- Volume can also remain actively reduced in forward gear with PDC
+- SDVC (speed dependent volume control, PX5/PX3 only)
+- Time when starting the automatic mirror automatic slightly shortened
+- language French added
+- Hiding the bonnet is working now
+- E46 Compact, E83 X3 as vehicle image
+- Scale for oil level indicator
+- low oil level and voltage warning message
+- Light Theme extended
+- Display speakers volume at volume change
+- Full screen is switched off by default
+- Activate/deactivate mirror folding by pressing and holding down folding in/out
+
+2.0
+
+- New layout for many screens
+- Arrangement of BC data changed
+- Indicates when the engine is warm (must be adapted to the vehicle)
+- Power display via GPS data (must be adapted to the vehicle)
+- Filling bar display for engine at operating temperature, speed, speed, tank contents, oil temperature, coolant temperature, power
+- Transparency of filling bars adjustable, 100 = invisible
+- New graphics for BMW E38, E39(Sedan, Touring), E46(Sedan, Touring, Coupé), E53 and Range Rover L332
+- Layouts now adapt to screen size (except old ones)
+- change of font size possible
+- Adjustment of the distances from the top/right/left of the on-board computer
+- Different themes with different colors
+- Optional full screen mode
+- Import/Export of App settings
+- Operating temperature adjustable for coolant
+- Voltage adjustable via factor
+- OEM code function for locking the vehicle
+- Set code automatically
+- OEM Prog function to adjust the displayed data in the station wagon
+- Bugfix toolbar display
+- Expert mode for displaying I-Bus telegrams and power calculation
+- Title of the current screen is displayed in the toolbar (except BC and DSP screen)
+- MID emulation for interrogation of the on-board computer data and programming of the stationary ventilation/heating
+- Display of music broadcasts as pop-up and/or in IKE, radio frequency and current title in the media player for PX3/PX5 models, track title and artist from Poweramp and Spotify, station and title from ZOU-DAB+ App
+- Notification with App icon in the status bar when the app is connected to the interface
+- New look for pop-ups
+- New PDC graphics with color gradient and 5 levels
+- PDC spacing is also displayed when the app is closed
+- App is opened when PDC is active and then closed again
+- Control media/caller volume (tablet/smartphone only) and tracks in the current player via steering wheel buttons
+- Display oil temperature via eCombi module or Deep OBD (M52TU/M54/S54 only) on the on-board computer 
+- Select times when Coming/Leaving Home is active
+- Change the memory for Coming/ Leaving Home in the settings
+- Displaying the time on the on-board computer
+- Gong at high speed and cold motor (speed adjustable)
+- Maximum speed for Progressbar adjustable
+- Layout is rearranged if values are hidden
+- Parking light at the rear and ambient light can be switched on at TFL
+- Layout for MultiWindow mode with automatic switching (from Android 7)
+- Adjustable stopping time for cornering light
+- Encoder extension for E46/E83 LSZ and new LCM coding values
+- Coding completely revised
+- Encoding can be saved as backup
+- Adjustable IKE scroll speed
+- Window can be closed at adjustable speed
+- BFD can be activated via rear fog lamp and indicator if it is coded in the estate car
+- With active BFD message in the combi and flashing from the PDC
+- DSP coding 
+- DSP settings screen
+- DSP start level adjustable via settings
+- DSP delay at second start adjustable
+- Set radio volume for DSP (PX5/PX3 devices only)
+- Elements in multi-select list (coding, light control) can now be clicked anywhere
+- Connection is no longer interrupted when another USB device is unplugged
+- Changing the volume in reverse (PX5/PX3 devices only)
+- Ambient light and license plate light in light control added
+- Added reversing light and rear fog lamps for home lighting
+- Tippblinken & cornering light revised
+- BMW model can be subsequently modified
+- GPS authorization only comes after model selection
+- Selection of VA telegram
+- Selection ZV telegram
+- Selection of sunroof telegram
+- Displayed DAB+ broadcasts can be selected
+- Daytime running light via ambient light and parking light at the rear possible
+- PDC coding
+- New activation with automatic check at startup
+- Security improvements
+- General bugfixes
+- Mirroring of driver and passenger sides
+- Send crash report in case of app crash
+- Revision of consumer disconnection
+- Select Coming Home Start signal
+- New appearance of DSP screens
+- 

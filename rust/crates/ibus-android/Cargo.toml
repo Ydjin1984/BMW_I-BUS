@@ -1,0 +1,61 @@
+[package]
+name = "ibus-android"
+description = "Точка входа I-BUS RE для Android: NativeActivity + eframe."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "ibus_android"
+# cdylib — то, что грузит Android; rlib нужен, чтобы крейт собирался и на десктопе
+# (полезно для `cargo check --workspace` без NDK).
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+ibus-app = { path = "../ibus-app" }
+
+[target.'cfg(target_os = "android")'.dependencies]
+winit = { version = "0.30", features = ["android-native-activity"] }
+
+# Конфигурация APK для `cargo-apk` 0.10 (схема ndk-build 0.10).
+# Старые ключи (target_sdk_version, application.activity как массив) в 0.10
+# больше не принимаются: SDK-версии живут в [.sdk], активность — одна таблица.
+[package.metadata.android]
+apk_name = "ibus-re"
+package = "com.ibus.re"
+build_targets = ["aarch64-linux-android"]
+version_code = 1
+version_name = "0.1.0"
+# Значки всех плотностей: папка в формате Android res/
+resources = "../../assets/android"
+
+[package.metadata.android.sdk]
+min_sdk_version = 26
+target_sdk_version = 34
+
+[[package.metadata.android.uses_feature]]
+name = "android.hardware.usb.host"
+required = true
+
+[[package.metadata.android.uses_feature]]
+name = "android.hardware.usb.device"
+required = false
+
+[package.metadata.android.application]
+label = "I-BUS RE"
+icon = "@mipmap/ic_launcher"
+extract_native_libs = true
+
+[package.metadata.android.application.activity]
+name = "android.app.NativeActivity"
+orientation = "sensorLandscape"
+config_changes = "orientation|keyboardHidden|screenSize|density"
+exported = true
+
+[[package.metadata.android.application.activity.meta_data]]
+name = "android.app.lib_name"
+value = "ibus_android"
+
+[[package.metadata.android.application.activity.intent_filter]]
+actions = ["android.intent.action.MAIN"]
+categories = ["android.intent.category.LAUNCHER"]

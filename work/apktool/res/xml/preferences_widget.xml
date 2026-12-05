@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <MultiSelectListPreference android:title="@string/WidgetValues" android:key="@string/Key_WidgetValues" android:summary="@string/WidgetValues_summary" android:defaultValue="@array/empty_array" />
+</PreferenceScreen>

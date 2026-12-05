@@ -1,0 +1,725 @@
+package com.google.android.material.internal;
+
+import android.animation.TimeInterpolator;
+import android.content.res.ColorStateList;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Color;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.graphics.Typeface;
+import android.os.Build;
+import android.text.Layout;
+import android.text.StaticLayout;
+import android.text.TextPaint;
+import android.text.TextUtils;
+import android.util.Log;
+import android.view.View;
+import b.g.l.b0;
+
+/* JADX INFO: compiled from: CollapsingTextHelper.java */
+/* JADX INFO: loaded from: classes.dex */
+public final class a {
+    private static final boolean f6785a;
+    private static final Paint f6786b;
+    private Typeface A;
+    private c.b.a.b.z.a B;
+    private c.b.a.b.z.a C;
+    private CharSequence D;
+    private CharSequence E;
+    private boolean F;
+    private boolean H;
+    private Bitmap I;
+    private Paint J;
+    private float K;
+    private float L;
+    private int[] M;
+    private boolean N;
+    private final TextPaint O;
+    private final TextPaint P;
+    private TimeInterpolator Q;
+    private TimeInterpolator R;
+    private float S;
+    private float T;
+    private float U;
+    private ColorStateList V;
+    private float W;
+    private float X;
+    private float Y;
+    private ColorStateList Z;
+    private float a0;
+    private float b0;
+    private final View f6787c;
+    private StaticLayout c0;
+    private boolean f6788d;
+    private float d0;
+    private float f6789e;
+    private float e0;
+    private boolean f6790f;
+    private float f0;
+    private float f6791g;
+    private CharSequence g0;
+    private float f6792h;
+    private int f6793i;
+    private final Rect j;
+    private final Rect k;
+    private final RectF l;
+    private ColorStateList q;
+    private ColorStateList r;
+    private float s;
+    private float t;
+    private float u;
+    private float v;
+    private float w;
+    private float x;
+    private Typeface y;
+    private Typeface z;
+    private int m = 16;
+    private int n = 16;
+    private float o = 15.0f;
+    private float p = 15.0f;
+    private boolean G = true;
+    private int h0 = 1;
+    private float i0 = 0.0f;
+    private float j0 = 1.0f;
+    private int k0 = m.f6832a;
+    /* JADX INFO: compiled from: CollapsingTextHelper.java */
+    class C0177a implements c.b.a.b.z.a.InterfaceC0088a {
+        C0177a() {
+        }
+
+        @Override // c.b.a.b.z.a.InterfaceC0088a
+        public void a(Typeface typeface) {
+            a.this.R(typeface);
+        }
+    }
+
+    static {
+        f6785a = Build.VERSION.SDK_INT < 18;
+        Paint paint = null;
+        f6786b = null;
+        if (0 != 0) {
+            paint.setAntiAlias(true);
+            paint.setColor(-65281);
+        }
+    }
+
+    public a(View view) {
+        this.f6787c = view;
+        TextPaint textPaint = new TextPaint(129);
+        this.O = textPaint;
+        this.P = new TextPaint(textPaint);
+        this.k = new Rect();
+        this.j = new Rect();
+        this.l = new RectF();
+        this.f6792h = f();
+    }
+
+    private void A(TextPaint textPaint) {
+        textPaint.setTextSize(this.o);
+        textPaint.setTypeface(this.z);
+        if (Build.VERSION.SDK_INT >= 21) {
+            textPaint.setLetterSpacing(this.b0);
+        }
+    }
+
+    private void B(float f2) {
+        if (this.f6790f) {
+            this.l.set(f2 < this.f6792h ? this.j : this.k);
+            return;
+        }
+        this.l.left = G(this.j.left, this.k.left, f2, this.Q);
+        this.l.top = G(this.s, this.t, f2, this.Q);
+        this.l.right = G(this.j.right, this.k.right, f2, this.Q);
+        this.l.bottom = G(this.j.bottom, this.k.bottom, f2, this.Q);
+    }
+
+    private static boolean C(float f2, float f3) {
+        return Math.abs(f2 - f3) < 0.001f;
+    }
+
+    private boolean D() {
+        return b0.D(this.f6787c) == 1;
+    }
+
+    private boolean F(CharSequence charSequence, boolean z) {
+        return (z ? b.g.j.e.f3125d : b.g.j.e.f3124c).a(charSequence, 0, charSequence.length());
+    }
+
+    private static float G(float f2, float f3, float f4, TimeInterpolator timeInterpolator) {
+        if (timeInterpolator != null) {
+            f4 = timeInterpolator.getInterpolation(f4);
+        }
+        return c.b.a.b.m.a.a(f2, f3, f4);
+    }
+
+    private static boolean K(Rect rect, int i2, int i3, int i4, int i5) {
+        return rect.left == i2 && rect.top == i3 && rect.right == i4 && rect.bottom == i5;
+    }
+
+    private void O(float f2) {
+        this.d0 = f2;
+        b0.h0(this.f6787c);
+    }
+
+    private boolean S(Typeface typeface) {
+        c.b.a.b.z.a aVar = this.C;
+        if (aVar != null) {
+            aVar.c();
+        }
+        if (this.y == typeface) {
+            return false;
+        }
+        this.y = typeface;
+        return true;
+    }
+
+    private void V(float f2) {
+        this.e0 = f2;
+        b0.h0(this.f6787c);
+    }
+
+    private boolean Z(Typeface typeface) {
+        c.b.a.b.z.a aVar = this.B;
+        if (aVar != null) {
+            aVar.c();
+        }
+        if (this.z == typeface) {
+            return false;
+        }
+        this.z = typeface;
+        return true;
+    }
+
+    private static int a(int i2, int i3, float f2) {
+        float f3 = 1.0f - f2;
+        return Color.argb((int) ((Color.alpha(i2) * f3) + (Color.alpha(i3) * f2)), (int) ((Color.red(i2) * f3) + (Color.red(i3) * f2)), (int) ((Color.green(i2) * f3) + (Color.green(i3) * f2)), (int) ((Color.blue(i2) * f3) + (Color.blue(i3) * f2)));
+    }
+
+    private void b(boolean z) {
+        StaticLayout staticLayout;
+        float f2 = this.L;
+        j(this.p, z);
+        CharSequence charSequence = this.E;
+        if (charSequence != null && (staticLayout = this.c0) != null) {
+            this.g0 = TextUtils.ellipsize(charSequence, this.O, staticLayout.getWidth(), TextUtils.TruncateAt.END);
+        }
+        CharSequence charSequence2 = this.g0;
+        float lineStart = 0.0f;
+        float fMeasureText = charSequence2 != null ? this.O.measureText(charSequence2, 0, charSequence2.length()) : 0.0f;
+        int iB = b.g.l.h.b(this.n, this.F ? 1 : 0);
+        int i2 = iB & 112;
+        if (i2 == 48) {
+            this.t = this.k.top;
+        } else if (i2 != 80) {
+            this.t = this.k.centerY() - ((this.O.descent() - this.O.ascent()) / 2.0f);
+        } else {
+            this.t = this.k.bottom + this.O.ascent();
+        }
+        int i3 = iB & 8388615;
+        if (i3 == 1) {
+            this.v = this.k.centerX() - (fMeasureText / 2.0f);
+        } else if (i3 != 5) {
+            this.v = this.k.left;
+        } else {
+            this.v = this.k.right - fMeasureText;
+        }
+        j(this.o, z);
+        StaticLayout staticLayout2 = this.c0;
+        float height = staticLayout2 != null ? staticLayout2.getHeight() : 0.0f;
+        CharSequence charSequence3 = this.E;
+        float fMeasureText2 = charSequence3 != null ? this.O.measureText(charSequence3, 0, charSequence3.length()) : 0.0f;
+        StaticLayout staticLayout3 = this.c0;
+        if (staticLayout3 != null && this.h0 > 1) {
+            fMeasureText2 = staticLayout3.getWidth();
+        }
+        StaticLayout staticLayout4 = this.c0;
+        if (staticLayout4 != null) {
+            lineStart = this.h0 > 1 ? staticLayout4.getLineStart(0) : staticLayout4.getLineLeft(0);
+        }
+        this.f0 = lineStart;
+        int iB2 = b.g.l.h.b(this.m, this.F ? 1 : 0);
+        int i4 = iB2 & 112;
+        if (i4 == 48) {
+            this.s = this.j.top;
+        } else if (i4 != 80) {
+            this.s = this.j.centerY() - (height / 2.0f);
+        } else {
+            this.s = (this.j.bottom - height) + this.O.descent();
+        }
+        int i5 = iB2 & 8388615;
+        if (i5 == 1) {
+            this.u = this.j.centerX() - (fMeasureText2 / 2.0f);
+        } else if (i5 != 5) {
+            this.u = this.j.left;
+        } else {
+            this.u = this.j.right - fMeasureText2;
+        }
+        k();
+        b0(f2);
+    }
+
+    private void b0(float f2) {
+        i(f2);
+        boolean z = f6785a && this.K != 1.0f;
+        this.H = z;
+        if (z) {
+            o();
+        }
+        b0.h0(this.f6787c);
+    }
+
+    private void d() {
+        h(this.f6789e);
+    }
+
+    private float e(float f2) {
+        float f3 = this.f6792h;
+        return f2 <= f3 ? c.b.a.b.m.a.b(1.0f, 0.0f, this.f6791g, f3, f2) : c.b.a.b.m.a.b(0.0f, 1.0f, f3, 1.0f, f2);
+    }
+
+    private float f() {
+        float f2 = this.f6791g;
+        return f2 + ((1.0f - f2) * 0.5f);
+    }
+
+    private boolean g(CharSequence charSequence) {
+        boolean zD = D();
+        return this.G ? F(charSequence, zD) : zD;
+    }
+
+    private void h(float f2) {
+        float f3;
+        B(f2);
+        if (!this.f6790f) {
+            this.w = G(this.u, this.v, f2, this.Q);
+            this.x = G(this.s, this.t, f2, this.Q);
+            b0(G(this.o, this.p, f2, this.R));
+            f3 = f2;
+        } else if (f2 < this.f6792h) {
+            this.w = this.u;
+            this.x = this.s;
+            b0(this.o);
+            f3 = 0.0f;
+        } else {
+            this.w = this.v;
+            this.x = this.t - Math.max(0, this.f6793i);
+            b0(this.p);
+            f3 = 1.0f;
+        }
+        TimeInterpolator timeInterpolator = c.b.a.b.m.a.f4096b;
+        O(1.0f - G(0.0f, 1.0f, 1.0f - f2, timeInterpolator));
+        V(G(1.0f, 0.0f, f2, timeInterpolator));
+        if (this.r != this.q) {
+            this.O.setColor(a(w(), u(), f3));
+        } else {
+            this.O.setColor(u());
+        }
+        if (Build.VERSION.SDK_INT >= 21) {
+            float f4 = this.a0;
+            float f5 = this.b0;
+            if (f4 != f5) {
+                this.O.setLetterSpacing(G(f5, f4, f2, timeInterpolator));
+            } else {
+                this.O.setLetterSpacing(f4);
+            }
+        }
+        this.O.setShadowLayer(G(this.W, this.S, f2, null), G(this.X, this.T, f2, null), G(this.Y, this.U, f2, null), a(v(this.Z), v(this.V), f2));
+        if (this.f6790f) {
+            this.O.setAlpha((int) (e(f2) * 255.0f));
+        }
+        b0.h0(this.f6787c);
+    }
+
+    private boolean h0() {
+        return this.h0 > 1 && (!this.F || this.f6790f) && !this.H;
+    }
+
+    private void i(float f2) {
+        j(f2, false);
+    }
+
+    private void j(float f2, boolean z) {
+        boolean z2;
+        float f3;
+        boolean z3;
+        if (this.D == null) {
+            return;
+        }
+        float fWidth = this.k.width();
+        float fWidth2 = this.j.width();
+        if (C(f2, this.p)) {
+            f3 = this.p;
+            this.K = 1.0f;
+            Typeface typeface = this.A;
+            Typeface typeface2 = this.y;
+            if (typeface != typeface2) {
+                this.A = typeface2;
+                z3 = true;
+            } else {
+                z3 = false;
+            }
+        } else {
+            float f4 = this.o;
+            Typeface typeface3 = this.A;
+            Typeface typeface4 = this.z;
+            if (typeface3 != typeface4) {
+                this.A = typeface4;
+                z2 = true;
+            } else {
+                z2 = false;
+            }
+            if (C(f2, f4)) {
+                this.K = 1.0f;
+            } else {
+                this.K = f2 / this.o;
+            }
+            float f5 = this.p / this.o;
+            fWidth = (!z && fWidth2 * f5 > fWidth) ? Math.min(fWidth / f5, fWidth2) : fWidth2;
+            f3 = f4;
+            z3 = z2;
+        }
+        if (fWidth > 0.0f) {
+            z3 = this.L != f3 || this.N || z3;
+            this.L = f3;
+            this.N = false;
+        }
+        if (this.E == null || z3) {
+            this.O.setTextSize(this.L);
+            this.O.setTypeface(this.A);
+            this.O.setLinearText(this.K != 1.0f);
+            this.F = g(this.D);
+            StaticLayout staticLayoutL = l(h0() ? this.h0 : 1, fWidth, this.F);
+            this.c0 = staticLayoutL;
+            this.E = staticLayoutL.getText();
+        }
+    }
+
+    private void k() {
+        Bitmap bitmap = this.I;
+        if (bitmap != null) {
+            bitmap.recycle();
+            this.I = null;
+        }
+    }
+
+    private StaticLayout l(int i2, float f2, boolean z) {
+        StaticLayout staticLayoutA;
+        try {
+            staticLayoutA = m.c(this.D, this.O, (int) f2).e(TextUtils.TruncateAt.END).h(z).d(Layout.Alignment.ALIGN_NORMAL).g(false).j(i2).i(this.i0, this.j0).f(this.k0).a();
+        } catch (m.a e2) {
+            Log.e("CollapsingTextHelper", e2.getCause().getMessage(), e2);
+            staticLayoutA = null;
+        }
+        return (StaticLayout) b.g.k.h.f(staticLayoutA);
+    }
+
+    private void n(Canvas canvas, float f2, float f3) {
+        int alpha = this.O.getAlpha();
+        canvas.translate(f2, f3);
+        float f4 = alpha;
+        this.O.setAlpha((int) (this.e0 * f4));
+        this.c0.draw(canvas);
+        this.O.setAlpha((int) (this.d0 * f4));
+        int lineBaseline = this.c0.getLineBaseline(0);
+        CharSequence charSequence = this.g0;
+        float f5 = lineBaseline;
+        canvas.drawText(charSequence, 0, charSequence.length(), 0.0f, f5, this.O);
+        if (this.f6790f) {
+            return;
+        }
+        String strTrim = this.g0.toString().trim();
+        if (strTrim.endsWith("…")) {
+            strTrim = strTrim.substring(0, strTrim.length() - 1);
+        }
+        String str = strTrim;
+        this.O.setAlpha(alpha);
+        canvas.drawText(str, 0, Math.min(this.c0.getLineEnd(0), str.length()), 0.0f, f5, (Paint) this.O);
+    }
+
+    private void o() {
+        if (this.I != null || this.j.isEmpty() || TextUtils.isEmpty(this.E)) {
+            return;
+        }
+        h(0.0f);
+        int width = this.c0.getWidth();
+        int height = this.c0.getHeight();
+        if (width <= 0 || height <= 0) {
+            return;
+        }
+        this.I = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888);
+        this.c0.draw(new Canvas(this.I));
+        if (this.J == null) {
+            this.J = new Paint(3);
+        }
+    }
+
+    private float s(int i2, int i3) {
+        if (i3 == 17 || (i3 & 7) == 1) {
+            return (i2 / 2.0f) - (c() / 2.0f);
+        }
+        if ((i3 & 8388613) == 8388613 || (i3 & 5) == 5) {
+            return this.F ? this.k.left : this.k.right - c();
+        }
+        return this.F ? this.k.right - c() : this.k.left;
+    }
+
+    private float t(RectF rectF, int i2, int i3) {
+        if (i3 == 17 || (i3 & 7) == 1) {
+            return (i2 / 2.0f) + (c() / 2.0f);
+        }
+        if ((i3 & 8388613) == 8388613 || (i3 & 5) == 5) {
+            return this.F ? rectF.left + c() : this.k.right;
+        }
+        return this.F ? this.k.right : rectF.left + c();
+    }
+
+    private int v(ColorStateList colorStateList) {
+        if (colorStateList == null) {
+            return 0;
+        }
+        int[] iArr = this.M;
+        return iArr != null ? colorStateList.getColorForState(iArr, 0) : colorStateList.getDefaultColor();
+    }
+
+    private int w() {
+        return v(this.q);
+    }
+
+    private void z(TextPaint textPaint) {
+        textPaint.setTextSize(this.p);
+        textPaint.setTypeface(this.y);
+        if (Build.VERSION.SDK_INT >= 21) {
+            textPaint.setLetterSpacing(this.a0);
+        }
+    }
+
+    public final boolean E() {
+        ColorStateList colorStateList;
+        ColorStateList colorStateList2 = this.r;
+        return (colorStateList2 != null && colorStateList2.isStateful()) || ((colorStateList = this.q) != null && colorStateList.isStateful());
+    }
+
+    void H() {
+        this.f6788d = this.k.width() > 0 && this.k.height() > 0 && this.j.width() > 0 && this.j.height() > 0;
+    }
+
+    public void I() {
+        J(false);
+    }
+
+    public void J(boolean z) {
+        if ((this.f6787c.getHeight() <= 0 || this.f6787c.getWidth() <= 0) && !z) {
+            return;
+        }
+        b(z);
+        d();
+    }
+
+    public void L(int i2, int i3, int i4, int i5) {
+        if (K(this.k, i2, i3, i4, i5)) {
+            return;
+        }
+        this.k.set(i2, i3, i4, i5);
+        this.N = true;
+        H();
+    }
+
+    public void M(Rect rect) {
+        L(rect.left, rect.top, rect.right, rect.bottom);
+    }
+
+    public void N(int i2) {
+        c.b.a.b.z.d dVar = new c.b.a.b.z.d(this.f6787c.getContext(), i2);
+        ColorStateList colorStateList = dVar.f4170a;
+        if (colorStateList != null) {
+            this.r = colorStateList;
+        }
+        float f2 = dVar.n;
+        if (f2 != 0.0f) {
+            this.p = f2;
+        }
+        ColorStateList colorStateList2 = dVar.f4173d;
+        if (colorStateList2 != null) {
+            this.V = colorStateList2;
+        }
+        this.T = dVar.f4178i;
+        this.U = dVar.j;
+        this.S = dVar.k;
+        this.a0 = dVar.m;
+        c.b.a.b.z.a aVar = this.C;
+        if (aVar != null) {
+            aVar.c();
+        }
+        this.C = new c.b.a.b.z.a(new C0177a(), dVar.e());
+        dVar.h(this.f6787c.getContext(), this.C);
+        I();
+    }
+
+    public void P(ColorStateList colorStateList) {
+        if (this.r != colorStateList) {
+            this.r = colorStateList;
+            I();
+        }
+    }
+
+    public void Q(int i2) {
+        if (this.n != i2) {
+            this.n = i2;
+            I();
+        }
+    }
+
+    public void R(Typeface typeface) {
+        if (S(typeface)) {
+            I();
+        }
+    }
+
+    public void T(int i2, int i3, int i4, int i5) {
+        if (K(this.j, i2, i3, i4, i5)) {
+            return;
+        }
+        this.j.set(i2, i3, i4, i5);
+        this.N = true;
+        H();
+    }
+
+    public void U(Rect rect) {
+        T(rect.left, rect.top, rect.right, rect.bottom);
+    }
+
+    public void W(ColorStateList colorStateList) {
+        if (this.q != colorStateList) {
+            this.q = colorStateList;
+            I();
+        }
+    }
+
+    public void X(int i2) {
+        if (this.m != i2) {
+            this.m = i2;
+            I();
+        }
+    }
+
+    public void Y(float f2) {
+        if (this.o != f2) {
+            this.o = f2;
+            I();
+        }
+    }
+
+    public void a0(float f2) {
+        float fA = b.g.g.a.a(f2, 0.0f, 1.0f);
+        if (fA != this.f6789e) {
+            this.f6789e = fA;
+            d();
+        }
+    }
+
+    public float c() {
+        if (this.D == null) {
+            return 0.0f;
+        }
+        z(this.P);
+        TextPaint textPaint = this.P;
+        CharSequence charSequence = this.D;
+        return textPaint.measureText(charSequence, 0, charSequence.length());
+    }
+
+    public void c0(TimeInterpolator timeInterpolator) {
+        this.Q = timeInterpolator;
+        I();
+    }
+
+    public final boolean d0(int[] iArr) {
+        this.M = iArr;
+        if (!E()) {
+            return false;
+        }
+        I();
+        return true;
+    }
+
+    public void e0(CharSequence charSequence) {
+        if (charSequence == null || !TextUtils.equals(this.D, charSequence)) {
+            this.D = charSequence;
+            this.E = null;
+            k();
+            I();
+        }
+    }
+
+    public void f0(TimeInterpolator timeInterpolator) {
+        this.R = timeInterpolator;
+        I();
+    }
+
+    public void g0(Typeface typeface) {
+        boolean zS = S(typeface);
+        boolean Z = Z(typeface);
+        if (zS || Z) {
+            I();
+        }
+    }
+
+    public void m(Canvas canvas) {
+        int iSave = canvas.save();
+        if (this.E == null || !this.f6788d) {
+            return;
+        }
+        float lineStart = (this.w + (this.h0 > 1 ? this.c0.getLineStart(0) : this.c0.getLineLeft(0))) - (this.f0 * 2.0f);
+        this.O.setTextSize(this.L);
+        float f2 = this.w;
+        float f3 = this.x;
+        boolean z = this.H && this.I != null;
+        float f4 = this.K;
+        if (f4 != 1.0f && !this.f6790f) {
+            canvas.scale(f4, f4, f2, f3);
+        }
+        if (z) {
+            canvas.drawBitmap(this.I, f2, f3, this.J);
+            canvas.restoreToCount(iSave);
+            return;
+        }
+        if (!h0() || (this.f6790f && this.f6789e <= this.f6792h)) {
+            canvas.translate(f2, f3);
+            this.c0.draw(canvas);
+        } else {
+            n(canvas, lineStart, f3);
+        }
+        canvas.restoreToCount(iSave);
+    }
+
+    public void p(RectF rectF, int i2, int i3) {
+        this.F = g(this.D);
+        rectF.left = s(i2, i3);
+        rectF.top = this.k.top;
+        rectF.right = t(rectF, i2, i3);
+        rectF.bottom = this.k.top + r();
+    }
+
+    public ColorStateList q() {
+        return this.r;
+    }
+
+    public float r() {
+        z(this.P);
+        return -this.P.ascent();
+    }
+
+    public int u() {
+        return v(this.r);
+    }
+
+    public float x() {
+        A(this.P);
+        return -this.P.ascent();
+    }
+
+    public float y() {
+        return this.f6789e;
+    }
+}

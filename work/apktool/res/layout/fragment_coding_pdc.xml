@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="horizontal" android:id="@id/scollviewpdc" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TableLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TableRow android:id="@id/row1" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/grey" android:id="@id/PDC_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+        </TableRow>
+        <TableRow android:id="@id/row2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/grey" android:id="@id/successPDC" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+        </TableRow>
+        <TableRow android:id="@id/row3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/PDCSwitchOnFirstTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/PDCSwitchOnNotificationFirstTime" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_SwitchOnFirstTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/PDCSwitchOnEachTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/PDCSwitchOnNotificationEachTime" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_SwitchOnEachTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/PDCSwitchOff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/PDCSwitchOffNotification" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_SwitchOff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/PDCPushButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/PDCPushButtonNotification" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_PushButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row7" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/PDCRearSound" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/PDCRearVolume" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_RearSound" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/PDCActivat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/PDCActivDeactiv" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_PDCActivate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+    </TableLayout>
+</ScrollView>

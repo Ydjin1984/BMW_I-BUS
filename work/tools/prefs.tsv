@@ -1,0 +1,303 @@
+﻿file	screen	type	key_ref	key	title_ref	title_en	title_ru	default
+preferences.xml		SearchPreference	searchPreference	searchPreference				
+preferences.xml	General app settings > General app settings	SwitchPreference	@string/Key_USB_Connection	USB connected	@string/USB_Connection_title	USB Connection	USB подключен	false
+preferences.xml	General app settings > General app settings	ListPreference	@string/Key_USBDevice	USB device	@string/USBDevice	USB device	USB-устройство	
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_IgnoreUSBPort	Ignore USB Port	@string/IgnoreUSBPort	Ignore USB Port	<MISSING:IgnoreUSBPort>	false
+preferences.xml	General app settings > General app settings	ListPreference	@string/Key_language	language	@string/title_language	Change language	Изменить язык / Change language	
+preferences.xml	General app settings > General app settings	ListPreference	@string/Key_FontSize	Font size	@string/FontSize	Font size	Размер шрифта	22
+preferences.xml	General app settings > General app settings	ListPreference	@string/Key_Theme	Theme	@string/Theme	Themes	Темы	Dark
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_AutomaticThemeChange	Automatic theme change	@string/AutomaticThemeChange	Automatic theme change	<MISSING:AutomaticThemeChange>	false
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_Fullscreen	Fullscreen	@string/Fullscreen	App fullscreen	Полноэкранный режим приложения	false
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_ForceLandscapeMode	Force Landscape Mode	@string/ForceLandscapeMode	Force Landscape Mode	<MISSING:ForceLandscapeMode>	true
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_StartAtBoot	BootStart	@string/title_StartAtBoot	Automatic start at reboot	Автозапуск после перезагрузки ГУ	false
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_USBAppStart	Automatic App Start from USB	@string/USBAppStart	Automatic App Start from USB	<MISSING:USBAppStart>	true
+preferences.xml	General app settings > General app settings	Preference	@string/Key_StartDelay	Start delay	@string/StartDelay	App start delay	Задержка запуска приложения	
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_UpdateCheck	Update check	@string/title_UpdateCheck	Update check at start	Проверять обновления при запуске(возможны вылеты приложения при использовании USB-модема)	true
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_Popup_music_broadcasts	Music broadcast pop-ups	@string/Popup_music_broadcasts	Music broadcast pop-ups	Информация о треке во всплывающем окне	false
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_SwitchTitleArtist	Switch title artist	@string/SwitchTitleArtist	Switch title and artist order	Переключатель Title/Artist	false
+preferences.xml	General app settings > General app settings	MultiSelectListPreference	@string/Key_DABBroadcasts	DAB Broadcasts	@string/DABBroadcasts	Select DAB+ Broadcasts	Выбор DAB + трансляции	@array/empty_array
+preferences.xml	General app settings > General app settings	CheckBoxPreference	@string/Key_MediaSession	Media Session Listener	@string/MediaSession	Media Session Listener	<MISSING:MediaSession>	false
+preferences.xml	General app settings > General app settings	ListPreference	@string/Key_BMWModel	BMWModel	@string/BMWModel	Change model series	Выбрать модель	
+preferences.xml	General app settings > General app settings > Units > Units	ListPreference	@string/Key_unit_speed	SpeedUnit	@string/SpeedUnits	Speed	Скорость	km/h
+preferences.xml	General app settings > General app settings > Units > Units	ListPreference	@string/Key_unit_consumption	ConsumptionUnit	@string/ConsumptionUnits	Consumption	Расход	l/100
+preferences.xml	General app settings > General app settings > Units > Units	ListPreference	@string/Key_FuelLevelUnit	Unit fuel level	@string/fuellevel	Fuel level	Ур.Топлива	l
+preferences.xml	General app settings > General app settings > Units > Units	ListPreference	@string/Key_unit_range	RangeUnit	@string/DistanceUnits	Distance	Запас хода	km
+preferences.xml	General app settings > General app settings > Units > Units	ListPreference	@string/Key_unit_temperature	TemperatureUnit	@string/TemperatureUnits	Temperature	Температура	°C
+preferences.xml	General app settings > General app settings > Units > Units	ListPreference	@string/Key_unit_time	TimeUnit	@string/TimeUnits	Time	Время	24h
+preferences.xml	General app settings > General app settings > Units > Units	MultiSelectListPreference	@string/Key_ConvertOBCUnits	Convert OEM OBC Units	@string/ConvertOBCUnits	Convert OEM OBC Units	Преобразование OEM OBC значений	@array/empty_array
+preferences.xml	General app settings > General app settings > Units > Units	CheckBoxPreference	@string/Key_MPGUSA	MPG USA	@string/MPGUSA	Gallons USA	Галлоны USA	true
+preferences.xml	General app settings > General app settings	Preference	@string/Key_ToolbarSize	Toolbar size	@string/ToolbarSize	Toolbar size	Размер панели инструментов	
+preferences.xml	General app settings > General app settings	Preference	@string/Key_app_settings	App settings	@string/App_settings	Import/Export App settings	Импорт / экспорт настроек приложения	
+preferences.xml	General app settings > General app settings	Preference	@string/Key_DeleteAppData	Delete App data	@string/DeleteAppData	Delete App data	Удалить данные приложения	
+preferences.xml		Preference	@string/Key_V7Settings	Resler Module Settings	@string/V7Settings	Resler Module Settings	Настройки интерфейса	
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	CheckBoxPreference	@string/Key_PowerUnit	Power unit	@string/PowerUnit	Power unit in hp	Показать мощность в л/с	true
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_MaximumPower	Maximum power	@string/MaximumPower	Maximum power	Максимальная мощность	170
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	CheckBoxPreference	@string/Key_TorqueUnit	Torque unit in ft·lb	@string/TorqueUnit	Torque in Nm or ft·lb	Крутящий момент в Nm или ft·lb	true
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_MaximumTorque	Maximum torque	@string/Key_MaximumTorque	Maximum torque	<MISSING:Key_MaximumTorque>	300
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_CarWeight	Vehicle weight	@string/CarWeight	Weight of vehicle	Вес автомобиля	1700
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_CWValue	CW Value	@string/CWValue	CW Value	Значение CW	0.29
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_FrontalArea	Frontal area	@string/FrontalArea	Frontal area of vehicle	Передняя часть автомобиля	2.17
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_AirDensity	Air density	@string/AirDensity	Air density	Плотность воздуха	1.2
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_RollingResistance	Rolling resistance	@string/RollingResistance	Rolling resistance	Сопротивление качению	0.015
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	EditTextPreference	@string/Key_EarthAcceleration	Earth acceleration	@string/EarthAcceleration	Earth acceleration [m/s²]	Ускорение Земли [m/s²]	9.81
+preferences.xml	On-board computer > On-board computer > Power settings > Power settings	CheckBoxPreference	@string/Key_HeightCalc	Height in calculation	@string/HeightCalc	Use height in calculation	Использовать высоту в расчете	false
+preferences.xml	On-board computer > On-board computer > Engine warm up settings > Engine warm up settings	CheckBoxPreference	@string/Key_MmodelFactor	M model	@string/MmodelFactor	M model	M-модель	false
+preferences.xml	On-board computer > On-board computer > Engine warm up settings > Engine warm up settings	CheckBoxPreference	@string/Key_OdoFactor	Odometer factor	@string/OdoFactor	More than 200000 km (124274 miles)	Более 200 000 км (124274 миль)	false
+preferences.xml	On-board computer > On-board computer > Engine warm up settings > Engine warm up settings	CheckBoxPreference	@string/Key_GearboxFactor	Gearbox factor	@string/GearboxFactor	Automatic gearbox	АКПП	false
+preferences.xml	On-board computer > On-board computer > Engine warm up settings > Engine warm up settings	ListPreference	@string/Key_FuelFactor	Fuel factor	@string/FuelFactor	Fuel type	Тип топлива	1.0
+preferences.xml	On-board computer > On-board computer > Engine warm up settings > Engine warm up settings	ListPreference	@string/Key_OilAmFactor	Oil amount	@string/OilAmFactor	Oil amount in engine	Количество масла в двигателе	1.0
+preferences.xml	On-board computer > On-board computer > Engine warm up settings > Engine warm up settings	ListPreference	@string/Key_ViscoFactor	Oil Visco Factor	@string/ViscoFactor	Oil viscosity	Вязкость масла	1.05
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_Progress_transparency	Progress bar transparency	@string/Progress_transparency	Progress bar transparency	Прозрачность	0
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_OBC_margin	OBC space	@string/OBC_margin	OBC space	OBC-пространство	30/50/50
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_SpaceBottom	Text space to bottom	@string/SpaceBottom	Text space to bottom	<MISSING:SpaceBottom>	0
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/Key_BC	On-board computer	@string/title_BC	On-board computer	Бортовой компьютер	0
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_LowBCCalc	Low BC Calculation	@string/LowBCCalc	Low OBC Calculation	<MISSING:LowBCCalc>	false
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_ShowResetButtons	Reset buttons	@string/ShowResetButtons	Show reset buttons	Показать кнопки сброса расхода,ср.скорости	false
+preferences.xml	On-board computer > On-board computer	MultiSelectListPreference	@string/Key_Prog	Prog	@string/title_Prog	Prog function	Функции программирования	@array/empty_array
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_Code	Code	@string/title_Code	Code	Код	
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_automatic_Code	Automatic Code	@string/title_automatic_Code	Automatic set of code	Автоматический набор кода	false
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_Coolant_Colors	Coolant Colors	@string/title_Coolant_Colors	Temperature color change	Выбор цвета температуры	true
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_Coolant_temperature	Coolant operating temperature	@string/Coolant_temperature	Coolant operating temperature	Рабочая температура охлаждающей жидкости	95
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/key_oil_calc	OilTemp	@string/title_oil_calc	Oil temperature	Температура масла	logarithm
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/key_oil_factor	Oil temp calculation factor	@string/title_oil_factor	Oil temp calculation factor	Коэффициент коррекции температуры масла	1.0
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_VoltageCalc	VoltageCalc	@string/title_VoltageCalc	Voltage calcuation factor. > 1.0 reduce value	Коэффициент вычисления напряжения	1.0
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_FuelLevel_Max	Maximum fuel level	@string/FuelLevel_Max	Maximum fuel level	Максимальный уровень топлива	65
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_Enginge_speed_max	Maximum engine speed	@string/Enginge_speed_max	Maximum engine speed [rpm]	Максимальные обороты двигателя [об/мин]	6500
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_Warning_Gong	Warning gong	@string/Warning_Gong	Warning gong	Предупреждающий сигнал	false
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_RPM_gong	Gong RPM	@string/RPM_gong	Gong engine speed	Сигнал частоты вращения двигателя	3000
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_ShowWarnings	Show warning notifications	@string/ShowWarnings	Show warning notifications	Показывать предупреждения	true
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/Key_TrackInfoPosition	Track info position	@string/TrackInfoPosition	Track info position	Расположение информации о названии	
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_TrackControlButtons	Track control buttons	@string/TrackControlButtons	Track control buttons	Кнопки управления названиями	true
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/Key_FontSize2	Font size 2	@string/FontSize2	Font size small elements	Размер шрифта небольших элементов	
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/Key_ClockOptions	Clock format	@string/ClockOptions	Clock format	Формат часов	
+preferences.xml	On-board computer > On-board computer	MultiSelectListPreference	@string/Key_WidgetValues	Widget values	@string/WidgetValues	Widget data	Данные в виджетах	@array/empty_array
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_MIDRequests	MID Requests	@string/MIDRequests	Emulate MID requests	Эмулировать запросы MID	false
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/Key_MileageAdaption	Mileage adaption	@string/MileageAdaption	Mileage adaption	Адаптация в мили	
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_SaveLatestOBCData	Save latest OBC data	@string/SaveLatestOBCData	Save latest OBC data	Сохранить последние данные OBC	false
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_CPUInfo	CPU Info	@string/CPUInfo	CPU Info	<MISSING:CPUInfo>	false
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_IndoorTemperature	Indoor temperature	@string/IndoorTemperature	Indoor temperature	<MISSING:IndoorTemperature>	true
+preferences.xml	On-board computer > On-board computer	EditTextPreference	@string/Key_IndoorTemperaturePosition	Indoor temperature position	@string/IndoorTemperaturePosition	Indoor temperature position	<MISSING:IndoorTemperaturePosition>	0
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/Key_LongPressVehicleOptions	Long press on vehicle picture	@string/LongPressVehicleOptions	Vehicle picture long press	<MISSING:LongPressVehicleOptions>	
+preferences.xml	On-board computer > On-board computer	ListPreference	@string/Key_DoubleClickVehicleOptions	Double click on vehicle picture	@string/DoubleClickVehicleOptions	Double click on vehicle picture	<MISSING:DoubleClickVehicleOptions>	
+preferences.xml	On-board computer > On-board computer	CheckBoxPreference	@string/Key_ChristmasMode	Christmas Mode	@string/ChristmasMode	Christmas Mode	<MISSING:ChristmasMode>	false
+preferences.xml	On-board computer > On-board computer > Background	Preference	@string/Key_BackgroundImage	Background image	@string/BackgroundImage	Background image	<MISSING:BackgroundImage>	
+preferences.xml	On-board computer > On-board computer > Background	Preference	@string/Key_BackgroundImageTransparency	Background image transparency	@string/BackgroundImageTransparency	Background image transparency	<MISSING:BackgroundImageTransparency>	
+preferences.xml	On-board computer > On-board computer > Background	ColorPickerPreference	@string/Key_BackgroundColor	Background color	@string/BackgroundColor	Background color	<MISSING:BackgroundColor>	0
+preferences.xml	IKE Settings	EditTextPreference	@string/Key_ike_text	IKEText	@string/title_ike_text	Welcome text	Приветствие	I-BUS App
+preferences.xml	IKE Settings	ListPreference	@string/key_texttime	Welcome message time	@string/title_texttime	Welcome message time	Время Приветствия	3
+preferences.xml	IKE Settings	ListPreference	@string/Key_ike_gong	IKEGong	@string/title_ike_gong	Option	Опции сообщения приветствия	0
+preferences.xml	IKE Settings	ListPreference	@string/key_bc_screen	IKE OBC screen	@string/title_bc_screen	IKE OBC screen	Дисплей БК панели приборов	disabled
+preferences.xml	IKE Settings	CheckBoxPreference	@string/Key_showvolume	Volume	@string/title_showvolume	Volume	Уровень громкости	false
+preferences.xml	IKE Settings	CheckBoxPreference	@string/Key_VolumeSpeaker	Volume change speaker	@string/VolumeSpeaker	Show volume change speaker	Показать громкость	true
+preferences.xml	IKE Settings	CheckBoxPreference	@string/Key_PDCToIKE	PDC distance in IKE	@string/title_PDCToIKE	PDC distance in IKE	Индикация дистанции PDC в IKE	false
+preferences.xml	IKE Settings	CheckBoxPreference	@string/Key_PDCDisplay	PDC display high	@string/PDCDisplay	PDC display extended	Дисплей PDC расширен	true
+preferences.xml	IKE Settings	CheckBoxPreference	@string/Key_IKE_music_broadcasts	IKE music broadcasts	@string/IKE_music_broadcasts	IKE music broadcasts	Информация о треке в IKE	false
+preferences.xml	IKE Settings	Preference	@string/Key_IKE_scroll_speed	IKE scroll	@string/IKE_scroll_speed	IKE scroll speed	Скорость прокрутки IKE	
+preferences.xml	IKE Settings	CheckBoxPreference	@string/Key_NavigationIKEInfo	Navigation info in IKE	@string/NavigationIKEInfo	Navigation info in IKE	<MISSING:NavigationIKEInfo>	false
+preferences.xml	IKE Settings	MultiSelectListPreference	@string/Key_IKERequests	IKE requests	@string/IKERequests	IKE requests	IKE-запросы	
+preferences.xml	Light functions	SwitchPreference	@string/Key_ModuleLightFunctions	Light functions Module	@string/ModuleLightFunctions	Light functions via Module	<MISSING:ModuleLightFunctions>	false
+preferences.xml	Light functions	SwitchPreference	@string/Key_AppLightFunctions	Light functions I-BUS App	@string/AppLightFunctions	Light functions via I-BUS App	<MISSING:AppLightFunctions>	true
+preferences.xml	Light functions > Comfortblink	ListPreference	@string/Key_Comfort_number	Comfortblinknumber	@string/Comfort_number	Comfortblink	Комфортный указатель поворота	0
+preferences.xml	Light functions > Comfortblink	CheckBoxPreference	@string/Key_CorneringComfortBlink	Cornering light comfort blinking	@string/CorneringComfortBlink	Cornering light during comfort blinking	Дополнительное освещение поворота с комфортным указателем поворота	false
+preferences.xml	Light functions > Turnlight	ListPreference	@string/Key_Turn_Light	Turnlight	@string/title_Turn_Light	Turnlight	Дополнительное освещение поворота	0
+preferences.xml	Light functions > Turnlight	CheckBoxPreference	@string/Key_CorneringLightAlwaysOn	Cornering light always on	@string/CorneringLightAlwaysOn	Cornering light always on	Всегда включается подсветка	false
+preferences.xml	Light functions > Turnlight	Preference	@string/Key_TurnLight_OT	Turnlight overtravel time	@string/TurnLight_OT	Turnlight overtravel time	Время освещения поворота	
+preferences.xml	Light functions > Daytime running light	MultiSelectListPreference	@string/Key_DRL	DRL	@string/title_DRL	Daytime running light	DRL	@array/empty_array
+preferences.xml	Light functions > Daytime running light	ListPreference	@string/key_DRL_ignition	DRL Start	@string/DRL_ignition_pref	DRL Start	Включение DRL	1
+preferences.xml	Light functions > Highway lights	CheckBoxPreference	@string/Key_HighWayLights	Highway lights	@string/HighwayLights	Highway lights	режим Автомагистраль	false
+preferences.xml	Light functions > Other settings	CheckBoxPreference	@string/Key_ShowLightsOn	Show active lights	@string/ShowLightsOn	Show active lights	Показать активные индикаторы огней	true
+preferences.xml	Light functions > Other settings	CheckBoxPreference	@string/Key_ActivateLightsWithButtons	Activate lights with buttons	@string/ActivateLightsWithButtons	Start light show with buttons	Начните световое шоу с помощью кнопок	false
+preferences.xml	Light functions > Other settings	CheckBoxPreference	@string/Key_E38LM	E38 LM	@string/E38LM	E38 LM	<MISSING:E38LM>	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_PDC_front	PDC front	@string/PDC_front	PDC front visible	PDC Передний	true
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_ReverseVolumeActive	Reverse volume active	@string/ReverseVolume	Reverse volume	Громкость при движении задним ходом	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_ReverseVolumePDC	Reverse volume at PDC	@string/ReverseVolumePDC	Reverse volume at PDC	Громкость заднего PDC	false
+preferences.xml	PDC and reverse > PDC and reverse	Preference	@string/Key_ReverseVolume	Reverse volume	@string/ReverseVolume_value	Reverse volume value	Уровень громкости ГУ при движении задним ходом	
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_PDC_switch	PDC screenswitch	@string/title_PDC_switch	PDC screenswitch	PDC Экран	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_PDC_switch2	PDC screenswitch 2	@string/title_PDC_switch2	PDC screenswitch 2	Изменение экрана PDC 2	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_PDC_to_front	PDC switch to front	@string/PDCToFront	PDC switch to front	PDC Спереди	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_PDCFrontViewSwitch	PDC front view switch	@string/PDCFrontViewSwitch	PDC front view switch	<MISSING:PDCFrontViewSwitch>	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_PDCPopUp	PDC pop-up display	@string/PDCPopUp	PDC pop-up display	"Всплывающее окно PDC "	false
+preferences.xml	PDC and reverse > PDC and reverse	ListPreference	@string/Key_PDC_image	PDCPic	@string/title_PDC_image	PDC image	PDC Изображение	E39Lim
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_DisableMirrorMovingButtons	Disable mirror moving buttons	@string/DisableMirrorMovingButtons	Disable mirror moving buttons	Отключить кнопки перемещения зеркал	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/key_automatic_mirror	mirror automatic	@string/title_automatic_mirror	Mirror automatic	Автоматическое зеркало	false
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/key_automatic_mirror_driver	Driver mirror automatic	@string/title_automatic_mirror_driver	Driver mirror automatic	Автоматическое зеркало водителя	false
+preferences.xml	PDC and reverse > PDC and reverse	EditTextPreference	@string/key_mirror_time	Mirror time	@string/title_mirror_time	Passenger Mirror moving time	Настройка перемещения зеркала (вниз/вверх)	2000
+preferences.xml	PDC and reverse > PDC and reverse	EditTextPreference	@string/key_mirror_time_driver	Driver Mirror moving time	@string/title_mirror_time_driver	Driver Mirror moving time	<MISSING:title_mirror_time_driver>	2000
+preferences.xml	PDC and reverse > PDC and reverse	CheckBoxPreference	@string/Key_auc	Circulating air	@string/title_auc	Circulating air	Циркуляция воздуха	false
+preferences.xml		MultiSelectListPreference	@string/key_GPS_data	GPSdata	@string/title_GPS_data	GPS data	Данные GPS	@array/empty_array
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_CentralLockingStatus	Show central locking status	@string/CentralLockingStatus	Show central locking status	Показать статус центрального замка	true
+preferences.xml	Central locking system > Central locking system	ListPreference	@string/Key_automatic_close	AutomaticClose	@string/title_automatic_close	Automatic close	Автоматическое закрытие	0
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/key_automatic_open	Automatic open	@string/title_automatic_open	Automatic open	Автоматическое открытие	false
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/key_automatic_open2	Automatic open 2	@string/title_automatic_open2	Automatic open 2	Автоматическое открытие 2	false
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/key_automatic_open3	Automatic open 3	@string/title_automatic_open3	Automatic open 3	Автоматическое открытие 3	false
+preferences.xml	Central locking system > Central locking system	ListPreference	@string/Key_OpenCloseTelegram	Central locking telegram	@string/OpenCloseTelegram	Central locking telegram	Сообщение центрального замка	E39/1
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/key_doorsopen	Show open door screen	@string/title_doorsopen	Show open door screen	Отображение открытых дверей	true
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/key_showsunroof	Show sunroof	@string/title_showsunroof	Show sunroof	Показать люк на крыше	true
+preferences.xml	Central locking system > Central locking system	ListPreference	@string/Key_SunroofTelegram	Sunroof telegram	@string/Sunroof_telegram	Sunroof close telegram	Сообщение закрытия люка	
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_Bonnet	Show bonnet	@string/ShowBonnet	Show open bonnet	Показать открытый капот	true
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_ShowOpenRearWindows	Show open rear windows	@string/ShowOpenRearWindows	Show open rear windows	Показать открытые задние стекла	true
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_mirrorfold	Mirror folding	@string/title_mirror_fold	Mirror folding	Складывание зеркал вкл / выкл	false
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_MirrorUnfoldingEngine	Mirror unfolding at engine start	@string/MirrorUnfoldingEngine	Mirror unfolding at engine start	<MISSING:MirrorUnfoldingEngine>	false
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_comfortclose	ComfortClose	@string/title_comfortclose	Comfort Close	Комфортное закрытие	false
+preferences.xml	Central locking system > Central locking system	Preference	@string/Key_ComfortCloseDuration	Comfort close duration	@string/ComfortCloseDuration	Comfort close duration	Продолжительность комфортного закрытия	
+preferences.xml	Central locking system > Central locking system	Preference	@string/Key_CloseWindows	Close windows	@string/CloseWindows	Comfort close at speed	Закрытие окон по заданной скорости	
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_SunroofComfortClose	Comfort close sunroof	@string/SunroofComfortClose	Comfort close sunroof	Комфортное закрытие люка	true
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_ComfortCloseWindows	Comfort close windows	@string/ComfortCloseWindows	Comfort close windows	Комфортное закрытие окон	true
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_DoorVolume	Open door volume	@string/DoorVolume	Open door volume	Звук при открытых дверях	false
+preferences.xml	Central locking system > Central locking system	CheckBoxPreference	@string/Key_MirrorDoors	Mirror doors	@string/MirrorDoors	Mirror doors/ RHD	Зеркальное отображение дверей	false
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	Preference	@string/Key_CHLHModuleSettings	CH/LH settings for Resler Module	@string/CHLHModuleSettings	CH/LH settings for Resler Module	<MISSING:CHLHModuleSettings>	
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	CheckBoxPreference	@string/Key_ShutDown	Radio consumer shutdown	@string/RadioShutDown_title	Radio consumer shutdown	Включение/Отключение ГУ	false
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	CheckBoxPreference	@string/Key_ExternVA	External consumer shutdown	@string/ExternVA	External consumer shutdown	Отключение внешних потребителей	false
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	CheckBoxPreference	@string/Key_ComingHome	Coming Home	@string/ComingHome_title	Coming Home	Проводи домой	false
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	CheckBoxPreference	@string/Key_LeavingHome	Leaving Home	@string/LeavingHome_title	Leaving Home	Выход из дома	false
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	Preference	@string/Key_ComingHomeTimeMorning	Coming home morning time	@string/ComingHomeTimeMorning	Coming home morning time	Проводи домой утром	
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	Preference	@string/Key_ComingHomeTimeEvening	Coming home evening time	@string/ComingHomeTimeEvening	Coming home evening time	Проводи домой вечером	
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	ListPreference	@string/Key_ComingHomeMemo	Coming home memory number	@string/ComingHomeMemo	Coming home memory number	Память Проводи домой	
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	ListPreference	@string/Key_LeavingHomeMemo	Leaving home memory number	@string/LeavingHomeMemo	Leaving home memory number	Память Выхода из дома	
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	ListPreference	@string/Key_Shutdown_telegram	Shutdown telegram	@string/Shutdown_telegram	Shutdown telegram	Сообщение выключения	
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	Preference	@string/Key_TryShutdown	Try shutdown telegram	@string/TryShutdown	Try shutdown telegram	<MISSING:TryShutdown>	
+preferences.xml	Coming/Leaving Home > Coming/Leaving Home	MultiSelectListPreference	@string/Key_CHStart	Start signal coming home	@string/CHStart	Start/stop signals Coming Home/ Leaving Home	Запуск Проводи домой	@array/empty_array
+preferences.xml	DSP > DSP	CheckBoxPreference	@string/Key_DSPButtonBC	Show DSP buton in BC screen	@string/DSPButtonBC	Show DSP button in BC screen	Кнопки громкости DSP	true
+preferences.xml	DSP > DSP	CheckBoxPreference	@string/Key_FixedRadioVolume	Fixed radio volume	@string/FixedRadioVolume	Fixed radio volume	Громкость восстановлена	false
+preferences.xml	DSP > DSP	CheckBoxPreference	@string/key_DSPStartAtEngineStart	DSP second start	@string/title_DSPStartAtEngineStart	DSP second start	Второй запуск DSP	false
+preferences.xml	DSP > DSP	Preference	@string/Key_DSP_second_start_delay	DSP second start delay	@string/DSP_second_start_delay	DSP second start delay	Задержка второго запуска DSP	
+preferences.xml	DSP > DSP	Preference	@string/Key_DSP_start_level	DSP start level	@string/DSP_start_level	DSP start level	Уровень запуска DSP	
+preferences.xml	DSP > DSP	CheckBoxPreference	@string/Key_ShowDSPVolumeButtons	DSP volume buttons	@string/ShowDSPVolumeButtons	DSP volume buttons	Кнопки громкости DSP	false
+preferences.xml	DSP > DSP	ListPreference	@string/Key_DSPVolumeSteps	DSP volume steps	@string/DSPVolumeSteps	DSP volume steps	<MISSING:DSPVolumeSteps>	5
+preferences.xml	DSP > DSP	CheckBoxPreference	@string/Key_DSPEqualizerValues	DSP Equalizer values	@string/DSPEqualizerValues	DSP Equalizer values	<MISSING:DSPEqualizerValues>	false
+preferences.xml	DSP > DSP	ListPreference	@string/Key_DSPCDChanger	CD Changer connection	@string/DSPCDChanger	CD Changer connection	<MISSING:DSPCDChanger>	
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_SetClockDate	Set clock and date	@string/title_SetClockDate	Automatic set of clock and date	Автоматически выставить время/дату в машине	true
+preferences.xml	Other > Other	Preference	@string/Key_MFLSettings	Steering Wheel Button Settings	@string/MFLSettings	Steering Wheel Button Settings	<MISSING:MFLSettings>	
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_AuxHeat	AuxHeatSwitch	@string/Aux_heat	Aux heating	Обогрев	false
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_CDChanger	CD changer	@string/CDChanger	CD changer	CD-ченджер	false
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_MirrorButtons	Mirror buttons	@string/MirrorButtons	Mirror buttons	Кнопки зеркал	true
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_ConvertibleTop	Conv. top	@string/ConvertibleTop	Conv. top	Конвертируемые опции	false
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_OBDScreenOn	OBD Screen	@string/title_OBDScreenOn	Show OBD Screen	Показать Экран OBD	false
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_ShowControlScreen	Show Control screen	@string/ShowControlScreen	Show Control screen	Показать экран Управление	true
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_ShowPDCScreen	Show PDC screen	@string/ShowPDCScreen	Show PDC screen	Экран дисплея PDC	true
+preferences.xml	Other > Other	ListPreference	@string/key_flowcontrol	Flow Control	@string/title_flowcontrol	Flow Control	USB Flow control	1
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_ExpertMode	Expert mode	@string/title_ExpertMode	Expert mode	Expert mode	false
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_AppLog	App Log	@string/AppLog	App Log	<MISSING:AppLog>	true
+preferences.xml	Other > Other	SwitchPreference	@string/Key_BFD	Brake Force Display	@string/BFD	Brake Force Display	<MISSING:BFD>	false
+preferences.xml	Other > Other	Preference	@string/Key_BFDOnTime	BFD on time	@string/BFDOnTime	BFD on time	Время включения Экстренного торможения	
+preferences.xml	Other > Other	MultiSelectListPreference	@string/Key_BFDLights	BFD lights	@string/BFDLights	BFD lights	<MISSING:BFDLights>	
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_SDVC	SDVC	@string/SDVC	SDVC	Объем зависит от скорости	
+preferences.xml	Other > Other	SwitchPreference	@string/Key_GarageMode	Garage mode	@string/GarageMode	Garage mode	Режим гаража	false
+preferences.xml	Other > Other	ListPreference	@string/Key_QuickLaunchSize	Quick launch bar size	@string/QuickLaunchSize	Quick launch bar size	Размер панели быстрого запуска	
+preferences.xml	Other > Other	Preference	@string/Key_AutomaticAppStart	Automatic app start	@string/AutomaticAppStart	Automatic app start	Автоматический запуск приложения	
+preferences.xml	Other > Other	Preference	@string/Key_AutomaticAppStart2	Automatic app start 2	@string/AutomaticAppStart2	Automatic app start 2	Автоматический запуск приложения 2	
+preferences.xml	Other > Other	Preference	@string/Key_DelayAutomaticAppStart	Delay for automatic app start	@string/DelayAutomaticAppStart	Delay for automatic app start	Задержка для автоматического запуска приложения	
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_AutomaticBackSwitch	Automatic back switch	@string/AutomaticBackSwitch	Automatic back switch	Автоматическое обратное переключение	
+preferences.xml	Other > Other	Preference	@string/Key_DelayBackSwitch	Delay for automatic back switch	@string/DelayBackSwitch	Delay for automatic back switch	Задержка автоматического обратного переключения	
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_StopAppIgnitionOff	Stop app when Ignition is off	@string/StopAppIgnitionOff	Stop app when Ignition is off	Остановить приложение при выключенном зажигании	
+preferences.xml	Other > Other	CheckBoxPreference	@string/Key_MemoFunction	Memo function	@string/MemoFunction	Memo function	Memo function	false
+preferences_interface.xml	Resler Module Settings > Mirror Control	ListPreference	@string/Key_MirrorSettings	Folding Mirrors Start	@string/title_mirror_fold	Mirror folding	Складывание зеркал вкл / выкл	0
+preferences_interface.xml	Resler Module Settings > Mirror Control	CheckBoxPreference	@string/Key_MirrorViceVersa	Folding Mirrors vice versa	@string/MirrorViceVersa	Folding Mirrors vice versa	<MISSING:MirrorViceVersa>	
+preferences_interface.xml	Resler Module Settings > Mirror Control	CheckBoxPreference	@string/Key_MirrorUnfoldingIgnition	Morror unfolding at ignition	@string/MirrorUnfoldingIgnition	Morror unfolding with ignition	<MISSING:MirrorUnfoldingIgnition>	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	Preference	@string/Key_SetCHLHLights	Light Control				
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	SwitchPreference	@string/Key_CHLHAlwaysOn	CHLH always active	@string/CHLHAlwaysOn	CHLH always active	<MISSING:CHLHAlwaysOn>	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	SwitchPreference	@string/Key_CHLHAlwaysOff	Deactivate CHLH	@string/CHLHAlwaysOff	Deactivate CHLH	<MISSING:CHLHAlwaysOff>	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	SwitchPreference	@string/Key_CHLHManualTimes	Manual time setting	@string/CHLHManualTimes	Manual time setting	<MISSING:CHLHManualTimes>	false
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	SwitchPreference	@string/Key_DaytimeCalculationActive	Calculate daytime automatically	@string/DaytimeCalculationActive	Calculate daytime automatically	<MISSING:DaytimeCalculationActive>	false
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	Preference	@string/Key_ComingHomeTimeEvening	Coming home evening time	@string/ComingHomeTimeEvening	Coming home evening time	Проводи домой вечером	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	Preference	@string/Key_ComingHomeTimeMorning	Coming home morning time	@string/ComingHomeTimeMorning	Coming home morning time	Проводи домой утром	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	ListPreference	@string/Key_DaytimeCalculation	Daytime Calculation	@string/DaytimeCalculation	Mode of Daytime Calculation	<MISSING:DaytimeCalculation>	1
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	EditTextPreference	@string/Key_CHLHStartDelay	CHLH Start Delay	@string/CHLHStartDelay	CHLH Start time delay	<MISSING:CHLHStartDelay>	0
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home	EditTextPreference	@string/Key_CHLHEndDelay	CHLH End Delay	@string/CHLHEndDelay	CHLH End time delay	<MISSING:CHLHEndDelay>	0
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home > Start/stop signals Coming Home/ Leaving Home	CheckBoxPreference	@string/Key_CHLHIgnition	CH/LH Start/Stop via ignition	@string/CHLHIgnition	CH/LH Start/Stop via ignition	<MISSING:CHLHIgnition>	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home > Start/stop signals Coming Home/ Leaving Home	CheckBoxPreference	@string/Key_CHStartDoor	CH Start via door opening	@string/CHStartDoor	CH Start via door opening	<MISSING:CHStartDoor>	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home > Start/stop signals Coming Home/ Leaving Home	CheckBoxPreference	@string/Key_LHStopDoor	LH Stop via door opening	@string/LHStopDoor	LH Stop via door opening	<MISSING:LHStopDoor>	
+preferences_interface.xml	Resler Module Settings > Coming/Leaving Home > Start/stop signals Coming Home/ Leaving Home	CheckBoxPreference	@string/Key_CHLHUndergroundParking	CHLH Underground Parking	@string/CHLHUndergroundParking	Enable CH/LH in underground parking	<MISSING:CHLHUndergroundParking>	
+preferences_interface.xml	Resler Module Settings > Module Light functions	SwitchPreference	@string/Key_ModuleLightFunctions	Light functions Module	@string/ModuleLightFunctions	Light functions via Module	<MISSING:ModuleLightFunctions>	false
+preferences_interface.xml	Resler Module Settings > Module Light functions	SwitchPreference	@string/Key_AppLightFunctions	Light functions I-BUS App	@string/AppLightFunctions	Light functions via I-BUS App	<MISSING:AppLightFunctions>	true
+preferences_interface.xml	Resler Module Settings > Module Light functions > Comfortblink	ListPreference	@string/Key_Comfort_number_module	Comfortblinknumber module	@string/Comfort_number	Comfortblink	Комфортный указатель поворота	0
+preferences_interface.xml	Resler Module Settings > Module Light functions > Comfortblink	CheckBoxPreference	@string/Key_CorneringComfortBlink_module	Cornering light comfort blinking module	@string/CorneringComfortBlink	Cornering light during comfort blinking	Дополнительное освещение поворота с комфортным указателем поворота	false
+preferences_interface.xml	Resler Module Settings > Module Light functions > Turnlight	Preference	@string/Key_Turn_Light_module	Turnlight module	@string/title_Turn_Light	Turnlight	Дополнительное освещение поворота	0
+preferences_interface.xml	Resler Module Settings > Module Light functions > Turnlight	CheckBoxPreference	@string/Key_CorneringLightAlwaysOn_module	Cornering light always on module	@string/CorneringLightAlwaysOn	Cornering light always on	Всегда включается подсветка	false
+preferences_interface.xml	Resler Module Settings > Module Light functions > Turnlight	Preference	@string/Key_TurnLight_OT_module	Turnlight overtravel time module	@string/TurnLight_OT	Turnlight overtravel time	Время освещения поворота	
+preferences_interface.xml	Resler Module Settings > Module Light functions > Daytime running light	MultiSelectListPreference	@string/Key_DRL_module	DRL module	@string/title_DRL	Daytime running light	DRL	@array/empty_array
+preferences_interface.xml	Resler Module Settings > Module Light functions > Daytime running light	ListPreference	@string/key_DRL_ignition_module	DRL Start module	@string/DRL_ignition_pref	DRL Start	Включение DRL	1
+preferences_interface.xml	Resler Module Settings > Module Light functions > Highway lights	CheckBoxPreference	@string/Key_HighWayLights_module	Highway lights module	@string/HighwayLights	Highway lights	режим Автомагистраль	false
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation	ListPreference	@string/Key_AuxVentType	Aux/Vent Type	@string/AuxVentType	Aux/Vent Type	<MISSING:AuxVentType>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation	SwitchPreference	@string/Key_HeatingOrVentilation	Heat or Vent	@string/HeatingOrVentilation	Auxiliary Heating/Ventilation	<MISSING:HeatingOrVentilation>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 1 > Timer 1	SwitchPreference	@string/Key_Timer1Active	Timer 1 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 1 > Timer 1	Preference	@string/Key_Timer1Start	Timer 1 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 1 > Timer 1	EditTextPreference	@string/Key_Timer1Duration	Timer 1 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	30
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 1 > Timer 1	MultiSelectListPreference	@string/Key_Timer1Days	Timer 1 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 1 > Timer 1	CheckBoxPreference	@string/Key_Timer1Repeat	Timer 1 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 1 > Timer 1	MultiSelectListPreference	@string/Key_Timer1Type	Timer 1 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 2 > Timer 2	SwitchPreference	@string/Key_Timer2Active	Timer 2 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 2 > Timer 2	Preference	@string/Key_Timer2Start	Timer 2 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 2 > Timer 2	EditTextPreference	@string/Key_Timer2Duration	Timer 2 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 2 > Timer 2	MultiSelectListPreference	@string/Key_Timer2Days	Timer 2 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 2 > Timer 2	CheckBoxPreference	@string/Key_Timer2Repeat	Timer 2 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 2 > Timer 2	MultiSelectListPreference	@string/Key_Timer2Type	Timer 2 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 3 > Timer 3	SwitchPreference	@string/Key_Timer3Active	Timer 3 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 3 > Timer 3	Preference	@string/Key_Timer3Start	Timer 3 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 3 > Timer 3	EditTextPreference	@string/Key_Timer3Duration	Timer 3 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 3 > Timer 3	MultiSelectListPreference	@string/Key_Timer3Days	Timer 3 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 3 > Timer 3	CheckBoxPreference	@string/Key_Timer3Repeat	Timer 3 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 3 > Timer 3	MultiSelectListPreference	@string/Key_Timer3Type	Timer 3 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 4 > Timer 4	SwitchPreference	@string/Key_Timer4Active	Timer 4 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 4 > Timer 4	Preference	@string/Key_Timer4Start	Timer 4 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 4 > Timer 4	EditTextPreference	@string/Key_Timer4Duration	Timer 4 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 4 > Timer 4	MultiSelectListPreference	@string/Key_Timer4Days	Timer 4 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 4 > Timer 4	CheckBoxPreference	@string/Key_Timer4Repeat	Timer 4 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 4 > Timer 4	MultiSelectListPreference	@string/Key_Timer4Type	Timer 4 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 5 > Timer 5	SwitchPreference	@string/Key_Timer5Active	Timer 5 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 5 > Timer 5	Preference	@string/Key_Timer5Start	Timer 5 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 5 > Timer 5	EditTextPreference	@string/Key_Timer5Duration	Timer 5 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 5 > Timer 5	MultiSelectListPreference	@string/Key_Timer5Days	Timer 5 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 5 > Timer 5	CheckBoxPreference	@string/Key_Timer5Repeat	Timer 5 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 5 > Timer 5	MultiSelectListPreference	@string/Key_Timer5Type	Timer 5 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 6 > Timer 6	SwitchPreference	@string/Key_Timer6Active	Timer 6 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 6 > Timer 6	Preference	@string/Key_Timer6Start	Timer 6 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 6 > Timer 6	EditTextPreference	@string/Key_Timer6Duration	Timer 6 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 6 > Timer 6	MultiSelectListPreference	@string/Key_Timer6Days	Timer 6 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 6 > Timer 6	CheckBoxPreference	@string/Key_Timer6Repeat	Timer 6 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 6 > Timer 6	MultiSelectListPreference	@string/Key_Timer6Type	Timer 6 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 7 > Timer 7	SwitchPreference	@string/Key_Timer7Active	Timer 7 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 7 > Timer 7	Preference	@string/Key_Timer7Start	Timer 7 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 7 > Timer 7	EditTextPreference	@string/Key_Timer7Duration	Timer 7 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 7 > Timer 7	MultiSelectListPreference	@string/Key_Timer7Days	Timer 7 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 7 > Timer 7	CheckBoxPreference	@string/Key_Timer7Repeat	Timer 7 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 7 > Timer 7	MultiSelectListPreference	@string/Key_Timer7Type	Timer 7 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 8 > Timer 8	SwitchPreference	@string/Key_Timer8Active	Timer 8 Active	@string/TimerActive	Enable Timer	<MISSING:TimerActive>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 8 > Timer 8	Preference	@string/Key_Timer8Start	Timer 8 Start	@string/TimerStart	Start Time	<MISSING:TimerStart>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 8 > Timer 8	EditTextPreference	@string/Key_Timer8Duration	Timer 8 Duration	@string/TimerDuration	Duration	<MISSING:TimerDuration>	0
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 8 > Timer 8	MultiSelectListPreference	@string/Key_Timer8Days	Timer 8 Days	@string/TimerDays	Days	<MISSING:TimerDays>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 8 > Timer 8	CheckBoxPreference	@string/Key_Timer8Repeat	Timer 8 Repeat	@string/TimerRepeat	Repeat Timer	<MISSING:TimerRepeat>	
+preferences_interface.xml	Resler Module Settings > Auxiliary Heating/Ventilation > Timer Heating/Ventilation > Timer Heating/Ventilation > Timer 8 > Timer 8	MultiSelectListPreference	@string/Key_Timer8Type	Timer 8 Type	@string/TimerType	Type	<MISSING:TimerType>	@array/defaultheatvent
+preferences_interface.xml	Resler Module Settings	ListPreference	@string/Key_BMWModel	BMWModel	@string/BMWModel	Change model series	Выбрать модель	
+preferences_interface.xml	Resler Module Settings	SwitchPreference	@string/Key_OldGMType	Older body module	@string/OldGMType	Older body module	<MISSING:OldGMType>	
+preferences_interface.xml	Resler Module Settings	ListPreference	@string/Key_ModuleMode	Module Mode	@string/ModuleMode	Module Mode	<MISSING:ModuleMode>	
+preferences_interface.xml	Resler Module Settings	Preference	@string/Key_ModuleStates	Resler Module States	@string/ModuleStates	Resler Module States	<MISSING:ModuleStates>	
+preferences_sport_mode.xml		ListPreference	@string/Key_GaugeTickNumber1	Number of ticks	@string/GaugeTickNumber1	Number of ticks	Количество марок(тиков)	5
+preferences_sport_mode.xml		CheckBoxPreference	@string/Key_GaugeAnimation	Gauge animation	@string/GaugeAnimation	Gauge animation	Калибровка анимации	true
+preferences_sport_mode.xml		CheckBoxPreference	@string/Key_NeedleSweep	Needle sweep	@string/NeedleSweep	Needle sweep	Охват стрелки	true
+preferences_sport_mode.xml		ListPreference	@string/Key_NeedleWidth	Needle width	@string/NeedleWidth	Needle width	Ширина стрелки	
+preferences_sport_mode.xml		ListPreference	@string/Key_GaugeIndicator	Gauge Indicator	@string/GaugeIndicatorType	Needle Type	<MISSING:GaugeIndicatorType>	NeedleIndicator
+preferences_sport_mode.xml		EditTextPreference	@string/Key_GaugeBarWidth	Gauge Bar Width	@string/GaugeBarWidth	Gauge Bar Width	<MISSING:GaugeBarWidth>	
+preferences_sport_mode.xml		CheckBoxPreference	@string/Key_GaugeIndicatorLight	Gauge Indicator Light	@string/GaugeIndicatorLight	Gauge Indicator Light	<MISSING:GaugeIndicatorLight>	false
+preferences_sport_mode.xml		CheckBoxPreference	@string/Key_GaugePointer	Gauge Pointer	@string/GaugePointer	Gauge Pointer	<MISSING:GaugePointer>	true
+preferences_sport_mode.xml		CheckBoxPreference	@string/Key_GPSSpeed	Speed from GPS	@string/GPSSpeed	GPS Speed	Скорость GPS	false
+preferences_sport_mode.xml		ListPreference	@string/Key_unit_speed	SpeedUnit	@string/SpeedUnits	Speed	Скорость	km/h
+preferences_sport_mode.xml		EditTextPreference	@string/Key_MaximumSpeed	Maximum speed	@string/MaximumSpeed	Maximum speed	Максимальная скорость	
+preferences_sport_mode.xml		ListPreference	@string/Key_unit_temperature	TemperatureUnit	@string/TemperatureUnits	Temperature	Температура	°C
+preferences_sport_mode.xml		EditTextPreference	@string/Key_MaximumTemperature	Maximum temperature	@string/MaximumTemperature	Maximum temperature	Максимальная температура	
+preferences_sport_mode.xml		CheckBoxPreference	@string/Key_PowerUnit	Power unit	@string/PowerUnit	Power unit in hp	Показать мощность в л/с	true
+preferences_sport_mode.xml		EditTextPreference	@string/Key_MaximumPower	Maximum power	@string/MaximumPower	Maximum power	Максимальная мощность	170
+preferences_sport_mode.xml		CheckBoxPreference	@string/Key_TorqueUnit	Torque unit in ft·lb	@string/TorqueUnit	Torque in Nm or ft·lb	Крутящий момент в Nm или ft·lb	true
+preferences_sport_mode.xml		EditTextPreference	@string/Key_MaximumTorque	Maximum torque	@string/MaximumTorque	Maximum torque	Максимальный крутящий момент	300
+preferences_sport_mode.xml		EditTextPreference	@string/Key_Enginge_speed_max	Maximum engine speed	@string/Enginge_speed_max	Maximum engine speed [rpm]	Максимальные обороты двигателя [об/мин]	6500
+preferences_mfl.xml		CheckBoxPreference	@string/Key_SWBap	Steering wheel control	@string/SWB_Control	Steering wheel button control	Мультируль	false
+preferences_mfl.xml		CheckBoxPreference	@string/Key_PX5PX3Device	PX5/PX3 device	@string/PX5PX3Device	PX6/PX5/PX3 device	Устройство PX5 / PX3	true
+preferences_mfl.xml		Preference	@string/Key_VolumeUpButton	Volume up Button	@string/VolumeUpButton	Volume up Button	<MISSING:VolumeUpButton>	
+preferences_mfl.xml		Preference	@string/Key_VolumeDownButton	Volume down Button	@string/VolumeDownButton	Volume down Button	<MISSING:VolumeDownButton>	
+preferences_mfl.xml		Preference	@string/Key_NextButton	Next Button	@string/NextButton	Next Button	<MISSING:NextButton>	
+preferences_mfl.xml		Preference	@string/Key_PreviousButton	Previous Button	@string/PreviousButton	Previous Button	<MISSING:PreviousButton>	
+preferences_mfl.xml		Preference	@string/Key_NextButtonLong	Next Button Long Press	@string/NextButtonLong	Next Button Long Press	<MISSING:NextButtonLong>	
+preferences_mfl.xml		Preference	@string/Key_PreviousButtonLong	Previous Button Long Press	@string/PreviousButtonLong	Previous Button Long Press	<MISSING:PreviousButtonLong>	
+preferences_mfl.xml		Preference	@string/Key_RTButton	R/T Button	@string/RTButton	R/T Button	<MISSING:RTButton>	
+preferences_mfl.xml		Preference	@string/Key_TalkButton	Talk Button	@string/TalkButton	Talk Button	<MISSING:TalkButton>	
+preferences_widget.xml		MultiSelectListPreference	@string/Key_WidgetValues	Widget values	@string/WidgetValues	Widget data	Данные в виджетах	@array/empty_array

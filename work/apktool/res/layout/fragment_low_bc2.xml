@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/track_layout_top" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="10.0dp" android:layout_alignParentTop="true" android:layout_centerInParent="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <FrameLayout android:background="@drawable/gradient_left" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <FrameLayout android:background="@drawable/gradient_right" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <TextView android:id="@id/track_info_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/imagenext_top" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_toEndOf="@id/track_info_top" app:srcCompat="@android:drawable/ic_media_next" />
+        <ImageView android:id="@id/imageprevious_top" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_toStartOf="@id/track_info_top" app:srcCompat="@android:drawable/ic_media_previous" />
+    </RelativeLayout>
+    <TableLayout android:id="@id/OBC_layout" android:paddingTop="10.0dp" android:paddingBottom="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="*" android:shrinkColumns="*" android:paddingStart="30.0dp" android:paddingEnd="30.0dp">
+        <TableRow android:id="@id/tablerow1" android:paddingTop="@dimen/space_bc" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/temperature" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Outdoor_Temperature" />
+            <RelativeLayout android:id="@id/rel1" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent" android:minWidth="150.0dp">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/temp_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Outdoor_Temperature_value" android:layout_centerHorizontal="true" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/temp_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Outdoor_Temperature_unit" android:layout_toEndOf="@id/temp_value" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/fuellevel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fuellevel" android:paddingStart="@dimen/font_bc_22" />
+            <RelativeLayout android:id="@id/rel2" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent" android:minWidth="120.0dp">
+                <ProgressBar android:id="@id/progressBarfuel" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="0" android:progressDrawable="@drawable/custom_progressbar" android:layout_centerInParent="true" android:layout_centerVertical="true" android:scaleY="6.0" style="?android:progressBarStyleHorizontal" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/fuellevel_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fuellevel_value" android:layout_centerHorizontal="true" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/fuellevel_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fuellevel_unit" android:layout_toEndOf="@id/rpm_value" />
+                </LinearLayout>
+            </RelativeLayout>
+        </TableRow>
+        <TableRow android:id="@id/tablerow2" android:paddingTop="@dimen/space_bc" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/speed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Speed" />
+            <RelativeLayout android:id="@id/rel3" android:background="@color/darkdarkgrey" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/speed_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Speed_value" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/speed_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Speed_unit" android:layout_toEndOf="@id/speed_value" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/voltage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Voltage" android:paddingStart="@dimen/font_bc_22" />
+            <RelativeLayout android:id="@id/rel4" android:background="@color/darkdarkgrey" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/voltage_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Voltage_value" android:layout_centerHorizontal="true" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/voltage_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Voltage_unit" android:layout_toEndOf="@id/rpm_value" />
+                </LinearLayout>
+            </RelativeLayout>
+        </TableRow>
+        <TableRow android:id="@id/tablerow3" android:paddingTop="@dimen/space_bc" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/RPM" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/RPM" />
+            <RelativeLayout android:id="@id/rel5" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ProgressBar android:id="@id/progressBarrpm" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="0" android:progressDrawable="@drawable/custom_progressbar" android:layout_centerInParent="true" android:layout_centerVertical="true" android:scaleY="6.0" style="?android:progressBarStyleHorizontal" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/rpm_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/RPM_value" android:layout_centerHorizontal="true" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/rpm_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/RPM_unit" android:layout_toEndOf="@id/rpm_value" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/oil_temp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Oil_Temp" android:paddingStart="@dimen/font_bc_22" />
+            <RelativeLayout android:id="@id/rel6" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ProgressBar android:id="@id/progressBarOil" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="0" android:progressDrawable="@drawable/custom_progressbar" android:layout_centerInParent="true" android:layout_centerVertical="true" android:scaleY="6.0" style="?android:progressBarStyleHorizontal" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/oil_temp_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Oil_Temp_value" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/oil_temp_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Oil_Temp_unit" android:layout_toEndOf="@id/rpm_value" />
+                </LinearLayout>
+            </RelativeLayout>
+        </TableRow>
+        <TableRow android:id="@id/tablerow4" android:paddingTop="@dimen/space_bc" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/KM" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Mileage" />
+            <RelativeLayout android:id="@id/rel7" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/KM_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Mileage_value" android:layout_centerHorizontal="true" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/KM_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Mileage_unit" android:layout_toEndOf="@id/temp_value" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/cool_temp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Cooling_Temperature" android:paddingStart="@dimen/font_bc_22" />
+            <RelativeLayout android:id="@id/rel8" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ProgressBar android:id="@id/progressBarCoolant" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="0" android:progressDrawable="@drawable/custom_progressbar" android:layout_centerInParent="true" android:layout_centerVertical="true" android:scaleY="6.0" style="?android:progressBarStyleHorizontal" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/cool_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Cooling_Temperature_value" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/cool_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Cooling_Temperature_unit" />
+                </LinearLayout>
+            </RelativeLayout>
+        </TableRow>
+        <TableRow android:id="@id/tablerow5" android:paddingTop="@dimen/space_bc" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/engine_off" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Engine" />
+            <RelativeLayout android:id="@id/rel9" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ProgressBar android:id="@id/progressBar_enginge" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="0" android:progressDrawable="@drawable/custom_progressbar" android:layout_centerInParent="true" android:layout_centerVertical="true" android:scaleY="6.0" style="?android:progressBarStyleHorizontal" />
+                <ProgressBar android:id="@id/progressBar_boost" android:visibility="gone" android:layout_width="match_parent" android:layout_height="3.0dp" android:progress="0" android:progressDrawable="@drawable/custom_progressbar_blue" android:layout_alignParentBottom="true" style="?android:progressBarStyleHorizontal" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:textColor="@color/blue" android:id="@id/engineready" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Engine_cold" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/power" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Power" android:paddingStart="@dimen/font_bc_22" />
+            <RelativeLayout android:id="@id/rel10" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ProgressBar android:id="@id/progressBarPower" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="0" android:progressDrawable="@drawable/custom_progressbar" android:layout_centerInParent="true" android:layout_centerVertical="true" android:scaleY="6.0" style="?android:progressBarStyleHorizontal" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/power_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Power_value" android:paddingEnd="@dimen/space_bc" />
+                    <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/power_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Power_unit_PS" />
+                </LinearLayout>
+            </RelativeLayout>
+        </TableRow>
+    </TableLayout>
+    <RelativeLayout android:id="@id/doorLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/OBC_layout" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <RelativeLayout android:id="@id/track_layout" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_centerInParent="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <FrameLayout android:background="@drawable/gradient_left" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+                <FrameLayout android:background="@drawable/gradient_right" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            </LinearLayout>
+            <TextView android:id="@id/track_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/imagenext" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_toEndOf="@id/track_info" app:srcCompat="@android:drawable/ic_media_next" />
+            <ImageView android:id="@id/imageprevious" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_toStartOf="@id/track_info" app:srcCompat="@android:drawable/ic_media_previous" />
+        </RelativeLayout>
+        <ImageView android:id="@id/Open_Doors" android:layout_width="wrap_content" android:layout_height="match_parent" android:adjustViewBounds="true" android:layout_centerHorizontal="true" app:srcCompat="@drawable/bmw_e39_m5_ohne_t" />
+        <ImageView android:id="@id/Door_FL" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:srcCompat="@drawable/bmw_e39_m5_vl" />
+        <ImageView android:id="@id/Door_FR" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:srcCompat="@drawable/bmw_e39_m5_vr" />
+        <ImageView android:id="@id/Door_RL" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:srcCompat="@drawable/bmw_e39_m5_hl" />
+        <ImageView android:id="@id/Door_RR" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:srcCompat="@drawable/bmw_e39_m5_hr" />
+        <ImageView android:id="@id/Door_TR" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:srcCompat="@drawable/bmw_e39_m5_hk" />
+        <ImageView android:id="@id/Door_BO" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/Door_SD" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/indicators" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/lights_front" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toStartOf="@id/Open_Doors" android:layout_alignParentStart="true" />
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/lights_back" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toEndOf="@id/Open_Doors" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <TextView android:textSize="16.0sp" android:id="@id/location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/location" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/font_button_12" android:layout_alignParentEnd="true" />
+    <Button android:textSize="12.0sp" android:textColor="@color/colorPrimaryDark" android:id="@id/dspbutton" android:background="@drawable/button_dark" android:layout_width="60.0dp" android:layout_height="40.0dp" android:text="@string/nav_dsp" android:layout_above="@id/textClock" android:layout_marginStart="@dimen/font_button_12" />
+    <ImageView android:id="@id/lock" android:visibility="invisible" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="10.0dp" android:adjustViewBounds="true" android:layout_above="@id/location" android:layout_alignParentEnd="true" app:srcCompat="@drawable/lock_closed" />
+    <TextClock android:id="@id/textClock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/font_button_12" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/cpu_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_cpu" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/font_button_12" android:layout_toEndOf="@id/textClock" />
+    <TextView android:id="@id/cpu_info" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_toEndOf="@id/cpu_icon" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/add_obc" android:background="@drawable/button_border" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/font_bc_22" android:src="@android:drawable/ic_menu_add" android:layout_weight="1.0" />
+        <ImageView android:id="@id/delete_obc" android:background="@drawable/button_border" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/font_bc_22" android:src="@android:drawable/ic_menu_delete" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ImageView android:id="@id/appoverview" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/font_button_12" android:src="@android:drawable/ic_dialog_dialer" android:layout_above="@id/location" android:layout_alignParentEnd="true" />
+</RelativeLayout>

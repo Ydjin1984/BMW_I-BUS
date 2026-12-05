@@ -1,0 +1,21 @@
+package c.c.a;
+
+import java.math.BigDecimal;
+
+/* JADX INFO: compiled from: Zenith.java */
+/* JADX INFO: loaded from: classes.dex */
+public class b {
+    public static final b f4230a = new b(108.0d);
+    public static final b f4231b = new b(102.0d);
+    public static final b f4232c = new b(96.0d);
+    public static final b f4233d = new b(90.8333d);
+    private final BigDecimal f4234e;
+
+    public b(double d2) {
+        this.f4234e = BigDecimal.valueOf(d2);
+    }
+
+    public BigDecimal a() {
+        return this.f4234e;
+    }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="main screen"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:title="@string/SWB_Control" android:key="@string/Key_SWBap" android:summary="@string/SWB_Control_summary" android:defaultValue="false" />
+    <CheckBoxPreference android:title="@string/PX5PX3Device" android:key="@string/Key_PX5PX3Device" android:summary="@string/PX5PX3Device_summary" android:defaultValue="true" />
+    <Preference android:icon="@drawable/button_volume_up" android:title="@string/VolumeUpButton" android:key="@string/Key_VolumeUpButton" />
+    <Preference android:icon="@drawable/button_volume_down" android:title="@string/VolumeDownButton" android:key="@string/Key_VolumeDownButton" />
+    <Preference android:icon="@drawable/button_up" android:title="@string/NextButton" android:key="@string/Key_NextButton" />
+    <Preference android:icon="@drawable/button_down" android:title="@string/PreviousButton" android:key="@string/Key_PreviousButton" />
+    <Preference android:icon="@android:drawable/ic_media_ff" android:title="@string/NextButtonLong" android:key="@string/Key_NextButtonLong" />
+    <Preference android:icon="@android:drawable/ic_media_rew" android:title="@string/PreviousButtonLong" android:key="@string/Key_PreviousButtonLong" />
+    <Preference android:icon="@drawable/button_rt" android:title="@string/RTButton" android:key="@string/Key_RTButton" />
+    <Preference android:icon="@drawable/button_talk" android:title="@string/TalkButton" android:key="@string/Key_TalkButton" />
+</PreferenceScreen>

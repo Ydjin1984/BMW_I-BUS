@@ -1,0 +1,188 @@
+name: build
+
+# Три установщика на каждый пуш в main и релиз с ассетами на тег v*.
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Тег релиза (например v0.1.0). Пусто — только артефакты'
+        required: false
+        default: ''
+
+env:
+  VERSION: '0.1.0'
+  CARGO_TERM_COLOR: always
+
+jobs:
+  # --- Windows: EXE + установщик Inno Setup ---------------------------------
+  windows:
+    name: Windows · установщик
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+
+      - name: Тесты ядра
+        working-directory: rust
+        run: cargo test --release --workspace
+
+      - name: Сборка приложения
+        working-directory: rust
+        run: cargo build --release -p ibus-app
+
+      - name: Портативная версия
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist\installers | Out-Null
+          Copy-Item rust\target\release\ibus-app.exe dist\ibus-app.exe -Force
+          Compress-Archive -Path dist\ibus-app.exe `
+            -DestinationPath "dist\installers\I-BUS-RE_$env:VERSION`_windows-x64-portable.zip" -Force
+
+      - name: Inno Setup
+        run: choco install innosetup --no-progress -y
+
+      - name: Установщик с иконкой
+        shell: pwsh
+        run: |
+          $iscc = @(
+            'C:\Program Files (x86)\Inno Setup 6\ISCC.exe',
+            'C:\Program Files\Inno Setup 6\ISCC.exe'
+          ) | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $iscc) { throw 'ISCC.exe не найден' }
+          & $iscc "/DAppVersion=$env:VERSION" installer\windows\ibus-re.iss
+          if ($LASTEXITCODE -ne 0) { throw "ISCC завершился с кодом $LASTEXITCODE" }
+          Get-ChildItem dist\installers | Select-Object Name, Length
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: dist/installers/*
+
+  # --- Linux: .deb + AppImage ------------------------------------------------
+  linux:
+    name: Linux · .deb и AppImage
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+
+      - name: Зависимости
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libx11-dev libxkbcommon-dev libwayland-dev \
+            libgl1-mesa-dev libudev-dev pkg-config dpkg-dev file curl
+
+      - name: Тесты ядра
+        working-directory: rust
+        run: cargo test --release --workspace
+
+      - name: Сборка приложения
+        working-directory: rust
+        run: cargo build --release -p ibus-app
+
+      - name: Пакеты
+        run: |
+          mkdir -p dist
+          cp rust/target/release/ibus-app dist/ibus-app
+          chmod +x dist/ibus-app
+          bash installer/linux/build-packages.sh dist/ibus-app
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: dist/installers/*
+
+  # --- Android: подписанный APK с иконкой ------------------------------------
+  android:
+    name: Android · APK
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: android-actions/setup-android@v3
+
+      - name: NDK и build-tools
+        run: |
+          yes | sdkmanager --licenses > /dev/null
+          sdkmanager "ndk;26.3.11579264" "platforms;android-34" "build-tools;34.0.0"
+          echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/26.3.11579264" >> $GITHUB_ENV
+          echo "ANDROID_NDK_ROOT=$ANDROID_SDK_ROOT/ndk/26.3.11579264" >> $GITHUB_ENV
+
+      - name: cargo-apk
+        run: command -v cargo-apk >/dev/null || cargo install cargo-apk --locked
+
+      - name: Сборка APK
+        working-directory: rust
+        run: |
+          export CARGO_APK_RELEASE_KEYSTORE="$GITHUB_WORKSPACE/android/ibus-release.jks"
+          export CARGO_APK_RELEASE_KEYSTORE_PASSWORD=ibusrelease
+          cargo apk build --release -p ibus-android
+
+      - name: Переименовать APK
+        run: |
+          mkdir -p dist/installers
+          APK=$(find rust/target/release/apk -name '*.apk' ! -name '*unaligned*' | head -n1)
+          cp "$APK" "dist/installers/I-BUS-RE_${VERSION}_android-arm64.apk"
+          ls -lh dist/installers
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: dist/installers/*
+
+  # --- Релиз: прикрепить все установщики к тегу ------------------------------
+  release:
+    name: Релиз
+    needs: [windows, linux, android]
+    if: startsWith(github.ref, 'refs/tags/v') || github.event.inputs.tag != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.tag || github.ref_name }}
+          name: I-BUS RE ${{ env.VERSION }}
+          files: artifacts/**/*
+          generate_release_notes: true
+          fail_on_unmatched_files: false
+          body: |
+            ## Установщики
+
+            | Платформа | Файл | Что делать |
+            |---|---|---|
+            | Windows 10/11 x64 | `I-BUS-RE-Setup-*-x64.exe` | запустить, мастер поставит ярлыки и приложение |
+            | Windows x64 (без установки) | `*_windows-x64-portable.zip` | распаковать и запустить `ibus-app.exe` |
+            | Linux x64 | `I-BUS-RE_*.deb` | `sudo apt install ./I-BUS-RE_*.deb` |
+            | Linux x64 (портативно) | `I-BUS-RE_*.AppImage` | `chmod +x` и запустить |
+            | Android (магнитола/телефон) arm64 | `I-BUS-RE_*_android-arm64.apk` | установить (разрешить «неизвестный источник») |
+
+            Иконка приложения: `I-BUS-RE.ico` / PNG в `assets/`.
+            При запуске показывается логотип, затем интерфейс.

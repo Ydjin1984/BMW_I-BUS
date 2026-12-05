@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/faultfragment" android:paddingTop="10.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Spinner android:id="@id/controlunit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:spinnerMode="dropdown" />
+    <androidx.appcompat.widget.SwitchCompat android:id="@id/faults_deepobd" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Deep OBD" android:layout_alignTop="@id/controlunit" android:layout_alignBottom="@id/controlunit" android:layout_toEndOf="@id/controlunit" />
+    <Button android:id="@id/searchecubutton" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/SearchECUs" android:layout_alignTop="@id/controlunit" android:layout_alignBottom="@id/controlunit" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" android:layout_toEndOf="@id/faults_deepobd" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/shareFaults" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_menu_share" android:layout_alignParentEnd="true" />
+    <ScrollView android:id="@id/faultcontainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/spacefault" android:layout_below="@id/controlunit" />
+    <Space android:id="@id/spacefault" android:layout_width="wrap_content" android:layout_height="10.0sp" android:layout_above="@id/buttons" />
+    <LinearLayout android:id="@id/buttons" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <Button android:id="@id/readfaultbutton" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ReadFaultMemory" android:layout_weight="1.0" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Button android:id="@id/resetfaultbutton" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/DeleteFaultMemory" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

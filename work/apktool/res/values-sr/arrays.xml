@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="MaximumTorque">
+        <item>165</item>
+        <item>180</item>
+        <item>175</item>
+        <item>200</item>
+        <item>190</item>
+        <item>245</item>
+        <item>280</item>
+        <item>210</item>
+        <item>245</item>
+        <item>300</item>
+        <item>360</item>
+        <item>320</item>
+        <item>345</item>
+        <item>420</item>
+        <item>440</item>
+        <item>480</item>
+        <item>500</item>
+        <item>280</item>
+        <item>230</item>
+        <item>280</item>
+        <item>350</item>
+        <item>390</item>
+        <item>410</item>
+        <item>410</item>
+        <item>560</item>
+    </string-array>
+    <string-array name="PowerEngineSpeed">
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>5900</item>
+        <item>5600</item>
+        <item>5600</item>
+        <item>6200</item>
+        <item>6100</item>
+        <item>6800</item>
+        <item>8000</item>
+        <item>5800</item>
+        <item>6000</item>
+        <item>5800</item>
+        <item>5600</item>
+        <item>5800</item>
+        <item>6600</item>
+        <item>4100</item>
+        <item>4900</item>
+        <item>4700</item>
+        <item>4150</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>2000</item>
+    </string-array>
+    <string-array name="WB_array">
+        <item>Jednostruki puls</item>
+        <item>Dvostruki puls</item>
+    </string-array>
+    <string-array name="ZFactor1">
+        <item>0.74</item>
+        <item>0.74</item>
+        <item>0.76</item>
+        <item>0.84</item>
+        <item>0.95</item>
+        <item>0.9</item>
+        <item>0.89</item>
+        <item>0.95</item>
+        <item>0.93</item>
+        <item>0.93</item>
+        <item>0.89</item>
+        <item>0.9</item>
+        <item>0.86</item>
+        <item>0.84</item>
+        <item>0.85</item>
+        <item>0.89</item>
+        <item>0.85</item>
+        <item>0.85</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.83</item>
+        <item>0.83</item>
+        <item>0.88</item>
+        <item>0.8</item>
+    </string-array>
+    <string-array name="ZFactor2">
+        <item>0.75</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.65</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.65</item>
+        <item>0.69</item>
+        <item>0.85</item>
+        <item>0.7</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.72</item>
+        <item>0.78</item>
+        <item>0.5</item>
+        <item>0.43</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.48</item>
+        <item>0.4</item>
+    </string-array>
+    <string-array name="coming_home_lights_array">
+        <item>Odaberite</item>
+        <item>Prednja svetla pozicije</item>
+        <item>Zadnja svetka pozicije</item>
+        <item>Ambijentalna rasveta</item>
+        <item>Prednja svetla za maglu</item>
+        <item>Duga svetla</item>
+        <item>Kratka svetla</item>
+        <item>Kočna svetla</item>
+        <item>svetlo reg. tablice</item>
+        <item>svetla za vožnju unazad</item>
+        <item>Zadnja svetla za maglu</item>
+    </string-array>
+    <string-array name="coming_home_time_array">
+        <item>0 s</item>
+        <item>30 s</item>
+        <item>60 s</item>
+        <item>90 s</item>
+        <item>120 s</item>
+        <item>150 s</item>
+    </string-array>
+    <array name="empty_array" />
+    <string-array name="light_array">
+        <item>Odaberi svetlo</item>
+        <item>Prednji levi zmigavac</item>
+        <item>Prednji desni zmigavac</item>
+        <item>Stražnji levi zmigavac</item>
+        <item>Stražnji desni zmigavac</item>
+        <item>Prednja leva pozicija</item>
+        <item>Prednja desna pozicija</item>
+        <item>Zadnja leva pozicija</item>
+        <item>Zadnja desna pozicija</item>
+        <item>levo dugo svetlo</item>
+        <item>Desno dugo svetlo</item>
+        <item>levo kratko svetlo</item>
+        <item>Desno kratko svetlo</item>
+        <item>levo svetlo za maglu</item>
+        <item>Desno svetlo za maglu</item>
+        <item>levo zadnje svetlo za maglu</item>
+        <item>Desno zadnje svetlo za maglu</item>
+        <item>levo kočno svetlo</item>
+        <item>Desno kočno svetlo</item>
+        <item>Treće kočno svetlo</item>
+        <item>levo svetlo za vožnju unazad</item>
+        <item>Desno svetlo za vožnju unazad</item>
+        <item>svetlo reg. tablice</item>
+        <item>Ambijentalna rasveta</item>
+    </string-array>
+    <string-array name="listentries_Close">
+        <item>Onemogućeno</item>
+        <item>15 km/h</item>
+        <item>20 km/h</item>
+        <item>25 km/h</item>
+        <item>30 km/h</item>
+    </string-array>
+    <string-array name="listentries_Close_mph">
+        <item>Onemogućeno</item>
+        <item>10 milja/h</item>
+        <item>15 milja/h</item>
+        <item>20 milja/h</item>
+        <item>25 milja/h</item>
+    </string-array>
+    <string-array name="listentries_DRL">
+        <item>Prednja svetla pozicije</item>
+        <item>svetla za maglu</item>
+        <item>Zadnja svetla pozicije</item>
+        <item>Ambijentalna svetla</item>
+    </string-array>
+    <string-array name="listentries_EngineType">
+        <item>M43B16</item>
+        <item>M43B18</item>
+        <item>N42B18</item>
+        <item>N42B20</item>
+        <item>M52B20</item>
+        <item>M52B25</item>
+        <item>M25B28</item>
+        <item>M54B22</item>
+        <item>M54B25</item>
+        <item>M54B30</item>
+        <item>S54B32</item>
+        <item>M62B35</item>
+        <item>M62B35TU</item>
+        <item>M62B44</item>
+        <item>M62B44TU</item>
+        <item>M62B46</item>
+        <item>S62B50</item>
+        <item>M47D20</item>
+        <item>M51D25</item>
+        <item>M51D25TU</item>
+        <item>M57D30 VFL</item>
+        <item>M57D30 FL</item>
+        <item>M57D30 E39</item>
+        <item>M57D30 E46</item>
+        <item>M67D39</item>
+    </string-array>
+    <string-array name="listentries_GPS">
+        <item>Adresa</item>
+        <item>Visina</item>
+        <item>Brzina</item>
+        <item>Kompas</item>
+    </string-array>
+    <string-array name="listentries_PDC">
+        <item>BMW E38 limuzina</item>
+        <item>BMW E39 limuzina</item>
+        <item>BMW E39 karavan</item>
+        <item>BMW e46 compact</item>
+        <item>BMW E46 cabrio</item>
+        <item>BMW E46 coupé</item>
+        <item>BMW E46 limuzina</item>
+        <item>BMW E46 karavan</item>
+        <item>BMW E53 X5</item>
+        <item>BMW E83 X3</item>
+        <item>BMW E85 Z4 Roadster</item>
+        <item>BMW E86 Z4 Coupé</item>
+        <item>Range Rover L322</item>
+    </string-array>
+    <string-array name="listentries_bc">
+        <item>BC veliki</item>
+        <item>BC veliki wide</item>
+        <item>BC mali</item>
+        <item>BC veliki old</item>
+        <item>BC mali old</item>
+        <item>Splitscreen</item>
+    </string-array>
+    <string-array name="listentries_comfort">
+        <item>Onemogućen</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="listentries_cornerl">
+        <item>Onemogućeno</item>
+        <item>do 40 km/h</item>
+        <item>do 60 km/h</item>
+        <item>do 80 km/h</item>
+        <item>Uvijek uključen</item>
+    </string-array>
+    <string-array name="listentries_cornerl_mph">
+        <item>Onemogućeno</item>
+        <item>do 30 milja/h</item>
+        <item>do 50 milja/h</item>
+        <item>do 80 milja/h</item>
+        <item>Uvijek uključen</item>
+    </string-array>
+    <string-array name="listentries_drlstart">
+        <item>Nivo 1</item>
+        <item>Nivo 2</item>
+    </string-array>
+    <string-array name="listentries_flowcontrol">
+        <item>@string/CTS_off</item>
+        <item>CTS</item>
+    </string-array>
+    <string-array name="listentries_fontsize">
+        <item>Vrlo mala</item>
+        <item>Mala</item>
+        <item>Srednja</item>
+        <item>Velika</item>
+        <item>Jako velika</item>
+    </string-array>
+    <string-array name="listentries_fuelOpTemp">
+        <item>Benzin</item>
+        <item>Dizel</item>
+        <item>Plin</item>
+    </string-array>
+    <string-array name="listentries_gong">
+        <item>Samo tekst</item>
+        <item>Zvučni signal i tekst</item>
+        <item>Strelice i tekst</item>
+        <item>Treptajuće strelice i tekst</item>
+        <item>Zvučni signal, strelice i tekst</item>
+    </string-array>
+    <string-array name="listentries_ikescreen">
+        <item>Onemogućeno</item>
+        <item>Brzina</item>
+        <item>Rashladna tečnost</item>
+        <item>Temperatura ulja</item>
+        <item>Napon</item>
+    </string-array>
+    <string-array name="listentries_memo_cominghome">
+        <item>Memorija 2</item>
+        <item>Memorija 3</item>
+        <item>Memorija 4</item>
+        <item>Memorija 5</item>
+        <item>Memorija 6</item>
+    </string-array>
+    <string-array name="listentries_oil">
+        <item>Iščeznuti (fade out)</item>
+        <item>LCM 2/3</item>
+        <item>LCM 4</item>
+        <item>eKombi</item>
+        <item>Deep OBD</item>
+    </string-array>
+    <string-array name="listentries_oilAmountOpTemp">
+        <item>Manje od 5 l</item>
+        <item>Više od 5 l</item>
+        <item>Više od 7 l</item>
+    </string-array>
+    <string-array name="listentries_oilVisOpTemp">
+        <item>0W30</item>
+        <item>5W30</item>
+        <item>0W40</item>
+        <item>5W40</item>
+        <item>10WX</item>
+    </string-array>
+    <string-array name="listentries_prog">
+        <item>Sat</item>
+        <item>Datum</item>
+        <item>Potrošnja 1</item>
+        <item>Potrošnja 2</item>
+        <item>Autonomija</item>
+        <item>Udaljenost</item>
+        <item>Dolazak</item>
+        <item>Ograničenje</item>
+        <item>Prosečna brzina</item>
+        <item>Štoperica</item>
+        <item>Brojač vremena 1</item>
+        <item>Brojač vremena 2</item>
+    </string-array>
+    <string-array name="listentries_texttime">
+        <item>0 s</item>
+        <item>3 s</item>
+        <item>5 s</item>
+        <item>7 s</item>
+        <item>9 s</item>
+    </string-array>
+    <string-array name="listentries_theme">
+        <item>Tamno</item>
+        <item>Svetlo</item>
+        <item>Belo</item>
+        <item>Crveno</item>
+        <item>Plavo</item>
+        <item>Zeleno</item>
+        <item>Žuta</item>
+    </string-array>
+    <string-array name="listentries_unit_consumption">
+        <item>l/100</item>
+        <item>MPG</item>
+        <item>km/l</item>
+    </string-array>
+    <string-array name="listentries_unit_distance">
+        <item>milje</item>
+        <item>KM</item>
+    </string-array>
+    <string-array name="listentries_unit_speed">
+        <item>km/h</item>
+        <item>milja/h</item>
+    </string-array>
+    <string-array name="listentries_unit_temperatur">
+        <item>°C</item>
+        <item>°F</item>
+    </string-array>
+    <string-array name="listentries_unit_time">
+        <item>24h</item>
+        <item>12h</item>
+    </string-array>
+    <string-array name="us_sidemark_array">
+        <item>Neaktivan</item>
+        <item>Aktivan</item>
+    </string-array>
+</resources>

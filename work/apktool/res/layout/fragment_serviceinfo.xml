@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/service_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="30.0dp">
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="*" android:shrinkColumns="*">
+            <TableRow android:id="@id/row_brakefluid" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_brakefluid" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_brakefluid" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_brakefluid" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/BrakeFluid" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_brakefluid" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+            <TableRow android:id="@id/row_engine_oil" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_engine_oil" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_engine_oil" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_engine_oil" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/EngineOil" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_engine_oil" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+            <TableRow android:id="@id/row_coolant" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_coolant" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_coolant" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_coolant" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/Coolant" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_coolant" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+            <TableRow android:id="@id/row_vehicle_check" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_vehicle_check" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_vehicle_check" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_vehicle_check" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/VehicleCheck" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_vehicle_check" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+            <TableRow android:id="@id/row_vehicle_inspection" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_vehicle_inspection" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_vehicle_inspection" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_vehicle_inspection" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/VehicleInspection" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_vehicle_inspection" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+            <TableRow android:id="@id/row_brakepads_front" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_brakepads_front" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_brakepads_front" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_brakepads_front" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/BrakePadsFront" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_brakepads_front" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+            <TableRow android:id="@id/row_brakepads_rear" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_brakepads_rear" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_brakepads_rear" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_brakepads_rear" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/BrakePadsRear" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_brakepads_rear" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+            <TableRow android:id="@id/row_gearbox_service" android:paddingTop="@dimen/font_button_12">
+                <RelativeLayout android:gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/font_button_12">
+                    <ImageView android:id="@id/alert_gearbox_service" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" />
+                    <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok_gearbox_service" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:textAlignment="center" />
+                </RelativeLayout>
+                <TextView android:gravity="center_vertical" android:id="@id/name_gearbox_service" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/GearboxService" />
+                <TextView android:gravity="center_vertical" android:id="@id/next_alert_gearbox_service" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </TableRow>
+        </TableLayout>
+    </ScrollView>
+</RelativeLayout>

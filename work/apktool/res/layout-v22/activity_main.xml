@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/drawer_layout" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:layout_scrollFlags="scroll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main_content" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="0.0dp">
+        <com.google.android.material.appbar.AppBarLayout android:theme="@style/AppTheme" android:id="@id/appbar" android:background="@color/colorPrimaryDark" android:paddingTop="@dimen/appbar_padding_top" android:layout_width="match_parent" android:layout_height="30.0dp" android:translationZ="0.0dp" android:elevation="0.0dp">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="30.0dp" android:elevation="0.0dp" android:titleTextColor="@android:color/transparent" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:popupTheme="@style/AppTheme.PopupOverlay" app:subtitleTextAppearance="@style/ToolbarSubtitleAppearance" app:title="Hier sollte kein Text stehen" app:titleTextColor="@android:color/transparent" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <FrameLayout android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:orientation="vertical" android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent" android:translationZ="10.0dp" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <com.google.android.material.navigation.NavigationView android:layout_gravity="start" android:id="@id/nav_view" android:fitsSystemWindows="true" android:layout_width="wrap_content" android:layout_height="match_parent" app:headerLayout="@layout/nav_header_main" app:itemTextColor="@color/white" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+</androidx.drawerlayout.widget.DrawerLayout>

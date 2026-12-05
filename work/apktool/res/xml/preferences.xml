@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:key="main screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.bytehamster.lib.preferencesearch.SearchPreference android:key="searchPreference" />
+    <PreferenceScreen android:title="@string/title_app_settings" android:key="@string/title_app_settings" android:summary="@string/summary_category_general">
+        <PreferenceCategory android:title="@string/title_app_settings">
+            <SwitchPreference android:title="@string/USB_Connection_title" android:key="@string/Key_USB_Connection" android:summary="@string/USB_Connection_not_connected" android:defaultValue="false" />
+            <ListPreference android:entries="@array/empty_array" android:title="@string/USBDevice" android:key="@string/Key_USBDevice" android:summary="@string/USBDevice_summary" android:entryValues="@array/empty_array" />
+            <CheckBoxPreference android:title="@string/IgnoreUSBPort" android:key="@string/Key_IgnoreUSBPort" android:defaultValue="false" />
+            <ListPreference android:entries="@array/empty_array" android:title="@string/title_language" android:key="@string/Key_language" android:entryValues="@array/empty_array" />
+            <ListPreference android:entries="@array/listentries_fontsize" android:title="@string/FontSize" android:key="@string/Key_FontSize" android:summary="@string/summary_fontsize" android:defaultValue="22" android:entryValues="@array/listvalues_fontsize" />
+            <ListPreference android:entries="@array/listentries_theme" android:title="@string/Theme" android:key="@string/Key_Theme" android:defaultValue="Dark" android:entryValues="@array/listvalues_theme" />
+            <CheckBoxPreference android:title="@string/AutomaticThemeChange" android:key="@string/Key_AutomaticThemeChange" android:summary="@string/AutomaticThemeChange_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/Fullscreen" android:key="@string/Key_Fullscreen" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/ForceLandscapeMode" android:key="@string/Key_ForceLandscapeMode" android:summary="@string/ForceLandscapeMode_summary" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/title_StartAtBoot" android:key="@string/Key_StartAtBoot" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/USBAppStart" android:key="@string/Key_USBAppStart" android:summary="@string/USBAppStart_summary" android:defaultValue="true" />
+            <Preference android:title="@string/StartDelay" android:key="@string/Key_StartDelay" />
+            <CheckBoxPreference android:title="@string/title_UpdateCheck" android:key="@string/Key_UpdateCheck" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/Popup_music_broadcasts" android:key="@string/Key_Popup_music_broadcasts" android:summary="@string/Popup_music_broadcasts_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/SwitchTitleArtist" android:key="@string/Key_SwitchTitleArtist" android:defaultValue="false" />
+            <MultiSelectListPreference android:title="@string/DABBroadcasts" android:key="@string/Key_DABBroadcasts" android:defaultValue="@array/empty_array" />
+            <CheckBoxPreference android:title="@string/MediaSession" android:key="@string/Key_MediaSession" android:summary="@string/MediaSession_summary" android:defaultValue="false" />
+            <ListPreference android:title="@string/BMWModel" android:key="@string/Key_BMWModel" />
+            <PreferenceScreen android:title="@string/ChangeUnits" android:key="@string/ChangeUnits">
+                <PreferenceCategory android:title="@string/ChangeUnits">
+                    <ListPreference android:entries="@array/listentries_unit_speed" android:title="@string/SpeedUnits" android:key="@string/Key_unit_speed" android:defaultValue="km/h" android:entryValues="@array/listvalues_unit_speed" />
+                    <ListPreference android:entries="@array/listentries_unit_consumption" android:title="@string/ConsumptionUnits" android:key="@string/Key_unit_consumption" android:defaultValue="l/100" android:entryValues="@array/listvalues_unit_consumption" />
+                    <ListPreference android:title="@string/fuellevel" android:key="@string/Key_FuelLevelUnit" android:defaultValue="@string/Unit_FuelLevel" />
+                    <ListPreference android:entries="@array/listentries_unit_distance" android:title="@string/DistanceUnits" android:key="@string/Key_unit_range" android:defaultValue="km" android:entryValues="@array/listvalues_unit_distance" />
+                    <ListPreference android:entries="@array/listentries_unit_temperatur" android:title="@string/TemperatureUnits" android:key="@string/Key_unit_temperature" android:defaultValue="°C" android:entryValues="@array/listvalues_unit_temperature" />
+                    <ListPreference android:entries="@array/listentries_unit_time" android:title="@string/TimeUnits" android:key="@string/Key_unit_time" android:defaultValue="24h" android:entryValues="@array/listvalues_unit_time" />
+                    <MultiSelectListPreference android:title="@string/ConvertOBCUnits" android:key="@string/Key_ConvertOBCUnits" android:defaultValue="@array/empty_array" />
+                    <CheckBoxPreference android:title="@string/MPGUSA" android:key="@string/Key_MPGUSA" android:summary="@string/MPGUSA_summmary" android:defaultValue="true" />
+                </PreferenceCategory>
+            </PreferenceScreen>
+            <Preference android:title="@string/ToolbarSize" android:key="@string/Key_ToolbarSize" android:summary="@string/ToolbarSize_summary" />
+            <Preference android:title="@string/App_settings" android:key="@string/Key_app_settings" />
+            <Preference android:title="@string/DeleteAppData" android:key="@string/Key_DeleteAppData" android:summary="@string/DeleteAppData_summary" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <Preference android:title="@string/V7Settings" android:key="@string/Key_V7Settings" android:summary="@string/V7Settings_summary" />
+    <PreferenceScreen android:title="@string/Tab1" android:key="@string/Key_OBCPrefScreen" android:summary="@string/summary_category_obc">
+        <PreferenceCategory android:title="@string/Tab1">
+            <PreferenceScreen android:title="@string/Power_Prefs" android:key="@string/Power_Prefs" android:summary="@string/summary_Power_Prefs">
+                <PreferenceCategory android:title="@string/Power_Prefs">
+                    <CheckBoxPreference android:title="@string/PowerUnit" android:key="@string/Key_PowerUnit" android:defaultValue="true" />
+                    <EditTextPreference android:maxLength="4" android:title="@string/MaximumPower" android:key="@string/Key_MaximumPower" android:defaultValue="170" android:inputType="number" />
+                    <CheckBoxPreference android:title="@string/TorqueUnit" android:key="@string/Key_TorqueUnit" android:defaultValue="true" />
+                    <EditTextPreference android:maxLength="4" android:title="@string/Key_MaximumTorque" android:key="@string/Key_MaximumTorque" android:defaultValue="300" android:inputType="number" />
+                    <EditTextPreference android:maxLength="4" android:title="@string/CarWeight" android:key="@string/Key_CarWeight" android:defaultValue="1700" android:inputType="number" />
+                    <EditTextPreference android:maxLength="4" android:title="@string/CWValue" android:key="@string/Key_CWValue" android:defaultValue="0.29" android:inputType="numberDecimal" />
+                    <EditTextPreference android:maxLength="4" android:title="@string/FrontalArea" android:key="@string/Key_FrontalArea" android:defaultValue="2.17" android:inputType="numberDecimal" />
+                    <EditTextPreference android:maxLength="4" android:title="@string/AirDensity" android:key="@string/Key_AirDensity" android:defaultValue="1.2" android:inputType="numberDecimal" />
+                    <EditTextPreference android:maxLength="5" android:title="@string/RollingResistance" android:key="@string/Key_RollingResistance" android:defaultValue="0.015" android:inputType="numberDecimal" />
+                    <EditTextPreference android:maxLength="4" android:title="@string/EarthAcceleration" android:key="@string/Key_EarthAcceleration" android:defaultValue="9.81" android:inputType="numberDecimal" />
+                    <CheckBoxPreference android:title="@string/HeightCalc" android:key="@string/Key_HeightCalc" android:defaultValue="false" />
+                </PreferenceCategory>
+            </PreferenceScreen>
+            <PreferenceScreen android:title="@string/WarmUp_Prefs" android:key="@string/WarmUp_Prefs" android:summary="@string/summary_WarmUp_Prefs">
+                <PreferenceCategory android:title="@string/WarmUp_Prefs">
+                    <CheckBoxPreference android:title="@string/MmodelFactor" android:key="@string/Key_MmodelFactor" android:defaultValue="false" />
+                    <CheckBoxPreference android:title="@string/OdoFactor" android:key="@string/Key_OdoFactor" android:defaultValue="false" />
+                    <CheckBoxPreference android:title="@string/GearboxFactor" android:key="@string/Key_GearboxFactor" android:defaultValue="false" />
+                    <ListPreference android:entries="@array/listentries_fuelOpTemp" android:title="@string/FuelFactor" android:key="@string/Key_FuelFactor" android:defaultValue="1.0" android:entryValues="@array/listvalues_fuelOpTemp" />
+                    <ListPreference android:entries="@array/listentries_oilAmountOpTemp" android:title="@string/OilAmFactor" android:key="@string/Key_OilAmFactor" android:defaultValue="1.0" android:entryValues="@array/listvalues_oilAmountOpTemp" />
+                    <ListPreference android:entries="@array/listentries_oilVisOpTemp" android:title="@string/ViscoFactor" android:key="@string/Key_ViscoFactor" android:defaultValue="1.05" android:entryValues="@array/listvalues_oilVisOpTemp" />
+                </PreferenceCategory>
+            </PreferenceScreen>
+            <EditTextPreference android:maxLength="3" android:title="@string/Progress_transparency" android:key="@string/Key_Progress_transparency" android:summary="@string/summary_Progress_transparency" android:defaultValue="0" android:inputType="numberSigned" />
+            <EditTextPreference android:maxLength="15" android:title="@string/OBC_margin" android:key="@string/Key_OBC_margin" android:summary="@string/summary_OBC_margin" android:defaultValue="30/50/50" />
+            <EditTextPreference android:maxLength="3" android:title="@string/SpaceBottom" android:key="@string/Key_SpaceBottom" android:summary="@string/SpaceBottom_summary" android:defaultValue="0" android:inputType="numberSigned" />
+            <ListPreference android:entries="@array/listentries_bc" android:title="@string/title_BC" android:key="@string/Key_BC" android:summary="@string/HighLowBC" android:defaultValue="0" android:entryValues="@array/listvalues_bc" />
+            <CheckBoxPreference android:title="@string/LowBCCalc" android:key="@string/Key_LowBCCalc" android:summary="@string/LowBCCalc_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/ShowResetButtons" android:key="@string/Key_ShowResetButtons" android:summary="@string/ShowResetButtons_summary" android:defaultValue="false" />
+            <MultiSelectListPreference android:entries="@array/listentries_prog" android:title="@string/title_Prog" android:key="@string/Key_Prog" android:summary="@string/Summary_prog" android:defaultValue="@array/empty_array" android:entryValues="@array/listvalues_prog" />
+            <EditTextPreference android:maxLength="4" android:title="@string/title_Code" android:key="@string/Key_Code" android:summary="@string/Summary_Code" android:inputType="numberPassword" />
+            <CheckBoxPreference android:title="@string/title_automatic_Code" android:key="@string/Key_automatic_Code" android:summary="@string/Summary_automatic_Code" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_Coolant_Colors" android:key="@string/Key_Coolant_Colors" android:summary="@string/Coolant_Colors" android:defaultValue="true" />
+            <EditTextPreference android:maxLength="3" android:title="@string/Coolant_temperature" android:key="@string/Key_Coolant_temperature" android:summary="@string/summary_coolant_opttemp" android:defaultValue="95" android:inputType="number" />
+            <ListPreference android:entries="@array/listentries_oil" android:title="@string/title_oil_calc" android:key="@string/key_oil_calc" android:summary="@string/Oiltemp" android:defaultValue="logarithm" android:entryValues="@array/listvalues_oil" />
+            <EditTextPreference android:textColor="@color/white" android:maxLength="6" android:title="@string/title_oil_factor" android:key="@string/key_oil_factor" android:summary="@string/oil_temp_factor" android:defaultValue="1.0" android:inputType="numberDecimal" />
+            <EditTextPreference android:textColor="@color/white" android:maxLength="6" android:title="@string/title_VoltageCalc" android:key="@string/Key_VoltageCalc" android:summary="@string/summary_voltage_calc" android:defaultValue="1.0" android:inputType="numberDecimal" />
+            <EditTextPreference android:textColor="@color/white" android:maxLength="3" android:title="@string/FuelLevel_Max" android:key="@string/Key_FuelLevel_Max" android:defaultValue="65" android:inputType="numberSigned" />
+            <EditTextPreference android:textColor="@color/white" android:maxLength="4" android:title="@string/Enginge_speed_max" android:key="@string/Key_Enginge_speed_max" android:defaultValue="6500" android:inputType="numberSigned" />
+            <CheckBoxPreference android:title="@string/Warning_Gong" android:key="@string/Key_Warning_Gong" android:summary="@string/Warning_Gong_summary" android:defaultValue="false" />
+            <EditTextPreference android:textColor="@color/white" android:maxLength="4" android:title="@string/RPM_gong" android:key="@string/Key_RPM_gong" android:defaultValue="3000" android:inputType="numberSigned" />
+            <CheckBoxPreference android:title="@string/ShowWarnings" android:key="@string/Key_ShowWarnings" android:summary="@string/ShowWarnings_summary" android:defaultValue="true" />
+            <ListPreference android:title="@string/TrackInfoPosition" android:key="@string/Key_TrackInfoPosition" android:summary="@string/TrackInfo_summary" />
+            <CheckBoxPreference android:title="@string/TrackControlButtons" android:key="@string/Key_TrackControlButtons" android:summary="@string/TrackControlButtons_summary" android:defaultValue="true" />
+            <ListPreference android:entries="@array/listentries_fontsize" android:title="@string/FontSize2" android:key="@string/Key_FontSize2" android:summary="@string/FontSize2_summary" android:entryValues="@array/listvalues_fontsize2" />
+            <ListPreference android:entries="@array/listentries_clockformat" android:title="@string/ClockOptions" android:key="@string/Key_ClockOptions" android:entryValues="@array/listvalues_clockformat" />
+            <MultiSelectListPreference android:title="@string/WidgetValues" android:key="@string/Key_WidgetValues" android:summary="@string/WidgetValues_summary" android:defaultValue="@array/empty_array" />
+            <CheckBoxPreference android:title="@string/MIDRequests" android:key="@string/Key_MIDRequests" android:summary="@string/summary_MID_" android:defaultValue="false" />
+            <ListPreference android:entries="@array/empty_array" android:title="@string/MileageAdaption" android:key="@string/Key_MileageAdaption" android:summary="@string/MileageAdaption_summary" android:entryValues="@array/empty_array" />
+            <CheckBoxPreference android:title="@string/SaveLatestOBCData" android:key="@string/Key_SaveLatestOBCData" android:summary="@string/SaveLatestOBCData_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/CPUInfo" android:key="@string/Key_CPUInfo" android:summary="@string/CPUInfo_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/IndoorTemperature" android:key="@string/Key_IndoorTemperature" android:summary="@string/IndoorTemperature_summary" android:defaultValue="true" />
+            <EditTextPreference android:maxLength="3" android:title="@string/IndoorTemperaturePosition" android:key="@string/Key_IndoorTemperaturePosition" android:summary="@string/IndoorTemperaturePosition_summary" android:defaultValue="0" android:inputType="numberSigned" />
+            <ListPreference android:entries="@array/empty_array" android:title="@string/LongPressVehicleOptions" android:key="@string/Key_LongPressVehicleOptions" android:summary="@string/LongPressVehicleOptions_summary" android:entryValues="@array/empty_array" />
+            <ListPreference android:entries="@array/empty_array" android:title="@string/DoubleClickVehicleOptions" android:key="@string/Key_DoubleClickVehicleOptions" android:summary="@string/DoubleClickVehicleOptions_summary" android:entryValues="@array/empty_array" />
+            <CheckBoxPreference android:title="@string/ChristmasMode" android:key="@string/Key_ChristmasMode" android:summary="@string/ChristmasMode_summary" android:defaultValue="false" />
+            <PreferenceScreen android:title="@string/BackgroundOBC" android:key="@string/Key_BackgroundOBC" android:summary="@string/BackgroundOBC_summary">
+                <Preference android:title="@string/BackgroundImage" android:key="@string/Key_BackgroundImage" android:summary="@string/BackgroundImage_summary" />
+                <Preference android:title="@string/BackgroundImageTransparency" android:key="@string/Key_BackgroundImageTransparency" android:summary="@string/BackgroundImageTransparency_summary" />
+                <com.onegravity.colorpreference.ColorPickerPreference android:title="@string/BackgroundColor" android:key="@string/Key_BackgroundColor" android:summary="@string/BackgroundColor_summary" android:defaultValue="0" alphaSlider="true" />
+            </PreferenceScreen>
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_category_ike" android:key="@string/key_category_ike" android:summary="@string/category_ike">
+        <PreferenceCategory android:title="@string/title_category_ike" />
+        <EditTextPreference android:textColor="@color/white" android:maxLength="20" android:title="@string/title_ike_text" android:key="@string/Key_ike_text" android:summary="@string/Welcometext" android:defaultValue="@string/app_name" />
+        <ListPreference android:entries="@array/listentries_texttime" android:title="@string/title_texttime" android:key="@string/key_texttime" android:summary="@string/Welcometexttime" android:defaultValue="3" android:entryValues="@array/listvalues_texttime" />
+        <ListPreference android:entries="@array/listentries_gong" android:title="@string/title_ike_gong" android:key="@string/Key_ike_gong" android:summary="@string/Gongoption" android:defaultValue="0" android:entryValues="@array/listvalues_gong" />
+        <ListPreference android:entries="@array/listentries_ikescreen" android:title="@string/title_bc_screen" android:key="@string/key_bc_screen" android:summary="@string/bc_screen" android:defaultValue="disabled" android:entryValues="@array/listvalues_ikescreen" />
+        <CheckBoxPreference android:title="@string/title_showvolume" android:key="@string/Key_showvolume" android:summary="@string/showvolume" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/VolumeSpeaker" android:key="@string/Key_VolumeSpeaker" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/title_PDCToIKE" android:key="@string/Key_PDCToIKE" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/PDCDisplay" android:key="@string/Key_PDCDisplay" android:summary="@string/PDCDisplay_summary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/IKE_music_broadcasts" android:key="@string/Key_IKE_music_broadcasts" android:summary="@string/IKE_music_broadcasts_summary" android:defaultValue="false" />
+        <Preference android:title="@string/IKE_scroll_speed" android:key="@string/Key_IKE_scroll_speed" android:summary="@string/IKE_scroll_speed_summary" />
+        <CheckBoxPreference android:title="@string/NavigationIKEInfo" android:key="@string/Key_NavigationIKEInfo" android:summary="@string/NavigationIKEInfo_summary" android:defaultValue="false" />
+        <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/IKERequests" android:key="@string/Key_IKERequests" android:summary="@string/Mileage_Req" android:entryValues="@array/empty_array" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_category_light" android:key="@string/key_category_light" android:summary="@string/summary_category_Light">
+        <SwitchPreference android:title="@string/ModuleLightFunctions" android:key="@string/Key_ModuleLightFunctions" android:summary="@string/ModuleLightFunctions_summary_module" android:defaultValue="false" />
+        <SwitchPreference android:title="@string/AppLightFunctions" android:key="@string/Key_AppLightFunctions" android:summary="@string/ModuleLightFunctions_summary_app" android:defaultValue="true" />
+        <PreferenceCategory android:title="@string/Comfort_number" android:key="@string/Key_CategoryComfortBlink">
+            <ListPreference android:entries="@array/listentries_comfort" android:title="@string/Comfort_number" android:key="@string/Key_Comfort_number" android:summary="@string/Comfortblinknr" android:defaultValue="0" android:entryValues="@array/listvalues_comfort" />
+            <CheckBoxPreference android:title="@string/CorneringComfortBlink" android:key="@string/Key_CorneringComfortBlink" android:summary="@string/CorneringComfortBlink_summary" android:defaultValue="false" />
+        </PreferenceCategory>
+        <PreferenceCategory android:title="@string/title_Turn_Light" android:key="@string/Key_CategoryTurnLight">
+            <ListPreference android:entries="@array/listentries_cornerl" android:title="@string/title_Turn_Light" android:key="@string/Key_Turn_Light" android:summary="@string/Turnlight" android:defaultValue="0" android:entryValues="@array/listvalues_cornerl" />
+            <CheckBoxPreference android:title="@string/CorneringLightAlwaysOn" android:key="@string/Key_CorneringLightAlwaysOn" android:summary="@string/CorneringLightAlwaysOn_summary" android:defaultValue="false" />
+            <Preference android:title="@string/TurnLight_OT" android:key="@string/Key_TurnLight_OT" android:summary="@string/TurnLight_OT_summary" />
+        </PreferenceCategory>
+        <PreferenceCategory android:title="@string/title_DRL" android:key="@string/Key_CategoryDRL">
+            <MultiSelectListPreference android:entries="@array/listentries_DRL" android:title="@string/title_DRL" android:key="@string/Key_DRL" android:summary="@string/DRL" android:defaultValue="@array/empty_array" android:entryValues="@array/listvalues_DRL" />
+            <ListPreference android:entries="@array/listentries_drlstart" android:title="@string/DRL_ignition_pref" android:key="@string/key_DRL_ignition" android:summary="@string/DRL_ignition" android:defaultValue="1" android:entryValues="@array/listvalues_drlstart" />
+        </PreferenceCategory>
+        <PreferenceCategory android:title="@string/HighwayLights" android:key="@string/Key_CategoryHighwayLight">
+            <CheckBoxPreference android:title="@string/HighwayLights" android:key="@string/Key_HighWayLights" android:summary="@string/HighwayLights_summary" android:defaultValue="false" />
+        </PreferenceCategory>
+        <PreferenceCategory android:title="@string/OtherSettings" android:key="@string/Key_CategoryOtherLightSettings">
+            <CheckBoxPreference android:title="@string/ShowLightsOn" android:key="@string/Key_ShowLightsOn" android:summary="@string/ShowLightsOn_summary" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/ActivateLightsWithButtons" android:key="@string/Key_ActivateLightsWithButtons" android:summary="@string/ActivateLightsWithButtons_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:visibility="gone" android:title="@string/E38LM" android:key="@string/Key_E38LM" android:summary="@string/E38LM_summary" android:defaultValue="false" />
+        </PreferenceCategory>
+    </PreferenceScreen> /> 
+    <PreferenceScreen android:title="@string/title_category_pdc" android:key="@string/Key_PDCPrefScreen" android:summary="@string/summary_category_PDC">
+        <PreferenceCategory android:title="@string/title_category_pdc" android:key="@string/key_category_pdc">
+            <CheckBoxPreference android:title="@string/PDC_front" android:key="@string/Key_PDC_front" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/ReverseVolume" android:key="@string/Key_ReverseVolumeActive" android:summary="@string/ReverseVolume_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/ReverseVolumePDC" android:key="@string/Key_ReverseVolumePDC" android:summary="@string/ReverseVolumePDC_summary" android:defaultValue="false" />
+            <Preference android:title="@string/ReverseVolume_value" android:key="@string/Key_ReverseVolume" />
+            <CheckBoxPreference android:title="@string/title_PDC_switch" android:key="@string/Key_PDC_switch" android:summary="@string/PDCSwitch" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_PDC_switch2" android:key="@string/Key_PDC_switch2" android:summary="@string/PDCSwitch2" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/PDCToFront" android:key="@string/Key_PDC_to_front" android:summary="@string/PDCToFront_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/PDCFrontViewSwitch" android:key="@string/Key_PDCFrontViewSwitch" android:summary="@string/PDCFrontViewSwitch_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/PDCPopUp" android:key="@string/Key_PDCPopUp" android:summary="@string/PDCPopUp_summary" android:defaultValue="false" />
+            <ListPreference android:entries="@array/listentries_PDC" android:title="@string/title_PDC_image" android:key="@string/Key_PDC_image" android:summary="@string/PDCimage" android:defaultValue="E39Lim" android:entryValues="@array/listvalues_PDC" />
+            <CheckBoxPreference android:title="@string/DisableMirrorMovingButtons" android:key="@string/Key_DisableMirrorMovingButtons" android:summary="@string/DisableMirrorMovingButtons_text" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_automatic_mirror" android:key="@string/key_automatic_mirror" android:summary="@string/Mirrormemory" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_automatic_mirror_driver" android:key="@string/key_automatic_mirror_driver" android:summary="@string/Mirrormemory_driver" android:defaultValue="false" />
+            <EditTextPreference android:textColor="@color/white" android:maxLength="4" android:title="@string/title_mirror_time" android:key="@string/key_mirror_time" android:summary="@string/mirror_time" android:defaultValue="2000" android:inputType="number" />
+            <EditTextPreference android:textColor="@color/white" android:title="@string/title_mirror_time_driver" android:key="@string/key_mirror_time_driver" android:summary="@string/mirror_time" android:defaultValue="2000" android:inputType="number" />
+            <CheckBoxPreference android:title="@string/title_auc" android:key="@string/Key_auc" android:summary="@string/Circulating_air" android:defaultValue="false" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <MultiSelectListPreference android:entries="@array/listentries_GPS" android:title="@string/title_GPS_data" android:key="@string/key_GPS_data" android:summary="@string/GPS_data" android:defaultValue="@array/empty_array" android:entryValues="@array/listvalues_GPS" />
+    <PreferenceScreen android:title="@string/title_category_zv" android:key="@string/key_category_zv" android:summary="@string/summary_central_locking">
+        <PreferenceCategory android:title="@string/title_category_zv">
+            <CheckBoxPreference android:title="@string/CentralLockingStatus" android:key="@string/Key_CentralLockingStatus" android:summary="@string/CentralLockingStatus_summary" android:defaultValue="true" />
+            <ListPreference android:entries="@array/listentries_Close" android:title="@string/title_automatic_close" android:key="@string/Key_automatic_close" android:summary="@string/Automatic_close" android:defaultValue="0" android:entryValues="@array/listvalues_Close" />
+            <CheckBoxPreference android:title="@string/title_automatic_open" android:key="@string/key_automatic_open" android:summary="@string/Automatic_open" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_automatic_open2" android:key="@string/key_automatic_open2" android:summary="@string/Automatic_open2" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_automatic_open3" android:key="@string/key_automatic_open3" android:summary="@string/Automatic_open3" android:defaultValue="false" />
+            <ListPreference android:entries="@array/listentries_central_locking" android:title="@string/OpenCloseTelegram" android:key="@string/Key_OpenCloseTelegram" android:defaultValue="E39/1" android:entryValues="@array/listentries_central_locking" />
+            <CheckBoxPreference android:title="@string/title_doorsopen" android:key="@string/key_doorsopen" android:summary="@string/doorsopen" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/title_showsunroof" android:key="@string/key_showsunroof" android:summary="@string/showsunroof" android:defaultValue="true" />
+            <ListPreference android:title="@string/Sunroof_telegram" android:key="@string/Key_SunroofTelegram" />
+            <CheckBoxPreference android:title="@string/ShowBonnet" android:key="@string/Key_Bonnet" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/ShowOpenRearWindows" android:key="@string/Key_ShowOpenRearWindows" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/title_mirror_fold" android:key="@string/Key_mirrorfold" android:summary="@string/mirrorfolding" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/MirrorUnfoldingEngine" android:key="@string/Key_MirrorUnfoldingEngine" android:summary="@string/MirrorUnfoldingEngine_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_comfortclose" android:key="@string/Key_comfortclose" android:summary="@string/comfortclose" android:defaultValue="false" />
+            <Preference android:title="@string/ComfortCloseDuration" android:key="@string/Key_ComfortCloseDuration" android:summary="@string/ComfortCloseDuration_summary" />
+            <Preference android:title="@string/CloseWindows" android:key="@string/Key_CloseWindows" android:summary="@string/CloseWindows_summary" />
+            <CheckBoxPreference android:title="@string/SunroofComfortClose" android:key="@string/Key_SunroofComfortClose" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/ComfortCloseWindows" android:key="@string/Key_ComfortCloseWindows" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/DoorVolume" android:key="@string/Key_DoorVolume" android:summary="@string/DoorVolume_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/MirrorDoors" android:key="@string/Key_MirrorDoors" android:summary="@string/MirrorDoors_summary" android:defaultValue="false" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/ComingLeavingHome_category" android:key="@string/Key_CHLHPrefScreen" android:summary="@string/ComingLeavingHome_summary">
+        <PreferenceCategory android:title="@string/ComingLeavingHome_category" android:key="@string/ComingLeavingHome_category">
+            <Preference android:title="@string/CHLHModuleSettings" android:key="@string/Key_CHLHModuleSettings" android:summary="@string/CHLHModuleSettings_summary" />
+            <CheckBoxPreference android:title="@string/RadioShutDown_title" android:key="@string/Key_ShutDown" android:summary="@string/RadioShutDown" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/ExternVA" android:key="@string/Key_ExternVA" android:summary="@string/ExternVA_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/ComingHome_title" android:key="@string/Key_ComingHome" android:summary="@string/ComingHome" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/LeavingHome_title" android:key="@string/Key_LeavingHome" android:summary="@string/LeavingHome" android:defaultValue="false" /> android:summary="@string/ComingHome"/> 
+            <Preference android:title="@string/ComingHomeTimeMorning" android:key="@string/Key_ComingHomeTimeMorning" android:summary="@string/ComingHomeTimeMorning_summary" />
+            <Preference android:title="@string/ComingHomeTimeEvening" android:key="@string/Key_ComingHomeTimeEvening" android:summary="@string/ComingHomeTimeEvening_summary" />
+            <ListPreference android:entries="@array/listentries_memo_cominghome" android:title="@string/ComingHomeMemo" android:key="@string/Key_ComingHomeMemo" android:entryValues="@array/listvalues_memocominghome" />
+            <ListPreference android:entries="@array/listentries_memo_cominghome" android:title="@string/LeavingHomeMemo" android:key="@string/Key_LeavingHomeMemo" android:entryValues="@array/listvalues_memocominghome" />
+            <ListPreference android:entries="@array/listentries_shutdown_telegram" android:title="@string/Shutdown_telegram" android:key="@string/Key_Shutdown_telegram" android:entryValues="@array/listvalues_shutdown_telegram" />
+            <Preference android:title="@string/TryShutdown" android:key="@string/Key_TryShutdown" android:summary="@string/TryShutdown_summary" />
+            <MultiSelectListPreference android:title="@string/CHStart" android:key="@string/Key_CHStart" android:summary="@string/CHStart_summary" android:defaultValue="@array/empty_array" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/nav_dsp" android:key="@string/Key_dsp" android:summary="@string/DSP_summary">
+        <PreferenceCategory android:title="@string/nav_dsp">
+            <CheckBoxPreference android:title="@string/DSPButtonBC" android:key="@string/Key_DSPButtonBC" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/FixedRadioVolume" android:key="@string/Key_FixedRadioVolume" android:summary="@string/FixedRadioVolume_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_DSPStartAtEngineStart" android:key="@string/key_DSPStartAtEngineStart" android:summary="@string/DSPStartAtEngineStart" android:defaultValue="false" />
+            <Preference android:title="@string/DSP_second_start_delay" android:key="@string/Key_DSP_second_start_delay" />
+            <Preference android:title="@string/DSP_start_level" android:key="@string/Key_DSP_start_level" />
+            <CheckBoxPreference android:title="@string/ShowDSPVolumeButtons" android:key="@string/Key_ShowDSPVolumeButtons" android:summary="@string/ShowDSPVolumeButtons_summary" android:defaultValue="false" />
+            <ListPreference android:entries="@array/dspvolumesteps" android:title="@string/DSPVolumeSteps" android:key="@string/Key_DSPVolumeSteps" android:summary="@string/DSPVolumeSteps_summary" android:defaultValue="5" android:entryValues="@array/dspvolumesteps" />
+            <CheckBoxPreference android:title="@string/DSPEqualizerValues" android:key="@string/Key_DSPEqualizerValues" android:summary="@string/DSPEqualizerValues_summary" android:defaultValue="false" />
+            <ListPreference android:entries="@array/dspcdchanger" android:title="@string/DSPCDChanger" android:key="@string/Key_DSPCDChanger" android:summary="@string/DSPCDChanger_summary" android:entryValues="@array/dspcdchanger" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/title_category_other" android:key="@string/key_category_other" android:summary="@string/OtherSettings">
+        <PreferenceCategory android:title="@string/title_category_other">
+            <CheckBoxPreference android:title="@string/title_SetClockDate" android:key="@string/Key_SetClockDate" android:defaultValue="true" />
+            <Preference android:title="@string/MFLSettings" android:key="@string/Key_MFLSettings" />
+            <CheckBoxPreference android:title="@string/Aux_heat" android:key="@string/Key_AuxHeat" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/CDChanger" android:key="@string/Key_CDChanger" android:summary="@string/CDChanger_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/MirrorButtons" android:key="@string/Key_MirrorButtons" android:summary="@string/MirrorButtons_summary" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/ConvertibleTop" android:key="@string/Key_ConvertibleTop" android:summary="@string/ConvertibleTop_summary" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/title_OBDScreenOn" android:key="@string/Key_OBDScreenOn" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/ShowControlScreen" android:key="@string/Key_ShowControlScreen" android:defaultValue="true" />
+            <CheckBoxPreference android:title="@string/ShowPDCScreen" android:key="@string/Key_ShowPDCScreen" android:defaultValue="true" />
+            <ListPreference android:entries="@array/listentries_flowcontrol" android:title="@string/title_flowcontrol" android:key="@string/key_flowcontrol" android:summary="@string/Flow" android:defaultValue="1" android:entryValues="@array/listvalues_flowcontrol" />
+            <CheckBoxPreference android:title="@string/title_ExpertMode" android:key="@string/Key_ExpertMode" android:summary="@string/ExpertMode" android:defaultValue="false" />
+            <CheckBoxPreference android:title="@string/AppLog" android:key="@string/Key_AppLog" android:summary="@string/AppLog_summary" android:defaultValue="true" />
+            <SwitchPreference android:title="@string/BFD" android:key="@string/Key_BFD" android:summary="@string/BFD_summary" android:defaultValue="false" />
+            <Preference android:title="@string/BFDOnTime" android:key="@string/Key_BFDOnTime" />
+            <MultiSelectListPreference android:entries="@array/empty_array" android:title="@string/BFDLights" android:key="@string/Key_BFDLights" android:summary="@string/BFDLights_summary" android:entryValues="@array/empty_array" />
+            <CheckBoxPreference android:title="@string/SDVC" android:key="@string/Key_SDVC" android:summary="@string/SDVC_summary" />
+            <SwitchPreference android:title="@string/GarageMode" android:key="@string/Key_GarageMode" android:summary="@string/GarageMode_summary" android:defaultValue="false" />
+            <ListPreference android:title="@string/QuickLaunchSize" android:key="@string/Key_QuickLaunchSize" android:summary="@string/QuickLaunchSize_summary" />
+            <Preference android:title="@string/AutomaticAppStart" android:key="@string/Key_AutomaticAppStart" android:summary="@string/AutomaticAppStart_summary" />
+            <Preference android:title="@string/AutomaticAppStart2" android:key="@string/Key_AutomaticAppStart2" android:summary="@string/AutomaticAppStart2_summary" />
+            <Preference android:title="@string/DelayAutomaticAppStart" android:key="@string/Key_DelayAutomaticAppStart" />
+            <CheckBoxPreference android:title="@string/AutomaticBackSwitch" android:key="@string/Key_AutomaticBackSwitch" android:summary="@string/AutomaticBackSwitch_summary" />
+            <Preference android:title="@string/DelayBackSwitch" android:key="@string/Key_DelayBackSwitch" />
+            <CheckBoxPreference android:title="@string/StopAppIgnitionOff" android:key="@string/Key_StopAppIgnitionOff" android:summary="@string/StopAppIgnitionOff_summary" />
+            <CheckBoxPreference android:title="@string/MemoFunction" android:key="@string/Key_MemoFunction" android:summary="@string/MemoFunction_summary" android:defaultValue="false" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+</PreferenceScreen>

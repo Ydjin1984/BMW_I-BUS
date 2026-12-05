@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/darkdarkgrey" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/text" android:background="@color/darkdarkgrey" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="" android:textAlignment="gravity" android:layout_marginStart="10.0dp" style="@style/spinnerItemStyle" />
+    <CheckBox android:id="@id/checkbox" android:background="@color/darkdarkgrey" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBaseline="@id/text" android:layout_alignEnd="@id/text" style="@style/spinnerDropDownItemStyle" />
+</RelativeLayout>

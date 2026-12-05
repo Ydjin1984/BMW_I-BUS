@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/informations" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="30.0dp">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/model" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Vehicle" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/model_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:layout_alignBaseline="@id/model" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/language" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Language" android:layout_below="@id/model" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/language_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:layout_below="@id/model" android:layout_marginEnd="0.0dp" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/units" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Units" android:layout_below="@id/language" />
+            <ImageView android:textSize="@dimen/font_bc_22" android:id="@id/settings_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_menu_preferences" android:text="@string/Units" android:layout_below="@id/language" android:layout_toEndOf="@id/units" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/units_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:layout_below="@id/language" android:layout_marginEnd="0.0dp" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/service" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Last_service" android:layout_below="@id/units" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/service_km" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:layout_alignBaseline="@id/service" android:layout_marginEnd="0.0dp" android:layout_alignParentEnd="true" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/service_l" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:layout_below="@id/service" android:layout_alignEnd="@id/service_km" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/VIN" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/VIN" android:layout_below="@id/service_l" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/vin_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:layout_below="@id/service_l" android:layout_alignEnd="@id/service_km" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/gear" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Current_gear" android:layout_below="@id/VIN" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/gear_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:layout_below="@id/VIN" android:layout_alignEnd="@id/model_value" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/oil_level" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/Oillevel" android:layout_below="@id/gear" />
+            <RelativeLayout android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_alignTop="@id/oil_level" android:layout_alignParentEnd="true">
+                <ProgressBar android:id="@id/progressBar_oil_level" android:background="@drawable/skala_0_10" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="5.0dp" android:progress="0" android:progressDrawable="@drawable/custom_progressbar_oil" style="?android:progressBarStyleHorizontal" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

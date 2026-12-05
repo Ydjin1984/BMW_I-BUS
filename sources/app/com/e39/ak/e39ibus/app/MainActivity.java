@@ -1,0 +1,3769 @@
+package com.e39.ak.e39ibus.app;
+
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.app.AlertDialog;
+import android.appwidget.AppWidgetManager;
+import android.content.BroadcastReceiver;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.content.ServiceConnection;
+import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
+import android.content.res.ColorStateList;
+import android.content.res.Configuration;
+import android.content.res.Resources;
+import android.location.LocationManager;
+import android.net.NetworkInfo;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.Environment;
+import android.os.Handler;
+import android.os.IBinder;
+import android.os.Message;
+import android.preference.PreferenceManager;
+import android.text.InputFilter;
+import android.util.DisplayMetrics;
+import android.util.Log;
+import android.view.KeyEvent;
+import android.view.LayoutInflater;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.view.MotionEvent;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.WindowManager;
+import android.widget.Button;
+import android.widget.CheckBox;
+import android.widget.CompoundButton;
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.RelativeLayout;
+import android.widget.TextView;
+import android.widget.Toast;
+import androidx.appcompat.widget.Toolbar;
+import androidx.drawerlayout.widget.DrawerLayout;
+import androidx.fragment.app.Fragment;
+import androidx.viewpager.widget.ViewPager;
+import com.e39.ak.e39ibus.app.Widget.IBUSAppWidget;
+import com.e39.ak.e39ibus.app.p028.TestActivity;
+import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.navigation.NavigationView;
+import java.io.File;
+import java.lang.ref.WeakReference;
+import java.lang.reflect.Array;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Locale;
+import java.util.Objects;
+import java.util.Set;
+import java.util.Timer;
+import java.util.TimerTask;
+
+/* JADX INFO: loaded from: classes.dex */
+public class MainActivity extends androidx.appcompat.app.e implements com.e39.ak.e39ibus.app.j2.a.e2, NavigationView.c {
+    static LocationManager A;
+    static Context B;
+    static SharedPreferences F;
+    static Resources G;
+    public static Resources v;
+    public static String x;
+    public static SharedPreferences y;
+    static androidx.fragment.app.n z;
+    DrawerLayout K;
+    androidx.fragment.app.x L;
+    com.e39.ak.e39ibus.app.p028.h M;
+    com.e39.ak.e39ibus.app.p028.e N;
+    x0 O;
+    com.e39.ak.e39ibus.app.p2.a P;
+    NavigationView R;
+    com.e39.ak.e39ibus.app.p028.c V;
+    Toolbar W;
+    e1 X;
+    Timer a0;
+    CheckBox c0;
+    CheckBox d0;
+    LinearLayout g0;
+    private UsbService h0;
+    private h0 i0;
+    private n2 k0;
+    private com.e39.ak.e39ibus.app.d l0;
+    private com.e39.ak.e39ibus.app.f3.b m0;
+    private com.e39.ak.e39ibus.app.g3.a n0;
+    private j1 o0;
+    public static final String s = "com.e39.ak.e39ibus.app";
+    private static final String u = "MainActivity";
+    protected static final char[] t = "0123456789ABCDEF".toCharArray();
+    public static String w = "";
+    static String C = "";
+    static String D = "E39";
+    static String E = "dialog";
+    static boolean H = false;
+    public static boolean I = false;
+    public static boolean J = false;
+    long Q = 1000;
+    boolean S = false;
+    ArrayList<String> T = new ArrayList<>();
+    boolean U = false;
+    private final BroadcastReceiver Y = new a();
+    boolean Z = false;
+    TimerTask b0 = new j();
+    float e0 = -1.0f;
+    boolean f0 = false;
+    private final ServiceConnection j0 = new a0();
+    boolean p0 = false;
+    private BroadcastReceiver q0 = new y();
+
+    class a extends BroadcastReceiver {
+        class DialogInterfaceOnClickListenerC0091a implements DialogInterface.OnClickListener {
+            DialogInterfaceOnClickListenerC0091a() {
+            }
+
+            @Override // android.content.DialogInterface.OnClickListener
+            public void onClick(DialogInterface dialogInterface, int i2) {
+                dialogInterface.dismiss();
+                Intent intent = new Intent(MainActivity.this, (Class<?>) ActivityA.class);
+                intent.putExtra("USB", true);
+                if (UsbService.w) {
+                    MainActivity.this.startActivityForResult(intent, 7);
+                } else {
+                    MainActivity.this.startActivity(intent);
+                }
+            }
+        }
+
+        class b implements DialogInterface.OnClickListener {
+            b() {
+            }
+
+            @Override // android.content.DialogInterface.OnClickListener
+            public void onClick(DialogInterface dialogInterface, int i2) {
+                dialogInterface.dismiss();
+            }
+        }
+
+        class c implements Runnable {
+            c() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                try {
+                    MainActivity.this.V = new com.e39.ak.e39ibus.app.p028.c(MainActivity.this.getApplicationContext(), MainActivity.this);
+                    if (o1.h0()) {
+                        MainActivity.this.V.f5601b = false;
+                    }
+                    MainActivity.this.V.p();
+                    MainActivity.y.edit().putBoolean("NOTFIRSTSTART", true).apply();
+                    if (o1.a0()) {
+                        o1.w();
+                    }
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+            }
+        }
+
+        class d implements Runnable {
+            class RunnableC0092a implements Runnable {
+                RunnableC0092a() {
+                }
+
+                @Override // java.lang.Runnable
+                public void run() {
+                    try {
+                        x2.e0.setCurrentItem(x2.g0);
+                    } catch (Exception e2) {
+                        e2.printStackTrace();
+                    }
+                }
+            }
+
+            d() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                try {
+                    Thread.sleep(400L);
+                } catch (InterruptedException e2) {
+                    e2.printStackTrace();
+                }
+                if (MainActivity.this.isFinishing()) {
+                    return;
+                }
+                MainActivity.this.runOnUiThread(new RunnableC0092a());
+            }
+        }
+
+        class e implements DialogInterface.OnClickListener {
+            final /* synthetic */ Context f4367b;
+
+            e(Context context) {
+                this.f4367b = context;
+            }
+
+            @Override // android.content.DialogInterface.OnClickListener
+            public void onClick(DialogInterface dialogInterface, int i2) {
+                com.e39.ak.e39ibus.app.t1.c.D("", null, this.f4367b);
+                com.e39.ak.e39ibus.app.t1.c.f6089h = false;
+            }
+        }
+
+        class f implements DialogInterface.OnClickListener {
+            f() {
+            }
+
+            @Override // android.content.DialogInterface.OnClickListener
+            public void onClick(DialogInterface dialogInterface, int i2) {
+                dialogInterface.dismiss();
+            }
+        }
+
+        a() {
+        }
+
+        @Override // android.content.BroadcastReceiver
+        public void onReceive(Context context, Intent intent) {
+            if (intent != null) {
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.app.usbservice.USB_PERMISSION_NOT_GRANTED")) {
+                    MainActivity mainActivity = MainActivity.this;
+                    mainActivity.W(mainActivity.getResources().getString(R.string.USB_not_granted));
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.usbservice.NO_USB")) {
+                    MainActivity mainActivity2 = MainActivity.this;
+                    mainActivity2.W(mainActivity2.getResources().getString(R.string.NO_USB));
+                    if (intent.hasExtra("hasSupportedUSB")) {
+                        AlertDialog.Builder builder = new AlertDialog.Builder(MainActivity.this);
+                        builder.setTitle(context.getString(R.string.Attention));
+                        builder.setMessage(MainActivity.this.getResources().getString(R.string.USBNotSelected));
+                        builder.setPositiveButton(MainActivity.this.getResources().getString(android.R.string.yes), new DialogInterfaceOnClickListenerC0091a());
+                        builder.setNegativeButton(MainActivity.this.getResources().getString(android.R.string.cancel), new b());
+                        builder.show();
+                    }
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.usbservice.USB_NOT_SUPPORTED")) {
+                    MainActivity mainActivity3 = MainActivity.this;
+                    mainActivity3.W(mainActivity3.getResources().getString(R.string.USB_not_supported));
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app..connectivityservices.USB_READY")) {
+                    Log.i("USB status", "USB is ready");
+                    if (!MainActivity.this.U) {
+                        new Thread(new c()).start();
+                    }
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.NEW_PDC_SWITCH") && MainActivity.y.getBoolean(MainActivity.this.getString(R.string.Key_ShowPDCScreen), true)) {
+                    Log.i("PDC", "SWITCH in app");
+                    if (MainActivity.y.getBoolean(context.getString(R.string.Key_PDCFrontViewSwitch), false)) {
+                        Intent launchIntentForPackage = context.getPackageManager().getLaunchIntentForPackage("com.microntek.frontview");
+                        if (launchIntentForPackage != null) {
+                            p1.I = true;
+                            launchIntentForPackage.addFlags(268435456);
+                            context.getApplicationContext().startActivity(launchIntentForPackage);
+                            Log.i("PDC", "SWITCH to front view " + p1.I);
+                        } else {
+                            Log.e("PDC", "Switch error, FrontView app not available!");
+                        }
+                    } else if (x2.e0 != null || MainActivity.this.isFinishing()) {
+                        ViewPager viewPager = x2.e0;
+                        if (viewPager != null) {
+                            viewPager.setCurrentItem(x2.g0);
+                        }
+                    } else {
+                        MainActivity.z.l().q(R.id.container, new x2()).i();
+                        new Thread(new d()).start();
+                    }
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.NEW_PDC_BACKSWITCH") && MainActivity.y.getBoolean(MainActivity.this.getString(R.string.Key_ShowPDCScreen), true)) {
+                    Log.i("PDC", "BACKSWITCH");
+                    if (o1.r) {
+                        x2.e0.setCurrentItem(0);
+                        if (Build.VERSION.SDK_INT < 24 || !MainActivity.this.isInMultiWindowMode()) {
+                            MainActivity.this.moveTaskToBack(true);
+                        }
+                        o1.r = false;
+                    } else {
+                        x2.e0.setCurrentItem(0);
+                    }
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.NEW_IMMO_DATA") && !MainActivity.this.isFinishing()) {
+                    MainActivity mainActivity4 = MainActivity.this;
+                    if (!mainActivity4.S) {
+                        mainActivity4.h0();
+                    }
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.ERROR_LOAD_PREFS") && !MainActivity.this.isFinishing()) {
+                    MainActivity.this.j0();
+                }
+                if (Objects.equals(intent.getAction(), "CHECK_READY") && !o1.s0()) {
+                    MainActivity.this.R.getMenu().removeItem(R.id.nav_dsp);
+                }
+                if (Objects.equals(intent.getAction(), "com.e39.ak.e39ibus.app.RECREATE_ACTIVITY")) {
+                    MainActivity.this.recreate();
+                }
+                if (intent.getAction().equals("CarConfigDifferent")) {
+                    AlertDialog.Builder builder2 = new AlertDialog.Builder(MainActivity.this);
+                    builder2.setTitle(MainActivity.this.getString(R.string.Attention));
+                    builder2.setMessage(MainActivity.this.getString(R.string.CarConfigDifferent));
+                    builder2.setPositiveButton(MainActivity.this.getString(android.R.string.yes), new e(context));
+                    builder2.setNegativeButton(MainActivity.this.getString(android.R.string.cancel), new f());
+                    builder2.show();
+                }
+            }
+        }
+    }
+
+    class a0 implements ServiceConnection {
+        a0() {
+        }
+
+        @Override // android.content.ServiceConnection
+        public void onServiceConnected(ComponentName componentName, IBinder iBinder) {
+            if (MainActivity.this.h0 == null) {
+                MainActivity.this.h0 = ((UsbService.i) iBinder).a();
+                MainActivity.this.h0.u(MainActivity.this.i0);
+            }
+        }
+
+        @Override // android.content.ServiceConnection
+        public void onServiceDisconnected(ComponentName componentName) {
+            MainActivity.this.h0 = null;
+        }
+    }
+
+    class b implements Runnable {
+        final /* synthetic */ String f4371b;
+
+        b(String str) {
+            this.f4371b = str;
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            MainActivity.this.X.c(this.f4371b);
+        }
+    }
+
+    class b0 implements Runnable {
+        final /* synthetic */ String f4373b;
+
+        class a extends TimerTask {
+            a() {
+            }
+
+            @Override // java.util.TimerTask, java.lang.Runnable
+            public void run() {
+                com.e39.ak.e39ibus.app.f1.a.a();
+            }
+        }
+
+        class b extends TimerTask {
+            b() {
+            }
+
+            @Override // java.util.TimerTask, java.lang.Runnable
+            public void run() {
+                com.e39.ak.e39ibus.app.f1.a.a();
+            }
+        }
+
+        class c implements Runnable {
+            c() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                if (MainActivity.this.isFinishing()) {
+                    return;
+                }
+                try {
+                    MainActivity.this.h0();
+                } catch (Exception unused) {
+                }
+            }
+        }
+
+        class d implements Runnable {
+            final /* synthetic */ Fragment f4378b;
+
+            d(Fragment fragment) {
+                this.f4378b = fragment;
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                try {
+                    if (o1.s) {
+                        MainActivity.this.n0();
+                    } else if (this.f4378b == null) {
+                        MainActivity.z.l().q(R.id.container, new x2()).i();
+                        x2.e0.setCurrentItem(x2.g0);
+                    } else {
+                        x2.e0.setCurrentItem(x2.g0);
+                    }
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+            }
+        }
+
+        class e implements Runnable {
+            e() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                try {
+                    new s0().a(MainActivity.this, x2.e0.getRootView(), false);
+                    k2.a(x2.e0.getRootView());
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+            }
+        }
+
+        class f implements Runnable {
+            final /* synthetic */ Fragment f4381b;
+
+            f(Fragment fragment) {
+                this.f4381b = fragment;
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                if (o1.s && !ActivityA.s && !ActivityE.f4334b && !TestActivity.f5572b && !o1.M4) {
+                    MainActivity.this.n0();
+                }
+                if (this.f4381b != null || o1.s) {
+                    x2.e0.setCurrentItem(x2.g0);
+                } else {
+                    MainActivity.z.l().q(R.id.container, new x2()).i();
+                    x2.e0.setCurrentItem(x2.g0);
+                }
+                o1.x1 = true;
+            }
+        }
+
+        class g implements Runnable {
+            g() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                if (o1.r) {
+                    x2.e0.setCurrentItem(0);
+                    if (Build.VERSION.SDK_INT < 24 || !MainActivity.this.isInMultiWindowMode()) {
+                        MainActivity.this.moveTaskToBack(true);
+                    }
+                    o1.r = false;
+                } else {
+                    x2.e0.setCurrentItem(0);
+                }
+                o1.x1 = false;
+            }
+        }
+
+        class h implements Runnable {
+            final /* synthetic */ int[] f4384b;
+
+            h(int[] iArr) {
+                this.f4384b = iArr;
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                com.e39.ak.e39ibus.app.r1.g gVar = (com.e39.ak.e39ibus.app.r1.g) z2.e0.h0(MainActivity.t0(R.id.viewpager, 0));
+                if (gVar.f0()) {
+                    gVar.W1(this.f4384b);
+                }
+            }
+        }
+
+        class i implements Runnable {
+            i() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                if (o1.r) {
+                    x2.e0.setCurrentItem(0);
+                    MainActivity.this.moveTaskToBack(true);
+                    o1.r = false;
+                } else {
+                    x2.e0.setCurrentItem(0);
+                }
+                o1.x1 = false;
+            }
+        }
+
+        class j implements Runnable {
+            final /* synthetic */ Fragment f4387b;
+
+            j(Fragment fragment) {
+                this.f4387b = fragment;
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                if (o1.s && !ActivityA.s && !ActivityE.f4334b && !TestActivity.f5572b && !o1.M4) {
+                    MainActivity.this.n0();
+                }
+                if (this.f4387b != null || o1.s) {
+                    x2.e0.setCurrentItem(x2.g0);
+                } else {
+                    MainActivity.z.l().q(R.id.container, new x2()).i();
+                    x2.e0.setCurrentItem(x2.g0);
+                }
+            }
+        }
+
+        class k implements Runnable {
+            k() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                o1.g5 = true;
+                o1.E();
+            }
+        }
+
+        class l implements Runnable {
+            final /* synthetic */ int[] f4390b;
+
+            l(int[] iArr) {
+                this.f4390b = iArr;
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                MainActivity.this.z();
+                try {
+                    com.e39.ak.e39ibus.app.j2.e eVar = (com.e39.ak.e39ibus.app.j2.e) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.g0));
+                    if (eVar == null || !eVar.f0()) {
+                        return;
+                    }
+                    eVar.U1(this.f4390b, MainActivity.this.n0.d());
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+            }
+        }
+
+        class m implements Runnable {
+            m() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                k2.a(x2.e0.getRootView());
+                RelativeLayout relativeLayout = (RelativeLayout) x2.e0.getRootView().findViewById(R.id.track_layout);
+                if (relativeLayout == null || com.e39.ak.e39ibus.app.j2.a.Q0) {
+                    return;
+                }
+                if (!com.e39.ak.e39ibus.app.j2.a.O0 || com.e39.ak.e39ibus.app.j2.a.N0 || k2.f5419b || k2.f5420c || k2.f5422e || k2.f5421d || k2.f5423f || k2.f5418a || k2.f5424g) {
+                    o1.m1 = PreferenceManager.getDefaultSharedPreferences(MainActivity.this).getBoolean(MainActivity.this.getString(R.string.Key_Popup_music_broadcasts), false);
+                    relativeLayout.setVisibility(8);
+                } else {
+                    o1.m1 = false;
+                    relativeLayout.setVisibility(0);
+                    relativeLayout.setVisibility(0);
+                }
+            }
+        }
+
+        class n implements Runnable {
+            n() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                k2.a(x2.e0.getRootView());
+            }
+        }
+
+        class o implements Runnable {
+            o() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                k2.a(x2.e0.getRootView());
+                RelativeLayout relativeLayout = (RelativeLayout) x2.e0.getRootView().findViewById(R.id.track_layout);
+                if (relativeLayout == null || com.e39.ak.e39ibus.app.j2.a.Q0) {
+                    return;
+                }
+                if (!com.e39.ak.e39ibus.app.j2.a.O0 || com.e39.ak.e39ibus.app.j2.a.N0 || k2.f5419b || k2.f5420c || k2.f5422e || k2.f5421d || k2.f5423f || k2.f5418a || k2.f5424g) {
+                    relativeLayout.setVisibility(8);
+                } else {
+                    relativeLayout.setVisibility(0);
+                }
+            }
+        }
+
+        class p implements Runnable {
+            p() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                k2.a(x2.e0.getRootView());
+            }
+        }
+
+        class q implements Runnable {
+            final /* synthetic */ int f4396b;
+
+            q(int i2) {
+                this.f4396b = i2;
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                y1 y1Var = new y1(MainActivity.this.getApplicationContext());
+                MainActivity mainActivity = MainActivity.this;
+                mainActivity.X.c(y1Var.a(this.f4396b, mainActivity.getApplicationContext(), false));
+            }
+        }
+
+        class r implements Runnable {
+            final /* synthetic */ int[] f4398b;
+
+            r(int[] iArr) {
+                this.f4398b = iArr;
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                com.e39.ak.e39ibus.app.r1.g gVar = (com.e39.ak.e39ibus.app.r1.g) z2.e0.h0(MainActivity.t0(R.id.viewpager, 0));
+                if (gVar.f0()) {
+                    gVar.X1(this.f4398b);
+                }
+            }
+        }
+
+        class s implements Runnable {
+            s() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                try {
+                    new s0().a(MainActivity.this, x2.e0.getRootView(), true);
+                    k2.a(x2.e0.getRootView());
+                } catch (Exception unused) {
+                }
+            }
+        }
+
+        class t implements Runnable {
+            t() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                o1.c();
+            }
+        }
+
+        b0(String str) {
+            this.f4373b = str;
+        }
+        @Override // java.lang.Runnable
+        public void run() {
+            a2 a2Var;
+            com.e39.ak.e39ibus.app.j2.b bVar;
+            int[] iArrI = o1.i(this.f4373b);
+            if (iArrI.length > 4) {
+                try {
+                    if (o1.R(iArrI) && iArrI.length == iArrI[1] + 2) {
+                        Fragment fragmentH0 = null;
+                        try {
+                            fragmentH0 = x2.h0.h0("android:switcher:2131297457:" + x2.e0.getCurrentItem());
+                        } catch (Error | Exception unused) {
+                        }
+                        switch (iArrI[0]) {
+                            case 0:
+                                if (iArrI[2] == 63 && iArrI[3] == 160) {
+                                    if (iArrI[1] == 3) {
+                                        com.e39.ak.e39ibus.app.b1.b.f4798a = true;
+                                    }
+                                    if (c1.d0 && iArrI.length > 18) {
+                                        Intent intent = new Intent(c1.k0);
+                                        intent.putExtra(c1.m0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent);
+                                    }
+                                    if (o1.K1 && iArrI.length < 18) {
+                                        Intent intent2 = new Intent(c1.k0);
+                                        intent2.putExtra(c1.l0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent2);
+                                        o1.K1 = false;
+                                    }
+                                }
+                                if (iArrI[2] == 191) {
+                                    if (iArrI[3] == 114) {
+                                        o1.q(iArrI[4]);
+                                    }
+                                    if (iArrI[3] == 118 && iArrI[4] == 2 && o1.l5 && o1.s2.contains("4")) {
+                                        o1.s1();
+                                    }
+                                    if (iArrI[3] == 122) {
+                                        o1.w1 = 3;
+                                        o1.K0(iArrI);
+                                        if (!o1.g5 && !o1.R4 && !o1.S2 && o1.L0 == 0 && !o1.a1 && o1.l5) {
+                                            if (o1.U4) {
+                                                o1.T4 = true;
+                                                new o1.o().start();
+                                            }
+                                            new Thread(new k()).start();
+                                        }
+                                        if (x2.e0.getCurrentItem() == 0 && fragmentH0 != null) {
+                                            try {
+                                                Thread.sleep(20L);
+                                            } catch (InterruptedException e2) {
+                                                e2.printStackTrace();
+                                            }
+                                            MainActivity.this.runOnUiThread(new m());
+                                        }
+                                        if (x2.e0.getCurrentItem() == x2.g0 && fragmentH0 != null) {
+                                            MainActivity.this.runOnUiThread(new n());
+                                        }
+                                    }
+                                }
+                                if ((iArrI[0] != 128 || iArrI[0] == 91) && (iArrI[2] == 192 || iArrI[2] == 231)) {
+                                    Intent intent3 = new Intent("MID_DATA");
+                                    intent3.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent3);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0 && fragmentH0 != null && (Objects.equals(o1.a(iArrI), "OBC") || (iArrI[3] == 42 && iArrI[4] == 0))) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    try {
+                                        a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                        if (a2Var == null && a2Var.f0()) {
+                                            a2Var.T1(iArrI);
+                                            break;
+                                        }
+                                    } catch (Exception unused2) {
+                                        return;
+                                    }
+                                }
+                                break;
+                            case 8:
+                                if (iArrI[3] == 124) {
+                                    o1.k1(iArrI);
+                                    if (x2.e0.getCurrentItem() == 0 && fragmentH0 != null) {
+                                        try {
+                                            Thread.sleep(20L);
+                                        } catch (InterruptedException e3) {
+                                            e3.printStackTrace();
+                                        }
+                                        MainActivity.this.runOnUiThread(new o());
+                                    }
+                                    if (x2.e0.getCurrentItem() == x2.g0 && fragmentH0 != null) {
+                                        MainActivity.this.runOnUiThread(new p());
+                                    }
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent4 = new Intent("MID_DATA");
+                                    intent4.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent4);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent5 = new Intent("MID_DATA");
+                                    intent5.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent5);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 24:
+                                MainActivity.this.O.n();
+                                if (iArrI[3] == 57) {
+                                    Intent intent6 = new Intent("com.e39.ak.e39ibus.app.CD_CHANGER_STATE");
+                                    MainActivity.this.O.d(iArrI[5]);
+                                    String strA = "Playing_State";
+                                    x0 x0Var = MainActivity.this.O;
+                                    intent6.putExtra(strA, x0.f6234a);
+                                    intent6.putExtra("Random_State", MainActivity.this.O.f6236c);
+                                    MainActivity.this.O.b(iArrI[7]);
+                                    intent6.putExtra("CD_Slots", MainActivity.this.O.f6240g);
+                                    MainActivity.this.O.c(iArrI[9], iArrI[10]);
+                                    intent6.putExtra("Track_Number", MainActivity.this.O.f6238e);
+                                    intent6.putExtra("CD_Number", MainActivity.this.O.f6239f);
+                                    b.o.a.a.b(MainActivity.this).d(intent6);
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent7 = new Intent("MID_DATA");
+                                    intent7.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent7);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent8 = new Intent("MID_DATA");
+                                    intent8.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent8);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 48:
+                                if (z2.d0 != null) {
+                                    Fragment fragmentH1 = z2.e0.h0("android:switcher:2131297457:" + z2.d0.getCurrentItem());
+                                    if (z2.d0.getCurrentItem() == 2 && fragmentH1 != null && iArrI.length > 8) {
+                                        com.e39.ak.e39ibus.app.r1.a aVar = (com.e39.ak.e39ibus.app.r1.a) z2.e0.h0(MainActivity.t0(R.id.viewpager, 2));
+                                        if (aVar.f0()) {
+                                            aVar.X1(iArrI);
+                                        }
+                                    }
+                                } else if (iArrI.length > 8) {
+                                    com.e39.ak.e39ibus.app.r1.a.Y1(iArrI, MainActivity.y);
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent9 = new Intent("MID_DATA");
+                                    intent9.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent9);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent10 = new Intent("MID_DATA");
+                                    intent10.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent10);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 68:
+                                if (iArrI[2] == 191 && iArrI[3] == 116) {
+                                    o1.h(iArrI);
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent11 = new Intent("MID_DATA");
+                                    intent11.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent11);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent12 = new Intent("MID_DATA");
+                                    intent12.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent12);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 80:
+                                if (o1.t0() && iArrI[2] == 106 && iArrI[3] == 50) {
+                                    MainActivity.this.runOnUiThread(new q(iArrI[4]));
+                                }
+                                if (o1.A5) {
+                                    y1 y1Var = new y1(MainActivity.this.getApplicationContext());
+                                    y1Var.c(y1Var.b(iArrI), MainActivity.this.O);
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent13 = new Intent("MID_DATA");
+                                    intent13.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent13);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent14 = new Intent("MID_DATA");
+                                    intent14.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent14);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 96:
+                                if (iArrI[2] == 63 && iArrI[3] == 160) {
+                                    if (iArrI[1] == 3) {
+                                        m2.f5475a = true;
+                                    }
+                                    if (o1.J1 && iArrI.length > 18) {
+                                        Intent intent15 = new Intent(c1.n0);
+                                        intent15.putExtra(c1.p0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent15);
+                                        o1.J1 = false;
+                                    }
+                                    if (o1.G1 && iArrI.length < 18) {
+                                        Intent intent16 = new Intent(c1.n0);
+                                        intent16.putExtra(c1.o0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent16);
+                                        o1.G1 = false;
+                                    }
+                                }
+                                if (iArrI[3] == 7 || iArrI[3] == 90) {
+                                    if (!com.e39.ak.e39ibus.app.j2.e.e0 && (o1.e1 || o1.M4)) {
+                                        com.e39.ak.e39ibus.app.j2.e.e0 = true;
+                                        com.e39.ak.e39ibus.app.j2.e.d0 = true;
+                                        new com.e39.ak.e39ibus.app.j2.e.m().start();
+                                    }
+                                    if (o1.S3 + 10000 < System.currentTimeMillis() && o1.U0 && x2.e0.getCurrentItem() != x2.g0) {
+                                        MainActivity.this.runOnUiThread(new j(fragmentH0));
+                                        o1.x1 = true;
+                                        o1.S3 = System.currentTimeMillis();
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.g0 && fragmentH0 != null) {
+                                    MainActivity.this.runOnUiThread(new l(iArrI));
+                                }
+                                try {
+                                    if (o1.M4 && iArrI[2] == 63 && iArrI[3] == 160 && iArrI.length > 13 && o1.f0()) {
+                                        Intent intent17 = new Intent("com.e39.ak.e39ibus.app.PDC_distance");
+                                        intent17.putExtra("data", iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent17);
+                                    }
+                                    if (com.e39.ak.e39ibus.app.j2.e.e0 && o1.e1) {
+                                        String[] strArrC2 = com.e39.ak.e39ibus.app.j2.e.c2(iArrI);
+                                        o1.p(strArrC2[1], strArrC2[0], Integer.valueOf(strArrC2[2]).intValue(), Integer.valueOf(strArrC2[3]).intValue());
+                                    }
+                                } catch (Exception e4) {
+                                    e4.printStackTrace();
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent18 = new Intent("MID_DATA");
+                                    intent18.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent18);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent19 = new Intent("MID_DATA");
+                                    intent19.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent19);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 104:
+                                if (Objects.equals(o1.d0, "eKombi") && iArrI[3] == 35 && x2.e0.getCurrentItem() == 0 && fragmentH0 != null) {
+                                    com.e39.ak.e39ibus.app.j2.a aVar2 = (com.e39.ak.e39ibus.app.j2.a) x2.h0.h0(MainActivity.t0(R.id.viewpager, 0));
+                                    if (aVar2.f0()) {
+                                        aVar2.Z1(iArrI);
+                                    }
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent110 = new Intent("MID_DATA");
+                                    intent110.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent110);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent111 = new Intent("MID_DATA");
+                                    intent111.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent111);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 106:
+                                if (iArrI[3] == 2) {
+                                    com.e39.ak.e39ibus.app.f1.a.u = true;
+                                    if (iArrI[4] == 1) {
+                                        com.e39.ak.e39ibus.app.f1.a.a();
+                                    }
+                                }
+                                if (iArrI[2] == 63 && iArrI[3] == 160) {
+                                    if (iArrI[1] == 3) {
+                                        com.e39.ak.e39ibus.app.b1.f.f4856g = true;
+                                    }
+                                    if (o1.q0() && o1.I1 && iArrI.length > 18) {
+                                        Intent intent20 = new Intent(c1.e0);
+                                        intent20.putExtra(c1.f0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent20);
+                                        o1.I1 = false;
+                                    }
+                                    if (o1.o0() && o1.u && iArrI.length < 18) {
+                                        Intent intent21 = new Intent(c1.e0);
+                                        intent21.putExtra(c1.g0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent21);
+                                        o1.u = false;
+                                    }
+                                    if (iArrI[1] == 7 && com.e39.ak.e39ibus.app.f1.a.f5063i && o1.m0()) {
+                                        Fragment fragmentH2 = y2.f0.h0("android:switcher:2131297457:" + y2.d0.getCurrentItem());
+                                        if (y2.d0.getCurrentItem() == 0 && fragmentH2 != null) {
+                                            com.e39.ak.e39ibus.app.f1.b.a aVar3 = (com.e39.ak.e39ibus.app.f1.b.a) y2.f0.h0(MainActivity.t0(R.id.viewpager, 0));
+                                            if (aVar3.f0()) {
+                                                aVar3.b2(iArrI[4]);
+                                            }
+                                        }
+                                    }
+                                }
+                                if (iArrI[3] == 53 && fragmentH0 == null) {
+                                    Fragment fragmentH3 = y2.f0.h0("android:switcher:2131297457:" + y2.d0.getCurrentItem());
+                                    if (y2.d0.getCurrentItem() == 0 && fragmentH3 != null) {
+                                        com.e39.ak.e39ibus.app.f1.b.a aVar4 = (com.e39.ak.e39ibus.app.f1.b.a) y2.f0.h0(MainActivity.t0(R.id.viewpager, 0));
+                                        if (aVar4.f0()) {
+                                            aVar4.W1(iArrI);
+                                        }
+                                    }
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent112 = new Intent("MID_DATA");
+                                    intent112.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent112);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent113 = new Intent("MID_DATA");
+                                    intent113.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent113);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 118:
+                                if (iArrI[3] == 57) {
+                                    Intent intent22 = new Intent("com.e39.ak.e39ibus.app.CD_CHANGER_STATE");
+                                    MainActivity.this.O.d(iArrI[5]);
+                                    String strA2 = "Playing_State";
+                                    x0 x0Var2 = MainActivity.this.O;
+                                    intent22.putExtra(strA2, x0.f6234a);
+                                    intent22.putExtra("Random_State", MainActivity.this.O.f6236c);
+                                    MainActivity.this.O.b(iArrI[7]);
+                                    intent22.putExtra("CD_Slots", MainActivity.this.O.f6240g);
+                                    MainActivity.this.O.c(iArrI[9], iArrI[10]);
+                                    intent22.putExtra("Track_Number", MainActivity.this.O.f6238e);
+                                    intent22.putExtra("CD_Number", MainActivity.this.O.f6239f);
+                                    b.o.a.a.b(MainActivity.this).d(intent22);
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent114 = new Intent("MID_DATA");
+                                    intent114.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent114);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent115 = new Intent("MID_DATA");
+                                    intent115.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent115);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 128:
+                                if (iArrI[2] == 191 && iArrI[3] == 17) {
+                                    o1.w1 = 35;
+                                    o1.L0 = o1.w0(iArrI[4]);
+                                    o1.R4 = false;
+                                    if (o1.L0 == 1) {
+                                        com.e39.ak.e39ibus.app.f1.a.f5056b = false;
+                                    }
+                                    if (o1.L0 > 0) {
+                                        o1.b3 = false;
+                                    }
+                                    if (o1.L0 == 3) {
+                                        o1.M0 = System.currentTimeMillis();
+                                    }
+                                    if (o1.L0 == 0 && !o1.R4 && o1.a3 > o1.L0) {
+                                        Log.i("IGN off:", "cl unknown: " + String.valueOf(o1.S2) + ", auto open: " + String.valueOf(MainActivity.y.getBoolean(MainActivity.this.getString(R.string.key_automatic_open), false)) + ", unlocked: " + String.valueOf(o1.R2));
+                                        Thread.sleep(200L);
+                                        if (!o1.R2 && MainActivity.y.getBoolean(MainActivity.this.getString(R.string.key_automatic_open), false) && !o1.S2) {
+                                            o1.o();
+                                        }
+                                        if (o1.z5) {
+                                            try {
+                                                o1.s(o1.y5);
+                                            } catch (Error | Exception e5) {
+                                                e5.printStackTrace();
+                                            }
+                                        }
+                                        if (o1.Y4 && o1.a3 != 0) {
+                                            new Thread(new t()).start();
+                                        }
+                                        if (o1.U4 && !o1.l5) {
+                                            o1.T4 = false;
+                                            new o1.m().start();
+                                        }
+                                        if (o1.l5 && o1.s2.contains("3") && o1.a1) {
+                                            o1.s1();
+                                        }
+                                        if (com.e39.ak.e39ibus.app.j2.a.J0) {
+                                            com.e39.ak.e39ibus.app.j2.a.Z2();
+                                        }
+                                        if (com.e39.ak.e39ibus.app.j2.a.L0) {
+                                            com.e39.ak.e39ibus.app.j2.a.a3();
+                                        }
+                                        o1.b3 = true;
+                                    }
+                                }
+                                if (Arrays.equals(iArrI, o1.Q4)) {
+                                    try {
+                                        o1.Q0();
+                                    } catch (Error | Exception e6) {
+                                        e6.printStackTrace();
+                                    }
+                                }
+                                if (o1.L0 > 0 && !o1.R4) {
+                                    if (o1.t5) {
+                                        try {
+                                            o1.N5.cancel();
+                                        } catch (Error | Exception e7) {
+                                            e7.printStackTrace();
+                                        }
+                                    }
+                                    if (o1.o0() && o1.L0 == 3 && com.e39.ak.e39ibus.app.f1.a.f5055a && !com.e39.ak.e39ibus.app.f1.a.f5056b) {
+                                        com.e39.ak.e39ibus.app.f1.a.f5056b = true;
+                                        try {
+                                            new Timer().schedule(new a(), com.e39.ak.e39ibus.app.f1.a.s * 1000);
+                                        } catch (Error | Exception e8) {
+                                            e8.printStackTrace();
+                                        }
+                                    }
+                                    if (o1.b0() && !o1.a1) {
+                                        try {
+                                            if (!Objects.equals(o1.l2, "") && o1.m2 != 0) {
+                                                UsbService.w(o1.j("", 0, true), true);
+                                                o1.l1(o1.z1(0, true), true);
+                                            }
+                                            if (!com.e39.ak.e39ibus.app.j2.a.J0) {
+                                                com.e39.ak.e39ibus.app.j2.a.W2();
+                                            }
+                                            if (!com.e39.ak.e39ibus.app.j2.a.L0) {
+                                                com.e39.ak.e39ibus.app.j2.a.V2();
+                                            }
+                                            if (o1.r0()) {
+                                                new Timer().schedule(new b(), com.e39.ak.e39ibus.app.f1.a.s * 1000);
+                                            }
+                                            o1.a1 = true;
+                                        } catch (Error | Exception e9) {
+                                            e9.printStackTrace();
+                                        }
+                                    }
+                                }
+                                if (o1.L0 >= o1.H2 && ((o1.e3 || o1.d3 || o1.i3 || o1.j3) && !o1.n.f5554d && !o1.k3)) {
+                                    o1.f();
+                                }
+                                if (o1.L0 < o1.H2 && o1.k3) {
+                                    o1.e();
+                                }
+                                o1.a3 = o1.L0;
+                                if (iArrI[3] == 19) {
+                                    o1.L0(iArrI, MainActivity.this.getApplicationContext());
+                                    if (o1.L3) {
+                                        try {
+                                            MainActivity.this.runOnUiThread(new c());
+                                            break;
+                                        } catch (Exception unused3) {
+                                        }
+                                    }
+                                    if (o1.R0 && o1.n1 && x2.e0.getCurrentItem() != x2.g0) {
+                                        MainActivity.this.runOnUiThread(new d(fragmentH0));
+                                    }
+                                    if (x2.e0.getCurrentItem() == x2.g0 || x2.e0.getCurrentItem() == 0) {
+                                        try {
+                                            MainActivity.this.runOnUiThread(new e());
+                                        } catch (Error | Exception e10) {
+                                            e10.printStackTrace();
+                                        }
+                                    }
+                                    if (o1.Q0 == 'R' && o1.J3) {
+                                        if (!com.e39.ak.e39ibus.app.j2.e.e0 && (o1.e1 || o1.M4)) {
+                                            com.e39.ak.e39ibus.app.j2.e.e0 = true;
+                                            com.e39.ak.e39ibus.app.j2.e.d0 = true;
+                                            new com.e39.ak.e39ibus.app.j2.e.m().start();
+                                        }
+                                        if (x2.e0.getCurrentItem() != x2.g0 && o1.U0 && o1.S3 + 10000 < System.currentTimeMillis() && !o1.P0) {
+                                            o1.S3 = System.currentTimeMillis();
+                                            MainActivity.this.runOnUiThread(new f(fragmentH0));
+                                        }
+                                    }
+                                    if (o1.I3 == 'R' && o1.J3 && o1.Q0 != 'R' && x2.e0.getCurrentItem() == x2.g0 && fragmentH0 != null && o1.R3 && o1.x1) {
+                                        MainActivity.this.runOnUiThread(new g());
+                                    }
+                                    o1.I3 = o1.Q0;
+                                }
+                                if (iArrI[3] == 21) {
+                                    if (z2.d0 != null) {
+                                        Fragment fragmentH4 = z2.e0.h0("android:switcher:2131297457:" + z2.d0.getCurrentItem());
+                                        if (z2.d0.getCurrentItem() == 0 && fragmentH4 != null && iArrI.length > 8) {
+                                            MainActivity.this.runOnUiThread(new h(iArrI));
+                                        }
+                                    } else {
+                                        o1.U(iArrI);
+                                    }
+                                }
+                                if (iArrI[1] == 5 && iArrI[2] == 191 && iArrI[3] == 24) {
+                                    int[] iArrH0 = o1.H0(iArrI);
+                                    if (o1.P5) {
+                                        o1.r(iArrH0[0], MainActivity.this.n0);
+                                    }
+                                    o1.K4 = iArrH0[0];
+                                    if (!d2.f4965b && ((!com.e39.ak.e39ibus.app.j2.e.e0 || !o1.e1) && Objects.equals(com.e39.ak.e39ibus.app.j2.a.M0, "speed"))) {
+                                        o1.v(o1.K4);
+                                    }
+                                }
+                                if (iArrI[1] == 6 && iArrI[2] == 191 && iArrI[3] == 25) {
+                                    o1.b1 = o1.E0(iArrI);
+                                    if (!d2.f4965b && ((!com.e39.ak.e39ibus.app.j2.e.e0 || !o1.e1) && o1.e0() && Objects.equals(com.e39.ak.e39ibus.app.j2.a.M0, "coolant"))) {
+                                        o1.d(o1.b1);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() != 0 || fragmentH0 == null || o1.s) {
+                                    MainActivity mainActivity = MainActivity.this;
+                                    String strA3 = o1.a(iArrI);
+                                    MainActivity mainActivity2 = MainActivity.this;
+                                    mainActivity.C0(strA3, iArrI, mainActivity2.q0(mainActivity2.getApplicationContext()));
+                                } else {
+                                    MainActivity.this.z();
+                                    com.e39.ak.e39ibus.app.j2.a aVar5 = (com.e39.ak.e39ibus.app.j2.a) x2.h0.h0(MainActivity.t0(R.id.viewpager, 0));
+                                    if (aVar5.f0()) {
+                                        aVar5.V1(iArrI);
+                                    }
+                                }
+                                if (o1.L0 < 2 || o1.S >= 20) {
+                                    try {
+                                        if (o1.v && o1.w) {
+                                            MainActivity.this.n0.f(MainActivity.this.n0.d());
+                                            o1.w = false;
+                                        }
+                                    } catch (Exception e11) {
+                                        e11.printStackTrace();
+                                    }
+                                    if (o1.e1 && com.e39.ak.e39ibus.app.j2.e.e0) {
+                                        com.e39.ak.e39ibus.app.j2.e.e0 = false;
+                                    }
+                                    if (x2.e0.getCurrentItem() == x2.g0 && fragmentH0 != null && o1.U0 && !o1.P0 && o1.x1) {
+                                        MainActivity.this.runOnUiThread(new i());
+                                    }
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent116 = new Intent("MID_DATA");
+                                    intent116.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent116);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent117 = new Intent("MID_DATA");
+                                    intent117.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent117);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 170:
+                                if (iArrI[2] == 171) {
+                                    v1.h0 = true;
+                                    if (iArrI[3] == 2 && iArrI[4] == 0) {
+                                        MainActivity.this.sendBroadcast(new Intent("ARDUINO_LIGHTS_RECEIVED"));
+                                    }
+                                    if (iArrI[3] == 204) {
+                                        o1.B0(iArrI);
+                                    }
+                                    if (iArrI[3] == 224 && iArrI.length > 19) {
+                                        int i2 = (iArrI[4] * 256) + iArrI[5];
+                                        int i3 = (iArrI[6] * 256) + iArrI[7];
+                                        int i4 = (iArrI[8] * 256) + iArrI[9];
+                                        int i5 = (iArrI[10] * 256) + iArrI[11];
+                                        int i6 = (iArrI[12] * 256) + iArrI[13];
+                                        int i7 = (iArrI[14] * 256) + iArrI[15];
+                                        long j2 = (iArrI[16] * 256 * 256 * 256) + (iArrI[17] * 256 * 256) + (iArrI[18] * 256) + iArrI[19];
+                                        Log.e("V7 Status", "lost tel " + String.valueOf(i2) + " retry " + String.valueOf(i3) + " echo timeout " + String.valueOf(i4) + " free timeout " + String.valueOf(i5) + " ckerr " + String.valueOf(i6) + " overflow " + String.valueOf(i7) + " time " + String.valueOf(j2));
+                                    }
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent118 = new Intent("MID_DATA");
+                                    intent118.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent118);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent119 = new Intent("MID_DATA");
+                                    intent119.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent119);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 200:
+                                if (Objects.equals(o1.d0, "eKombi") && iArrI[3] == 35 && x2.e0.getCurrentItem() == 0 && fragmentH0 != null) {
+                                    com.e39.ak.e39ibus.app.j2.a aVar6 = (com.e39.ak.e39ibus.app.j2.a) x2.h0.h0(MainActivity.t0(R.id.viewpager, 0));
+                                    if (aVar6.f0()) {
+                                        aVar6.c2(iArrI);
+                                    }
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent1110 = new Intent("MID_DATA");
+                                    intent1110.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent1110);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent1111 = new Intent("MID_DATA");
+                                    intent1111.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent1111);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            case 208:
+                                if (Arrays.equals(iArrI, o1.x2)) {
+                                    com.e39.ak.e39ibus.app.b1.c.f4810a = true;
+                                }
+                                if (iArrI[2] == 63 && iArrI[3] == 160) {
+                                    try {
+                                        Fragment fragmentH5 = z2.e0.h0("android:switcher:2131297457:" + z2.d0.getCurrentItem());
+                                        int i8 = MainActivity.y.getString(MainActivity.this.getString(R.string.Key_BMWModel), "E39").equals("E46") ? 2 : 3;
+                                        if (z2.d0.getCurrentItem() == i8 && fragmentH5 != null && iArrI.length > 20) {
+                                            com.e39.ak.e39ibus.app.r1.d dVar = (com.e39.ak.e39ibus.app.r1.d) z2.e0.h0(MainActivity.t0(R.id.viewpager, i8));
+                                            if (dVar.f0()) {
+                                                dVar.X1(iArrI);
+                                            }
+                                        }
+                                        break;
+                                    } catch (Exception unused4) {
+                                    }
+                                    if (i1.f5171b && o1.H1 && iArrI.length < 18) {
+                                        Intent intent23 = new Intent(c1.h0);
+                                        intent23.putExtra(c1.i0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent23);
+                                        o1.H1 = false;
+                                    }
+                                    if (iArrI.length > 20 && com.e39.ak.e39ibus.app.j2.a.I0) {
+                                        o1.w1 = 10;
+                                        o1.l(iArrI);
+                                        if (!d2.f4965b && (!com.e39.ak.e39ibus.app.j2.e.e0 || !o1.e1)) {
+                                            if (iArrI.length > 26 && !o1.O0) {
+                                                o1.c1 = o1.B0(iArrI);
+                                                if (Objects.equals(com.e39.ak.e39ibus.app.j2.a.M0, "oiltemp")) {
+                                                    int i9 = o1.c1;
+                                                    if (i9 != -500) {
+                                                        o1.n(i9);
+                                                    } else {
+                                                        o1.n(0);
+                                                    }
+                                                }
+                                            }
+                                            o1.d1 = o1.C0(iArrI);
+                                            if (Objects.equals(com.e39.ak.e39ibus.app.j2.a.M0, "voltage")) {
+                                                o1.B(o1.d1);
+                                            }
+                                        }
+                                        if (x2.e0.getCurrentItem() == 0 && fragmentH0 != null) {
+                                            MainActivity.this.z();
+                                            com.e39.ak.e39ibus.app.j2.a aVar7 = (com.e39.ak.e39ibus.app.j2.a) x2.h0.h0(MainActivity.t0(R.id.viewpager, 0));
+                                            if (aVar7.f0()) {
+                                                aVar7.X1(iArrI);
+                                            }
+                                        }
+                                        com.e39.ak.e39ibus.app.j2.a.I0 = false;
+                                    }
+                                    if (c1.c0 && iArrI.length > 18) {
+                                        Intent intent24 = new Intent(c1.h0);
+                                        intent24.putExtra(c1.j0, iArrI);
+                                        b.o.a.a.b(MainActivity.this).d(intent24);
+                                    }
+                                }
+                                if (iArrI[2] == 128 && iArrI[3] == 84) {
+                                    if (z2.d0 != null) {
+                                        Fragment fragmentH6 = z2.e0.h0("android:switcher:2131297457:" + z2.d0.getCurrentItem());
+                                        if (z2.d0.getCurrentItem() == 0 && fragmentH6 != null && iArrI.length > 8) {
+                                            MainActivity.this.runOnUiThread(new r(iArrI));
+                                        }
+                                    } else {
+                                        String[] strArrI0 = o1.I0(iArrI);
+                                        if (com.e39.ak.e39ibus.app.j2.a.K0) {
+                                            com.e39.ak.e39ibus.app.j2.a.K0 = false;
+                                            if (!Objects.equals(strArrI0[0], o1.Q)) {
+                                                o1.R = "";
+                                            }
+                                        }
+                                    }
+                                    o1.w1 = 34;
+                                }
+                                if (iArrI[2] == 191 && iArrI[3] == 91) {
+                                    o1.w1 = 40;
+                                    o1.n.d(iArrI[4]);
+                                    o1.n.a(iArrI[6]);
+                                    MainActivity.this.runOnUiThread(new s());
+                                    o1.k(iArrI[4]);
+                                    if ((o1.e3 || o1.d3 || o1.i3 || o1.j3) && o1.L0 >= o1.H2 && !o1.n.f5554d && !o1.k3) {
+                                        o1.f();
+                                    }
+                                    if ((o1.n.f5555e || o1.n.f5554d) && o1.k3) {
+                                        o1.e();
+                                    }
+                                }
+                                if (iArrI[0] != 128) {
+                                    Intent intent1112 = new Intent("MID_DATA");
+                                    intent1112.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent1112);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent1113 = new Intent("MID_DATA");
+                                    intent1113.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent1113);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                            default:
+                                if (iArrI[0] != 128) {
+                                    Intent intent1114 = new Intent("MID_DATA");
+                                    intent1114.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent1114);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                } else {
+                                    Intent intent1115 = new Intent("MID_DATA");
+                                    intent1115.putExtra("MID_MESSAGE", iArrI);
+                                    b.o.a.a.b(MainActivity.this).d(intent1115);
+                                    if (iArrI[3] == 33) {
+                                        b2.b(iArrI[0]);
+                                    }
+                                }
+                                if (x2.e0.getCurrentItem() == x2.j0) {
+                                    bVar = (com.e39.ak.e39ibus.app.j2.b) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.j0));
+                                    if (bVar.f0()) {
+                                        bVar.U1(iArrI);
+                                    }
+                                }
+                                if (iArrI[3] == 42) {
+                                    a2Var = (a2) MainActivity.this.z().g0(R.id.container);
+                                    if (a2Var == null) {
+                                    }
+                                }
+                                break;
+                        }
+                    }
+                } catch (Exception e12) {
+                    e12.printStackTrace();
+                }
+            }
+        }
+    }
+
+    class c implements DialogInterface.OnClickListener {
+        final /* synthetic */ CheckBox f4402b;
+
+        c(CheckBox checkBox) {
+            this.f4402b = checkBox;
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            if (this.f4402b.isChecked()) {
+                MainActivity.y.edit().putBoolean("noGPSMessage", true).apply();
+            }
+            dialogInterface.dismiss();
+            MainActivity.this.startActivity(new Intent("android.settings.LOCATION_SOURCE_SETTINGS"));
+        }
+    }
+
+    class c0 implements Runnable {
+        c0() {
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            if (MainActivity.H || MainActivity.this.isFinishing()) {
+                return;
+            }
+            MainActivity.this.k0();
+            MainActivity.H = true;
+        }
+    }
+
+    class d implements DialogInterface.OnClickListener {
+        final /* synthetic */ CheckBox f4405b;
+
+        d(CheckBox checkBox) {
+            this.f4405b = checkBox;
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            if (this.f4405b.isChecked()) {
+                MainActivity.y.edit().putBoolean("noGPSMessage", true).apply();
+            }
+            MainActivity.H = true;
+            dialogInterface.dismiss();
+        }
+    }
+
+    class d0 implements Runnable {
+        d0() {
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            MainActivity.this.P.a();
+            File file = new File(Environment.getExternalStorageDirectory(), Environment.getExternalStorageDirectory().toString() + "/Android/data/" + MainActivity.this.getPackageName() + "/files/");
+            if (file.exists()) {
+                Log.d(MainActivity.this.getPackageName(), "folder exist:" + file.toString());
+                return;
+            }
+            try {
+                if (file.mkdir()) {
+                    Log.d(MainActivity.this.getPackageName(), "folder created:" + file.toString());
+                } else {
+                    Log.d(MainActivity.this.getPackageName(), "creat folder fails:" + file.toString());
+                }
+            } catch (Exception e2) {
+                e2.printStackTrace();
+            }
+        }
+    }
+
+    class e implements CompoundButton.OnCheckedChangeListener {
+        e() {
+        }
+
+        @Override // android.widget.CompoundButton.OnCheckedChangeListener
+        public void onCheckedChanged(CompoundButton compoundButton, boolean z) {
+            if (z) {
+                MainActivity.y.edit().putBoolean(MainActivity.E, true).apply();
+            }
+        }
+    }
+
+    class e0 implements Runnable {
+        e0() {
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            try {
+                MainActivity.this.l0.e();
+            } catch (Error | Exception e2) {
+                e2.printStackTrace();
+            }
+        }
+    }
+
+    class f implements CompoundButton.OnCheckedChangeListener {
+        final /* synthetic */ Button f4410a;
+
+        f(Button button) {
+            this.f4410a = button;
+        }
+
+        @Override // android.widget.CompoundButton.OnCheckedChangeListener
+        public void onCheckedChanged(CompoundButton compoundButton, boolean z) {
+            if (z) {
+                this.f4410a.setEnabled(true);
+                this.f4410a.setVisibility(0);
+            } else {
+                this.f4410a.setEnabled(false);
+                this.f4410a.setVisibility(4);
+            }
+        }
+    }
+
+    class f0 implements Runnable {
+        f0() {
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            try {
+                MainActivity.this.w0();
+                MainActivity mainActivity = MainActivity.this;
+                mainActivity.A0(UsbService.class, mainActivity.j0, null);
+                Locale locale = new Locale(o1.S0);
+                Configuration configuration = new Configuration();
+                configuration.locale = locale;
+                MainActivity.this.getResources().updateConfiguration(configuration, MainActivity.this.getResources().getDisplayMetrics());
+            } catch (Error | Exception e2) {
+                e2.printStackTrace();
+            }
+        }
+    }
+
+    class g implements View.OnClickListener {
+        final /* synthetic */ AlertDialog f4413b;
+
+        g(AlertDialog alertDialog) {
+            this.f4413b = alertDialog;
+        }
+
+        @Override // android.view.View.OnClickListener
+        public void onClick(View view) {
+            this.f4413b.dismiss();
+            if (!Objects.equals(o1.q0, "") || MainActivity.this.isFinishing()) {
+                return;
+            }
+            MainActivity.this.l0();
+        }
+    }
+
+    class g0 implements Runnable {
+        g0() {
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            b.o.a.a.b(MainActivity.this.getApplicationContext()).e(MainActivity.this.k0);
+        }
+    }
+
+    class h implements DialogInterface.OnClickListener {
+        final /* synthetic */ String[] f4416b;
+
+        h(String[] strArr) {
+            this.f4416b = strArr;
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            String str = this.f4416b[i2];
+            o1.r0 = str;
+            System.out.println(str);
+            switch (i2) {
+                case 0:
+                    o1.q0 = str;
+                    MainActivity.C = "E38Lim";
+                    o1.T2 = "E39/1";
+                    o1.L5 = 0;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 70;
+                    q2.j = 0.29d;
+                    q2.k = 2.17d;
+                    q2.u = 1600;
+                    q2.r = 250;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                case 1:
+                    o1.q0 = str;
+                    MainActivity.C = "E39Lim";
+                    o1.T2 = "E39/1";
+                    o1.L5 = 0;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 70;
+                    q2.j = 0.29d;
+                    q2.k = 2.17d;
+                    q2.u = 1600;
+                    q2.r = 250;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                case 2:
+                    o1.q0 = str;
+                    MainActivity.C = "E46Lim";
+                    o1.T2 = "E46";
+                    o1.L5 = 6;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 65;
+                    q2.j = 0.29d;
+                    q2.k = 2.06d;
+                    q2.u = 1500;
+                    q2.r = 192;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                case 3:
+                    o1.q0 = str;
+                    MainActivity.C = "E53X5";
+                    o1.T2 = "E53/1";
+                    o1.L5 = 3;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 93;
+                    q2.j = 0.36d;
+                    q2.k = 2.7d;
+                    q2.u = 2200;
+                    q2.r = 300;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                case 4:
+                    o1.q0 = "E46";
+                    MainActivity.C = "E83X3";
+                    o1.T2 = "E46";
+                    o1.L5 = 6;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 85;
+                    q2.j = 0.35d;
+                    q2.k = 2.5d;
+                    q2.u = 1900;
+                    q2.r = 250;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                case 5:
+                    o1.q0 = "E46";
+                    MainActivity.C = "E85";
+                    o1.T2 = "E46";
+                    o1.L5 = 6;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 85;
+                    q2.j = 0.36d;
+                    q2.k = 1.91d;
+                    q2.u = 1600;
+                    q2.r = 200;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                case 6:
+                    o1.q0 = "E53";
+                    MainActivity.C = "RangeRover";
+                    o1.T2 = "E53/1";
+                    o1.L5 = 3;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 100;
+                    q2.j = 0.37d;
+                    q2.k = 2.99d;
+                    q2.u = 2500;
+                    q2.r = 300;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                case 7:
+                    o1.q0 = "Mini";
+                    MainActivity.C = "E46Comp";
+                    o1.T2 = "E46";
+                    o1.L5 = 3;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 50;
+                    q2.j = 0.36d;
+                    q2.k = 1.98d;
+                    q2.u = 1300;
+                    q2.r = 150;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    break;
+                default:
+                    o1.q0 = str;
+                    MainActivity.C = "E39Lim";
+                    o1.T2 = "E39/1";
+                    o1.L5 = 0;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_OpenCloseTelegram), o1.T2).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_Shutdown_telegram), String.valueOf(o1.L5)).apply();
+                    com.e39.ak.e39ibus.app.j2.a.H0 = 85;
+                    q2.j = 0.31d;
+                    q2.k = 2.21d;
+                    q2.u = 1850;
+                    q2.r = 286;
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FuelLevel_Max), String.valueOf(com.e39.ak.e39ibus.app.j2.a.H0)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CWValue), String.valueOf(q2.j)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_FrontalArea), String.valueOf(q2.k)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_CarWeight), String.valueOf(q2.u)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_MaximumPower), String.valueOf(q2.r)).apply();
+                    MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_PDC_image), MainActivity.C).apply();
+                    break;
+            }
+        }
+    }
+
+    private class h0 extends Handler {
+        private final WeakReference<MainActivity> f4418a;
+
+        class a implements Runnable {
+            a() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                Fragment fragmentH0;
+                try {
+                    fragmentH0 = x2.h0.h0("android:switcher:2131297457:" + x2.e0.getCurrentItem());
+                } catch (Error | Exception unused) {
+                    fragmentH0 = null;
+                }
+                try {
+                    if (x2.e0.getCurrentItem() == 0 && fragmentH0 != null) {
+                        com.e39.ak.e39ibus.app.j2.a aVar = (com.e39.ak.e39ibus.app.j2.a) x2.h0.h0(MainActivity.t0(R.id.viewpager, 0));
+                        if (aVar.f0()) {
+                            aVar.f2.a(MainActivity.this, aVar.a0(), true);
+                        }
+                    }
+                    if (x2.e0.getCurrentItem() != x2.g0 || fragmentH0 == null) {
+                        return;
+                    }
+                    com.e39.ak.e39ibus.app.j2.e eVar = (com.e39.ak.e39ibus.app.j2.e) x2.h0.h0(MainActivity.t0(R.id.viewpager, x2.g0));
+                    if (eVar.f0()) {
+                        eVar.m0.a(MainActivity.this, eVar.a0(), true);
+                    }
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+            }
+        }
+
+        public h0(MainActivity mainActivity) {
+            this.f4418a = new WeakReference<>(mainActivity);
+        }
+
+        @Override // android.os.Handler
+        public void handleMessage(Message message) {
+            WeakReference<MainActivity> weakReference;
+            int i2 = message.what;
+            if (i2 != 0) {
+                if (i2 == 11 && !MainActivity.this.isFinishing()) {
+                    MainActivity.this.runOnUiThread(new a());
+                    return;
+                }
+                return;
+            }
+            try {
+                String str = (String) message.obj;
+                if (Objects.equals(str, "") || (weakReference = this.f4418a) == null) {
+                    return;
+                }
+                weakReference.get().u0(str);
+            } catch (Exception unused) {
+            }
+        }
+    }
+
+    class i implements DialogInterface.OnClickListener {
+        i() {
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            if (Objects.equals(o1.q0, "")) {
+                o1.q0 = "E39";
+                o1.r0 = "E39";
+            }
+            if (Objects.equals(o1.q0, "E46")) {
+                o1.s1 = false;
+                o1.y2 = 0;
+            }
+            Log.i("IBUS", o1.q0 + " real " + o1.r0);
+            MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_BMWModel), o1.r0).apply();
+            MainActivity.y.edit().putString(MainActivity.this.getString(R.string.Key_BMWModel) + "_bus", o1.q0).apply();
+            if (UsbService.w) {
+                com.e39.ak.e39ibus.app.t1.c.D(null, null, MainActivity.this);
+            }
+            MainActivity.this.P.c();
+        }
+    }
+
+    class j extends TimerTask {
+
+        class a implements Runnable {
+            a() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                MainActivity.this.P.a();
+                if (Build.VERSION.SDK_INT >= 30) {
+                    MainActivity.this.P.b();
+                }
+            }
+        }
+
+        class b implements Runnable {
+            b() {
+            }
+
+            @Override // java.lang.Runnable
+            public void run() {
+                MainActivity.this.s0();
+            }
+        }
+
+        j() {
+        }
+
+        @Override // java.util.TimerTask, java.lang.Runnable
+        public void run() {
+            if (!MainActivity.this.isFinishing()) {
+                MainActivity.this.runOnUiThread(new a());
+            }
+            if (androidx.core.content.a.a(MainActivity.this.getApplication(), "android.permission.ACCESS_FINE_LOCATION") == 0 || androidx.core.content.a.a(MainActivity.this.getApplication(), "android.permission.ACCESS_COARSE_LOCATION") == 0) {
+                MainActivity.this.runOnUiThread(new b());
+            }
+            MainActivity.this.Z = true;
+        }
+    }
+
+    class k implements DialogInterface.OnClickListener {
+        k() {
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            MainActivity.this.startActivity(new Intent(MainActivity.this, (Class<?>) TestActivity.class));
+        }
+    }
+
+    class l implements DialogInterface.OnClickListener {
+        l() {
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+        }
+    }
+
+    class m implements DialogInterface.OnDismissListener {
+        m() {
+        }
+
+        @Override // android.content.DialogInterface.OnDismissListener
+        public void onDismiss(DialogInterface dialogInterface) {
+            MainActivity.this.S = false;
+        }
+    }
+
+    class n implements DialogInterface.OnClickListener {
+        final /* synthetic */ EditText f4428b;
+
+        n(EditText editText) {
+            this.f4428b = editText;
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            try {
+                o1.s(Integer.valueOf(this.f4428b.getText().toString()).intValue());
+            } catch (Exception e2) {
+                e2.printStackTrace();
+                MainActivity.this.z0("Error Code format");
+            }
+            dialogInterface.dismiss();
+        }
+    }
+
+    class o implements Runnable {
+        o() {
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            try {
+                if (MainActivity.this.isFinishing()) {
+                    MainActivity.this.j0();
+                }
+            } catch (Error | Exception unused) {
+            }
+        }
+    }
+
+    class p implements DialogInterface.OnClickListener {
+        p() {
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            dialogInterface.dismiss();
+            MainActivity.y.edit().clear().apply();
+            com.e39.ak.e39ibus.app.j2.a.B0 = true;
+            MainActivity.this.U();
+        }
+    }
+
+    class q implements DialogInterface.OnClickListener {
+        q() {
+        }
+
+        @Override // android.content.DialogInterface.OnClickListener
+        public void onClick(DialogInterface dialogInterface, int i2) {
+            dialogInterface.dismiss();
+        }
+    }
+
+    class r extends AnimatorListenerAdapter {
+        r() {
+        }
+
+        @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+        public void onAnimationEnd(Animator animator) {
+            super.onAnimationEnd(animator);
+            MainActivity.this.g0.setVisibility(8);
+        }
+    }
+
+    class s extends AnimatorListenerAdapter {
+        s() {
+        }
+
+        @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+        public void onAnimationEnd(Animator animator) {
+            super.onAnimationEnd(animator);
+            MainActivity.this.g0.setVisibility(8);
+        }
+    }
+
+    class t implements View.OnTouchListener {
+        t() {
+        }
+
+        @Override // android.view.View.OnTouchListener
+        public boolean onTouch(View view, MotionEvent motionEvent) {
+            if (motionEvent.getAction() == 0) {
+                MainActivity.this.f0 = true;
+            }
+            if (motionEvent.getAction() == 1) {
+                MainActivity.this.f0 = false;
+            }
+            return false;
+        }
+    }
+
+    class u implements View.OnClickListener {
+        final /* synthetic */ String f4436b;
+        final /* synthetic */ PackageManager f4437c;
+
+        u(String str, PackageManager packageManager) {
+            this.f4436b = str;
+            this.f4437c = packageManager;
+        }
+
+        @Override // android.view.View.OnClickListener
+        public void onClick(View view) {
+            if (this.f4436b.equals(MainActivity.this.getString(R.string.AppOverview))) {
+                MainActivity.this.z().l().q(R.id.container, new com.e39.ak.e39ibus.app.s1.a()).i();
+                return;
+            }
+            if (this.f4436b.equals(MainActivity.this.getString(R.string.AppSwitcher))) {
+                Intent intent = new Intent("com.microntek.irkeyDown");
+                intent.putExtra("keyCode", 365);
+                MainActivity.this.sendBroadcast(intent);
+            } else {
+                Intent launchIntentForPackage = this.f4437c.getLaunchIntentForPackage(this.f4436b);
+                launchIntentForPackage.addFlags(268435456);
+                MainActivity.this.startActivity(launchIntentForPackage);
+            }
+        }
+    }
+
+    class v implements View.OnClickListener {
+        final /* synthetic */ v0 f4439b;
+        final /* synthetic */ int f4440c;
+
+        class a extends AnimatorListenerAdapter {
+            a() {
+            }
+
+            @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+            public void onAnimationEnd(Animator animator) {
+                super.onAnimationEnd(animator);
+                MainActivity.this.g0.setVisibility(8);
+            }
+        }
+
+        v(v0 v0Var, int i2) {
+            this.f4439b = v0Var;
+            this.f4440c = i2;
+        }
+
+        @Override // android.view.View.OnClickListener
+        public void onClick(View view) {
+            this.f4439b.c(this.f4440c);
+            if (MainActivity.this.g0.getVisibility() == 0) {
+                MainActivity.this.g0.animate().translationY(0.0f).alpha(0.0f).setListener(new a());
+            }
+        }
+    }
+
+    class w implements View.OnClickListener {
+        final /* synthetic */ v0 f4443b;
+        final /* synthetic */ int f4444c;
+
+        class a extends AnimatorListenerAdapter {
+            a() {
+            }
+
+            @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+            public void onAnimationEnd(Animator animator) {
+                super.onAnimationEnd(animator);
+                MainActivity.this.g0.setVisibility(8);
+            }
+        }
+
+        w(v0 v0Var, int i2) {
+            this.f4443b = v0Var;
+            this.f4444c = i2;
+        }
+
+        @Override // android.view.View.OnClickListener
+        public void onClick(View view) {
+            this.f4443b.c(this.f4444c);
+            if (MainActivity.this.g0.getVisibility() == 0) {
+                MainActivity.this.g0.animate().translationY(0.0f).alpha(0.0f).setListener(new a());
+            }
+        }
+    }
+
+    class x implements View.OnLongClickListener {
+        final /* synthetic */ ImageView f4447b;
+        final /* synthetic */ int f4448c;
+        final /* synthetic */ v0 f4449d;
+
+        class a implements View.OnClickListener {
+            class C0093a extends AnimatorListenerAdapter {
+                C0093a() {
+                }
+
+                @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+                public void onAnimationEnd(Animator animator) {
+                    super.onAnimationEnd(animator);
+                    MainActivity.this.g0.setVisibility(8);
+                }
+            }
+
+            a() {
+            }
+
+            @Override // android.view.View.OnClickListener
+            public void onClick(View view) {
+                x xVar = x.this;
+                xVar.f4449d.c(xVar.f4448c);
+                if (MainActivity.this.g0.getVisibility() == 0) {
+                    MainActivity.this.g0.animate().translationY(0.0f).alpha(0.0f).setListener(new C0093a());
+                }
+            }
+        }
+
+        x(ImageView imageView, int i2, v0 v0Var) {
+            this.f4447b = imageView;
+            this.f4448c = i2;
+            this.f4449d = v0Var;
+        }
+
+        @Override // android.view.View.OnLongClickListener
+        public boolean onLongClick(View view) {
+            this.f4447b.setImageResource(android.R.drawable.btn_plus);
+            MainActivity.y.edit().putString("AppSelection" + String.valueOf(this.f4448c - 2), "").apply();
+            this.f4447b.setOnClickListener(new a());
+            return true;
+        }
+    }
+
+    class y extends BroadcastReceiver {
+        y() {
+        }
+
+        @Override // android.content.BroadcastReceiver
+        public void onReceive(Context context, Intent intent) {
+            if (intent.getAction().equals("android.net.wifi.STATE_CHANGE")) {
+                boolean zIsConnectedOrConnecting = ((NetworkInfo) intent.getParcelableExtra("networkInfo")).isConnectedOrConnecting();
+                MainActivity mainActivity = MainActivity.this;
+                if (zIsConnectedOrConnecting != mainActivity.p0) {
+                    if (zIsConnectedOrConnecting && MainActivity.y.getBoolean(mainActivity.getString(R.string.Key_UpdateCheck), true)) {
+                        com.e39.ak.e39ibus.app.p028.h hVar = MainActivity.this.M;
+                        if (!hVar.f5660b) {
+                            hVar.f5660b = true;
+                            hVar.j();
+                            if (UsbService.w) {
+                                com.e39.ak.e39ibus.app.p028.e eVar = MainActivity.this.N;
+                                eVar.f5626b = true;
+                                eVar.n();
+                            }
+                        }
+                    }
+                    Log.i("WifiState", "connected " + zIsConnectedOrConnecting);
+                }
+                MainActivity.this.p0 = zIsConnectedOrConnecting;
+            }
+        }
+    }
+
+    class z implements Runnable {
+        z() {
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            try {
+                z2.d0.setCurrentItem(1);
+            } catch (Exception e2) {
+                e2.printStackTrace();
+            }
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void A0(Class<?> cls, ServiceConnection serviceConnection, Bundle bundle) {
+        if (!UsbService.t) {
+            Intent intent = new Intent(this, cls);
+            if (bundle != null && !bundle.isEmpty()) {
+                for (String str : bundle.keySet()) {
+                    intent.putExtra(str, bundle.getString(str));
+                }
+            }
+            if (Build.VERSION.SDK_INT >= 26) {
+                startForegroundService(intent);
+            } else {
+                startService(intent);
+            }
+        }
+        bindService(new Intent(this, cls), serviceConnection, 1);
+    }
+
+    private void B0(Intent intent) {
+        if (intent == null || !intent.hasExtra("ServiceClick")) {
+            return;
+        }
+        z.l().q(R.id.container, new z2()).i();
+        new Handler().postDelayed(new z(), 400L);
+    }
+
+    public static Resources p0(Context context, Locale locale) {
+        Configuration configuration = new Configuration(context.getResources().getConfiguration());
+        configuration.setLocale(locale);
+        return context.createConfigurationContext(configuration).getResources();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static String t0(int i2, int i3) {
+        return "android:switcher:" + i2 + ":" + i3;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void w0() {
+        IntentFilter intentFilter = new IntentFilter();
+        intentFilter.addAction("com.e39.ak.e39ibus.app.usbservice.USB_PERMISSION_GRANTED");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.usbservice.NO_USB");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.usbservice.USB_DISCONNECTED");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.usbservice.USB_NOT_SUPPORTED");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.app.usbservice.USB_PERMISSION_NOT_GRANTED");
+        intentFilter.addAction("com.e39.ak.e39ibus.app..connectivityservices.USB_READY");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.NEW_PDC_SWITCH");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.NEW_PDC_BACKSWITCH");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.NEW_IMMO_DATA");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.ERROR_LOAD_PREFS");
+        intentFilter.addAction("CHECK_READY");
+        intentFilter.addAction("com.e39.ak.e39ibus.app.RECREATE_ACTIVITY");
+        intentFilter.addAction("CarConfigDifferent");
+        b.o.a.a.b(this).c(this.Y, intentFilter);
+        registerReceiver(this.q0, new IntentFilter("android.net.wifi.STATE_CHANGE"));
+    }
+
+    private void x0(String str, ImageView imageView, int i2) {
+        PackageManager packageManager = getPackageManager();
+        v0 v0Var = new v0(this);
+        LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-2, -2);
+        int iIntValue = 60;
+        try {
+            iIntValue = Integer.valueOf(y.getString(getString(R.string.Key_QuickLaunchSize), "1")).intValue() * 60;
+        } catch (Exception e2) {
+            e2.printStackTrace();
+        }
+        layoutParams.height = iIntValue;
+        layoutParams.width = iIntValue;
+        layoutParams.rightMargin = 20;
+        layoutParams.leftMargin = 20;
+        imageView.setLayoutParams(layoutParams);
+        if (str.equals("")) {
+            imageView.setImageResource(android.R.drawable.btn_plus);
+            imageView.setOnClickListener(new w(v0Var, i2));
+        } else {
+            try {
+                if (str.equals(getString(R.string.AppOverview))) {
+                    imageView.setImageDrawable(getResources().getDrawable(android.R.drawable.ic_dialog_dialer));
+                } else if (str.equals(getString(R.string.AppSwitcher))) {
+                    imageView.setImageDrawable(getResources().getDrawable(android.R.drawable.checkbox_off_background));
+                } else {
+                    imageView.setImageDrawable(getPackageManager().getApplicationIcon(str));
+                }
+                imageView.setOnClickListener(new u(str, packageManager));
+            } catch (Exception e3) {
+                e3.printStackTrace();
+                imageView.setImageResource(android.R.drawable.btn_plus);
+                imageView.setOnClickListener(new v(v0Var, i2));
+            }
+        }
+        imageView.setOnLongClickListener(new x(imageView, i2, v0Var));
+    }
+
+    public void C0(String str, int[] iArr, boolean z2) {
+        try {
+            Intent intent = new Intent("android.appwidget.action.APPWIDGET_UPDATE");
+            intent.putExtra("appWidgetIds", AppWidgetManager.getInstance(this).getAppWidgetIds(new ComponentName(this, (Class<?>) IBUSAppWidget.class)));
+            if (z2) {
+                sendBroadcast(intent);
+            }
+            byte b2 = -1;
+            switch (str.hashCode()) {
+                case -2066552760:
+                    if (str.equals("SpeedRPM")) {
+                        b2 = 2;
+                    }
+                    break;
+                case -1678094375:
+                    if (str.equals("Cooling")) {
+                        b2 = 3;
+                    }
+                    break;
+                case -1567754070:
+                    if (str.equals("Mileage")) {
+                        b2 = 1;
+                    }
+                    break;
+                case 78032:
+                    if (str.equals("OBC")) {
+                        b2 = 0;
+                    }
+                    break;
+                case 140201720:
+                    if (str.equals("Sensor status")) {
+                        b2 = 4;
+                    }
+                    break;
+            }
+            if (b2 == 0) {
+                o1.W(iArr, o1.m(iArr));
+                return;
+            }
+            if (b2 == 1) {
+                o1.G0(iArr);
+                return;
+            }
+            if (b2 == 2) {
+                o1.H0(iArr);
+                return;
+            }
+            if (b2 != 3) {
+                if (b2 != 4) {
+                    return;
+                }
+                o1.F0(iArr);
+            } else {
+                o1.E0(iArr);
+                System.out.println("Coolant " + o1.G);
+            }
+        } catch (Exception e2) {
+            e2.printStackTrace();
+        }
+    }
+
+    void U() {
+        if (o1.P3 || com.e39.ak.e39ibus.app.j2.a.B0) {
+            o1.P3 = false;
+            com.e39.ak.e39ibus.app.j2.a.B0 = false;
+            com.e39.ak.e39ibus.app.j2.a.i0 = false;
+            recreate();
+        }
+    }
+    public void V(String str) {
+        byte b2;
+        switch (str.hashCode()) {
+            case -1650372460:
+                if (!str.equals("Yellow")) {
+                    b2 = -1;
+                } else {
+                    b2 = 6;
+                }
+                break;
+            case 82033:
+                if (!str.equals("Red")) {
+                    b2 = -1;
+                } else {
+                    b2 = 3;
+                }
+                break;
+            case 2073722:
+                if (!str.equals("Blue")) {
+                    b2 = -1;
+                } else {
+                    b2 = 4;
+                }
+                break;
+            case 2122646:
+                if (!str.equals("Dark")) {
+                    b2 = -1;
+                } else {
+                    b2 = 0;
+                }
+                break;
+            case 69066467:
+                if (!str.equals("Green")) {
+                    b2 = -1;
+                } else {
+                    b2 = 5;
+                }
+                break;
+            case 73417974:
+                if (!str.equals("Light")) {
+                    b2 = -1;
+                } else {
+                    b2 = 1;
+                }
+                break;
+            case 83549193:
+                if (!str.equals("White")) {
+                    b2 = -1;
+                } else {
+                    b2 = 2;
+                }
+                break;
+            default:
+                b2 = -1;
+                break;
+        }
+        switch (b2) {
+            case 0:
+                setTheme(R.style.AppTheme_Dark);
+                break;
+            case 1:
+                setTheme(R.style.AppTheme_Light);
+                break;
+            case 2:
+                setTheme(R.style.AppTheme_White);
+                break;
+            case 3:
+                setTheme(R.style.AppTheme_Red);
+                break;
+            case 4:
+                setTheme(R.style.AppTheme_Blue);
+                break;
+            case 5:
+                setTheme(R.style.AppTheme_Green);
+                break;
+            case 6:
+                setTheme(R.style.AppTheme_Yellow);
+                break;
+        }
+    }
+
+    public void W(String str) {
+        runOnUiThread(new b(str));
+    }
+
+    @Override // androidx.appcompat.app.e, android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
+    protected void attachBaseContext(Context context) {
+        try {
+            if (Build.VERSION.SDK_INT >= 25) {
+                Configuration configuration = context.getResources().getConfiguration();
+                String string = PreferenceManager.getDefaultSharedPreferences(context).getString(context.getString(R.string.Key_language), Locale.getDefault().getLanguage());
+                Locale.setDefault(new Locale(string));
+                configuration.setLocale(new Locale(string));
+                context = context.createConfigurationContext(configuration);
+            }
+        } catch (NumberFormatException e2) {
+            e2.printStackTrace();
+        }
+        super.attachBaseContext(context);
+    }
+
+    @Override // android.app.Activity, android.view.Window.Callback
+    public boolean dispatchTouchEvent(MotionEvent motionEvent) {
+        LinearLayout linearLayout;
+        float f2 = this.e0;
+        if (f2 != -1.0f && this.g0 != null) {
+            if (f2 > motionEvent.getY() + 10.0f) {
+                if (this.g0.getVisibility() == 8 && !c1.q0 && !com.e39.ak.e39ibus.app.m1.a.f0.booleanValue() && !o1.C1 && !com.e39.ak.e39ibus.app.s1.a.c0 && !y2.e0 && !com.e39.ak.e39ibus.app.t1.d.c0 && !com.e39.ak.e39ibus.app.r1.c.e0) {
+                    this.f0 = true;
+                    v0();
+                    o0();
+                    this.g0.setVisibility(0);
+                    this.g0.animate().translationY(0.0f).alpha(1.0f).setListener(null);
+                }
+            } else if (motionEvent.getY() > this.e0 + 10.0f && this.g0.getVisibility() == 0) {
+                this.g0.animate().translationY(0.0f).alpha(0.0f).setListener(new r());
+            }
+        }
+        if (motionEvent.getAction() == 1) {
+            if (!this.f0 && (linearLayout = this.g0) != null && linearLayout.getVisibility() == 0) {
+                this.g0.animate().translationY(0.0f).alpha(0.0f).setListener(new s());
+            }
+            this.f0 = false;
+        }
+        if (motionEvent.getAction() == 2) {
+            this.e0 = motionEvent.getY();
+        } else {
+            this.e0 = -1.0f;
+        }
+        return super.dispatchTouchEvent(motionEvent);
+    }
+
+    @Override // com.google.android.material.navigation.NavigationView.c
+    public boolean g(MenuItem menuItem) {
+        try {
+            this.K.h();
+            int itemId = menuItem.getItemId();
+            if (itemId == R.id.nav_mainscreen) {
+                o1.z1 = false;
+                o1.t = true;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+                z.l().q(R.id.container, new x2()).i();
+            } else if (itemId == R.id.nav_sportmode) {
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+                com.e39.ak.e39ibus.app.j2.a.j0 = true;
+                z().l().q(R.id.container, new u2()).i();
+            } else if (itemId == R.id.nav_faultmemory) {
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+                if (o1.A) {
+                    com.e39.ak.e39ibus.app.r1.c cVar = new com.e39.ak.e39ibus.app.r1.c();
+                    androidx.fragment.app.x xVarL = z().l();
+                    xVarL.q(R.id.container, cVar);
+                    xVarL.i();
+                } else {
+                    Toast.makeText(getApplicationContext(), "Nur für Beta-Tester", 0).show();
+                }
+            } else if (itemId == R.id.nav_coding) {
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = true;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+                c1 c1Var = new c1();
+                androidx.fragment.app.x xVarL2 = z().l();
+                xVarL2.q(R.id.container, c1Var);
+                xVarL2.i();
+            } else if (itemId == R.id.nav_vehicle_info) {
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = true;
+                z.l().q(R.id.container, new z2()).i();
+            } else if (itemId == R.id.nav_light_control) {
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = true;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+                v1 v1Var = new v1();
+                androidx.fragment.app.x xVarL3 = z().l();
+                xVarL3.q(R.id.container, v1Var);
+                xVarL3.i();
+            } else if (itemId == R.id.nav_dsp) {
+                o1.z1 = true;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+                if (!o1.d0()) {
+                    W(getResources().getString(R.string.App_not_activated));
+                } else if (o1.p0()) {
+                    z.l().q(R.id.container, new y2()).i();
+                } else if (!isFinishing()) {
+                    i0();
+                }
+            } else if (itemId == R.id.nav_update) {
+                this.M.j();
+            } else if (itemId == R.id.nav_v7update) {
+                this.N.n();
+            } else if (itemId == R.id.nav_settings) {
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = true;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+                Intent intent = new Intent(this, (Class<?>) ActivityA.class);
+                if (UsbService.w) {
+                    startActivityForResult(intent, 7);
+                } else {
+                    startActivity(intent);
+                }
+            } else if (itemId == R.id.nav_unlock) {
+                startActivity(new Intent(this, (Class<?>) TestActivity.class));
+            } else if (itemId == R.id.nav_expert) {
+                com.e39.ak.e39ibus.app.m1.a aVar = new com.e39.ak.e39ibus.app.m1.a();
+                androidx.fragment.app.x xVarL4 = z().l();
+                xVarL4.q(R.id.container, aVar);
+                xVarL4.i();
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+            } else if (itemId == R.id.nav_about) {
+                o1.z1 = false;
+                o1.t = false;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = true;
+                o1.B1 = false;
+                startActivity(new Intent(this, (Class<?>) ActivityE.class));
+            }
+            DrawerLayout drawerLayout = (DrawerLayout) findViewById(R.id.drawer_layout);
+            this.K = drawerLayout;
+            drawerLayout.d(8388611);
+        } catch (Exception e2) {
+            e2.printStackTrace();
+        }
+        return true;
+    }
+
+    void h0() {
+        this.S = true;
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        builder.setOnDismissListener(new m());
+        builder.setTitle(getResources().getString(R.string.title_Code));
+        EditText editText = new EditText(this);
+        editText.setInputType(16);
+        editText.setRawInputType(3);
+        builder.setCancelable(true);
+        editText.setFilters(new InputFilter[]{new InputFilter.LengthFilter(4)});
+        builder.setView(editText);
+        editText.setTextColor(getResources().getColor(R.color.white));
+        builder.setPositiveButton(getResources().getString(R.string.ok), new n(editText));
+        builder.show();
+    }
+
+    public void i0() {
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        LayoutInflater.from(this);
+        builder.setTitle(getResources().getString(R.string.DSP_alert_title));
+        builder.setMessage(getResources().getString(R.string.DSP_not_activated));
+        builder.setIcon(R.drawable.lautsprecher_icon);
+        builder.setPositiveButton(getResources().getString(R.string.updateyes), new k());
+        builder.setNegativeButton(getResources().getString(R.string.updateno), new l());
+        builder.show();
+    }
+
+    public void j0() {
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        builder.setMessage(getResources().getString(R.string.ErrorSettings));
+        builder.setPositiveButton(getResources().getString(R.string.updateyes), new p());
+        builder.setNegativeButton(getResources().getString(R.string.updateno), new q());
+        builder.show();
+    }
+
+    public void k0() {
+        if (o1.s) {
+            return;
+        }
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        builder.setMessage(getResources().getString(R.string.GPSIsDisabled));
+        CheckBox checkBox = new CheckBox(this);
+        checkBox.setText(getString(R.string.dont_show_again));
+        builder.setView(checkBox);
+        builder.setPositiveButton(getResources().getString(R.string.updateyes), new c(checkBox));
+        builder.setNegativeButton(getResources().getString(R.string.updateno), new d(checkBox));
+        builder.show();
+    }
+
+    public void l0() {
+        AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        LayoutInflater.from(this);
+        builder.setCancelable(false);
+        builder.setTitle(getResources().getString(R.string.SelectModel));
+        String[] strArr = {"E38", "E39", "E46", "E53", "E83", "E85", "Range Rover", "Mini"};
+        builder.setSingleChoiceItems(strArr, 1, new h(strArr));
+        builder.setNeutralButton(R.string.ok, new i());
+        builder.show();
+    }
+
+    public void m0() {
+        AlertDialog alertDialogCreate = new AlertDialog.Builder(this).create();
+        View viewInflate = LayoutInflater.from(this).inflate(R.layout.checkbox, (ViewGroup) null);
+        this.c0 = (CheckBox) viewInflate.findViewById(R.id.checkboxdisable);
+        this.d0 = (CheckBox) viewInflate.findViewById(R.id.checkboxaccept);
+        Button button = (Button) viewInflate.findViewById(R.id.buttonattention);
+        alertDialogCreate.setView(viewInflate);
+        alertDialogCreate.setCancelable(false);
+        button.setEnabled(false);
+        button.setVisibility(4);
+        ((TextView) viewInflate.findViewById(R.id.starttext)).setText(getResources().getString(R.string.Attentiontext) + "\n" + getResources().getString(R.string.AttentionText2));
+        this.c0.setOnCheckedChangeListener(new e());
+        this.d0.setOnCheckedChangeListener(new f(button));
+        button.setOnClickListener(new g(alertDialogCreate));
+        alertDialogCreate.setTitle(getResources().getString(R.string.Attention));
+        alertDialogCreate.show();
+    }
+
+    public void n0() {
+        Intent intent = new Intent(getBaseContext(), (Class<?>) MainActivity.class);
+        intent.addFlags(268435456);
+        getBaseContext().startActivity(intent);
+        o1.y1 = true;
+    }
+
+    public void o0() {
+        if (y.getString(getString(R.string.Key_QuickLaunchSize), "1").equals("0")) {
+            return;
+        }
+        FrameLayout frameLayout = (FrameLayout) findViewById(R.id.container);
+        LinearLayout linearLayout = new LinearLayout(getApplicationContext());
+        this.g0 = linearLayout;
+        linearLayout.setOrientation(0);
+        this.g0.setGravity(1);
+        if (x.equals("Light")) {
+            this.g0.setBackgroundColor(getResources().getColor(R.color.grey));
+        } else {
+            this.g0.setBackgroundColor(getResources().getColor(R.color.darkdarkgrey));
+        }
+        this.g0.setVisibility(8);
+        String[] strArr = new String[10];
+        ImageView[] imageViewArr = new ImageView[10];
+        int i2 = 0;
+        boolean z2 = false;
+        while (i2 < 10) {
+            SharedPreferences sharedPreferences = y;
+            StringBuilder sb = new StringBuilder();
+            sb.append("AppSelection");
+            int i3 = i2 + 1;
+            sb.append(String.valueOf(i3));
+            strArr[i2] = sharedPreferences.getString(sb.toString(), "");
+            imageViewArr[i2] = new ImageView(getApplicationContext());
+            x0(strArr[i2], imageViewArr[i2], i2 + 3);
+            this.g0.addView(imageViewArr[i2]);
+            imageViewArr[i2].setVisibility(8);
+            if (!strArr[i2].equals("")) {
+                imageViewArr[i2].setVisibility(0);
+            } else if (!z2) {
+                imageViewArr[i2].setVisibility(0);
+                z2 = true;
+            }
+            i2 = i3;
+        }
+        this.g0.setOnTouchListener(new t());
+        FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-1, -2);
+        this.g0.setPadding(0, 10, 0, 10);
+        layoutParams.gravity = 81;
+        frameLayout.addView(this.g0, layoutParams);
+    }
+
+    @Override // androidx.fragment.app.e, androidx.activity.ComponentActivity, android.app.Activity
+    protected void onActivityResult(int i2, int i3, Intent intent) {
+        super.onActivityResult(i2, i3, intent);
+        if (i2 == 7 && intent != null) {
+            if (intent.getAction().equals("START_MODULE_STATUS")) {
+                z().l().q(R.id.container, new com.e39.ak.e39ibus.app.t1.d()).i();
+            } else if (intent.getAction().equals("STATUS_WAS_ACTIVE")) {
+                z().l().q(R.id.container, new x2()).i();
+            } else if (intent.getAction().equals("START_LIGHT_CONTROL")) {
+                z().l().q(R.id.container, new v1()).i();
+            }
+        }
+        if (i2 != 2296 || Build.VERSION.SDK_INT < 30 || Environment.isExternalStorageManager()) {
+            return;
+        }
+        z0(getString(R.string.PermissionStorage));
+    }
+
+    @Override // androidx.fragment.app.e, androidx.activity.ComponentActivity, androidx.core.app.g, android.app.Activity
+    protected void onCreate(Bundle bundle) throws Throwable {
+        setTheme(R.style.AppTheme_Dark);
+        super.onCreate(bundle);
+        Log.i("MainActivity", "created");
+        try {
+            try {
+                y = PreferenceManager.getDefaultSharedPreferences(getBaseContext());
+                Intent intent = getIntent();
+                if (intent != null && intent.getAction() != null && intent.getAction().equals("android.hardware.usb.action.USB_DEVICE_ATTACHED") && !y.getBoolean(getString(R.string.Key_USBAppStart), true)) {
+                    Log.i("MainActivity", "app start was blocked");
+                    finish();
+                    System.runFinalization();
+                    System.exit(0);
+                }
+                com.e39.ak.e39ibus.app.f3.b bVar = new com.e39.ak.e39ibus.app.f3.b();
+                this.m0 = bVar;
+                this.n0 = new com.e39.ak.e39ibus.app.g3.a(bVar, getApplicationContext());
+                this.O = new x0();
+                this.P = new com.e39.ak.e39ibus.app.p2.a(this);
+                new u1(this.O, this.m0, getApplicationContext());
+                try {
+                    this.M = new com.e39.ak.e39ibus.app.p028.h(this, this);
+                    this.N = new com.e39.ak.e39ibus.app.p028.e(this, this);
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+                v = getResources();
+                F = getSharedPreferences(com.e39.ak.e39ibus.app.p028.f.f5656h, 0);
+                setContentView(R.layout.activity_main);
+                this.X = new e1(this);
+                this.l0 = new com.e39.ak.e39ibus.app.d(this);
+                o1.r0 = y.getString(getString(R.string.Key_BMWModel), "");
+                String string = y.getString(getString(R.string.Key_BMWModel) + "_bus", "");
+                o1.q0 = string;
+                if (string.isEmpty()) {
+                    o1.q0 = o1.r0;
+                }
+                try {
+                    if (!y.getBoolean(E, false) && !isFinishing()) {
+                        m0();
+                    } else if (Objects.equals(o1.q0, "") && !isFinishing()) {
+                        l0();
+                    }
+                } catch (WindowManager.BadTokenException e3) {
+                    e3.printStackTrace();
+                }
+                if (Objects.equals(o1.q0, "E46")) {
+                    o1.s1 = false;
+                    o1.y2 = 0;
+                }
+                r0(y);
+                this.i0 = new h0(this);
+                if (this.k0 == null) {
+                    this.k0 = new n2();
+                }
+                androidx.fragment.app.n nVarZ = z();
+                z = nVarZ;
+                androidx.fragment.app.x xVarL = nVarZ.l();
+                this.L = xVarL;
+                xVarL.q(R.id.container, new x2()).i();
+                AppBarLayout appBarLayout = (AppBarLayout) findViewById(R.id.appbar);
+                ViewGroup.LayoutParams layoutParams = appBarLayout.getLayoutParams();
+                layoutParams.height = x2.f0;
+                int i2 = Build.VERSION.SDK_INT;
+                if (i2 >= 24 && (isInPictureInPictureMode() || isInMultiWindowMode())) {
+                    x2.f0 = 0;
+                }
+                appBarLayout.setMinimumHeight(x2.f0);
+                appBarLayout.setLayoutParams(layoutParams);
+                Toolbar toolbar = (Toolbar) findViewById(R.id.toolbar);
+                this.W = toolbar;
+                ViewGroup.LayoutParams layoutParams2 = toolbar.getLayoutParams();
+                int i3 = x2.f0;
+                layoutParams2.height = i3;
+                this.W.setMinimumHeight(i3);
+                this.W.setLayoutParams(layoutParams2);
+                new Thread(new e0()).start();
+                if (Objects.equals(x, "Light")) {
+                    if (i2 >= 23) {
+                        appBarLayout.setBackgroundColor(getColor(R.color.grey));
+                    } else {
+                        appBarLayout.setBackgroundColor(getResources().getColor(R.color.grey));
+                    }
+                }
+                R(this.W);
+                this.W.setTitle("");
+                getVolumeControlStream();
+                DrawerLayout drawerLayout = (DrawerLayout) findViewById(R.id.drawer_layout);
+                this.K = drawerLayout;
+                androidx.appcompat.app.b bVar2 = new androidx.appcompat.app.b(this, drawerLayout, this.W, R.string.navigation_drawer_open, R.string.navigation_drawer_close);
+                this.K.setDrawerListener(bVar2);
+                bVar2.i();
+                if (androidx.core.content.a.a(this, "android.permission.MANAGE_EXTERNAL_STORAGE") != 0) {
+                    File file = new File(Environment.getExternalStorageDirectory(), Environment.getExternalStorageDirectory().toString() + "/Android/data/" + getPackageName() + "/files/");
+                    if (file.exists()) {
+                        Log.d(getPackageName(), "folder exist:" + file.toString());
+                    } else {
+                        try {
+                            if (file.mkdir()) {
+                                Log.d(getPackageName(), "folder created:" + file.toString());
+                            } else {
+                                Log.d(getPackageName(), "creat folder fails:" + file.toString());
+                            }
+                        } catch (Exception e4) {
+                            e4.printStackTrace();
+                        }
+                    }
+                }
+                NavigationView navigationView = (NavigationView) findViewById(R.id.nav_view);
+                this.R = navigationView;
+                navigationView.h(R.menu.activity_main_drawer_expert);
+                this.R.setVerticalScrollBarEnabled(false);
+                this.R.setHorizontalScrollBarEnabled(false);
+                try {
+                    if (x.equals("Light")) {
+                        this.R.setBackgroundColor(androidx.core.content.a.c(this, R.color.white));
+                        findViewById(R.id.container).getRootView().setBackgroundColor(getResources().getColor(R.color.lightgrey));
+                    } else {
+                        this.R.setBackgroundColor(androidx.core.content.a.c(this, R.color.black));
+                        findViewById(R.id.container).getRootView().setBackgroundColor(getResources().getColor(R.color.black));
+                    }
+                } catch (Exception unused) {
+                }
+                y0();
+                this.R.setNavigationItemSelectedListener(this);
+                this.l0.c();
+                this.R.canScrollVertically(0);
+                if (!o1.A) {
+                    this.R.getMenu().removeItem(R.id.nav_faultmemory);
+                }
+                if (!Objects.equals(o1.q0, "")) {
+                    if (androidx.core.content.a.a(this, "android.permission.ACCESS_FINE_LOCATION") == 0 || androidx.core.content.a.a(this, "android.permission.ACCESS_COARSE_LOCATION") == 0) {
+                        this.a0.schedule(this.b0, 2000L);
+                    } else {
+                        this.a0.schedule(this.b0, 2000L);
+                    }
+                }
+                try {
+                    if (getPackageManager().getPackageInfo(getPackageName(), 0).versionName.contains("Beta") || getPackageManager().getPackageInfo(getPackageName(), 0).versionName.contains("Alpha")) {
+                        org.acra.a.b().a("TRACEPOT_DEVELOP_MODE", "1");
+                    } else {
+                        org.acra.a.b().a("TRACEPOT_DEVELOP_MODE", "0");
+                    }
+                    org.acra.a.b().a("VIN", o1.H0);
+                    if (o1.H0.isEmpty()) {
+                        org.acra.a.b().a("VIN", o1.Q);
+                    }
+                    org.acra.a.b().a("Vehicle", o1.r0);
+                } catch (PackageManager.NameNotFoundException e5) {
+                    e5.printStackTrace();
+                }
+                B = getApplicationContext();
+                o1.z1 = false;
+                o1.t = true;
+                o1.A1 = false;
+                o1.C1 = false;
+                o1.D1 = false;
+                o1.E1 = false;
+                o1.F1 = false;
+                o1.B1 = false;
+            } catch (Exception e6) {
+                e = e6;
+                e.printStackTrace();
+            }
+        } catch (Error e7) {
+            e = e7;
+            e.printStackTrace();
+        }
+    }
+
+    @Override // android.app.Activity
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.menu_main, menu);
+        return true;
+    }
+
+    @Override // androidx.appcompat.app.e, androidx.fragment.app.e, android.app.Activity
+    protected void onDestroy() {
+        super.onDestroy();
+        Log.i("MainActivity", "destroyed");
+        o1.s = true;
+    }
+
+    @Override // androidx.appcompat.app.e, android.app.Activity, android.view.KeyEvent.Callback
+    public boolean onKeyDown(int i2, KeyEvent keyEvent) {
+        if (i2 == 4) {
+            try {
+                if (!o1.t && !com.e39.ak.e39ibus.app.t1.d.c0) {
+                    z.l().q(R.id.container, new x2()).i();
+                    return true;
+                }
+                if (!com.e39.ak.e39ibus.app.t1.d.c0) {
+                    onBackPressed();
+                    return true;
+                }
+                startActivityForResult(new Intent(this, (Class<?>) ActivityA.class), 7);
+                Intent intent = new Intent(this, (Class<?>) ActivityA.class);
+                intent.putExtra("V7_SETTINGS", "");
+                intent.putExtra("STATUS_WAS_ACTIVE", "");
+                startActivityForResult(intent, 7);
+                return true;
+            } catch (Exception unused) {
+            }
+        }
+        return super.onKeyDown(i2, keyEvent);
+    }
+
+    @Override // android.app.Activity
+    public void onMultiWindowModeChanged(boolean z2, Configuration configuration) {
+        super.onMultiWindowModeChanged(z2, configuration);
+        if (z2) {
+            return;
+        }
+        com.e39.ak.e39ibus.app.j2.a.B0 = true;
+    }
+
+    @Override // androidx.fragment.app.e, android.app.Activity
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        B0(intent);
+    }
+
+    @Override // android.app.Activity
+    public boolean onOptionsItemSelected(MenuItem menuItem) {
+        switch (menuItem.getItemId()) {
+            case android.R.id.home:
+                androidx.core.app.h.e(this);
+                return true;
+            case R.id.action_info /* 2131296438 */:
+                startActivity(new Intent(this, (Class<?>) ActivityE.class));
+                return true;
+            case R.id.action_settings /* 2131296444 */:
+                Intent intent = new Intent(this, (Class<?>) ActivityA.class);
+                if (UsbService.w) {
+                    startActivityForResult(intent, 7);
+                } else {
+                    startActivity(intent);
+                }
+                return true;
+            case R.id.action_unlock /* 2131296446 */:
+                startActivity(new Intent(this, (Class<?>) TestActivity.class));
+                return true;
+            default:
+                return super.onOptionsItemSelected(menuItem);
+        }
+    }
+
+    @Override // androidx.fragment.app.e, android.app.Activity
+    public void onPause() {
+        super.onPause();
+        try {
+            o1.s = true;
+            Log.i("MainActivity", "paused");
+            v0();
+        } catch (Exception e2) {
+            e2.printStackTrace();
+        }
+        try {
+            this.a0.cancel();
+            unbindService(this.j0);
+            unregisterReceiver(this.q0);
+            b.o.a.a.b(this).e(this.Y);
+            try {
+                if (Build.VERSION.SDK_INT >= 24 ? isInMultiWindowMode() : false) {
+                    return;
+                }
+                IntentFilter intentFilter = new IntentFilter();
+                intentFilter.addAction("com.e39.ak.e39ibus.app.PDC_distance");
+                intentFilter.addAction("com.e39.ak.e39ibus.app.PDC_remove");
+                intentFilter.addAction("com.e39.ak.e39ibus.app.NEW_PDC_SWITCH");
+                intentFilter.addAction("com.e39.ak.e39ibus.app.NEW_PDC_BACKSWITCH");
+                b.o.a.a.b(getApplicationContext()).c(this.k0, intentFilter);
+            } catch (Exception e3) {
+                e3.printStackTrace();
+            }
+        } catch (Exception e4) {
+            e4.printStackTrace();
+        }
+    }
+
+    @Override // androidx.fragment.app.e, androidx.activity.ComponentActivity, android.app.Activity
+    public void onRequestPermissionsResult(int i2, String[] strArr, int[] iArr) {
+        super.onRequestPermissionsResult(i2, strArr, iArr);
+        if (i2 != 1) {
+            if (i2 != 2) {
+                return;
+            }
+            sendBroadcast(new Intent("com.e39.ak.e39ibus.app.usbservice.FIND_DEVICE"));
+            if (iArr.length <= 0 || iArr[0] != 0) {
+                return;
+            }
+            s0();
+            return;
+        }
+        if (!isFinishing()) {
+            runOnUiThread(new d0());
+        }
+        if (iArr.length <= 0 || iArr[0] != 0) {
+            return;
+        }
+        com.e39.ak.e39ibus.app.p028.h hVar = this.M;
+        if (hVar.f5661c) {
+            hVar.i();
+            this.M.f5661c = false;
+        }
+    }
+
+    @Override // androidx.fragment.app.e, android.app.Activity
+    public void onResume() {
+        super.onResume();
+        J = true;
+        try {
+            Log.i("MainActivity", "resumed");
+            o0();
+            new Thread(new f0()).start();
+            U();
+            if (o1.y1) {
+                x2.e0.setCurrentItem(x2.g0);
+                o1.y1 = false;
+                if (o1.n1 && o1.R0) {
+                    com.e39.ak.e39ibus.app.j2.e eVar = (com.e39.ak.e39ibus.app.j2.e) x2.h0.h0(t0(R.id.viewpager, x2.g0));
+                    if (eVar != null && eVar.f0()) {
+                        eVar.Z1();
+                    }
+                } else {
+                    o1.r = true;
+                }
+            }
+            if (androidx.core.content.a.a(this, "android.permission.ACCESS_FINE_LOCATION") == 0 || androidx.core.content.a.a(this, "android.permission.ACCESS_COARSE_LOCATION") == 0) {
+                s0();
+            }
+            p1.I = false;
+            o1.s = false;
+            com.e39.ak.e39ibus.app.Widget.b.f4774a = true;
+            b.o.a.a.b(getApplicationContext()).d(new Intent("com.e39.ak.e39ibus.app.PDC_remove"));
+            new Handler().postDelayed(new g0(), 500L);
+            invalidateOptionsMenu();
+            this.R.getMenu().findItem(R.id.nav_expert).setVisible(com.e39.ak.e39ibus.app.m1.a.e0.booleanValue());
+            this.R.getMenu().findItem(R.id.nav_v7update).setVisible(UsbService.w);
+            if (y.getBoolean(getString(R.string.Key_UpdateCheck), true)) {
+                com.e39.ak.e39ibus.app.p028.h hVar = this.M;
+                if (!hVar.f5660b) {
+                    hVar.f5660b = true;
+                    hVar.j();
+                    if (UsbService.w) {
+                        com.e39.ak.e39ibus.app.p028.e eVar2 = this.N;
+                        eVar2.f5626b = true;
+                        eVar2.n();
+                    }
+                }
+            }
+            if (I) {
+                I = false;
+                if (!o1.t) {
+                    z.l().q(R.id.container, new x2()).i();
+                }
+            }
+            if (!y.getBoolean(getResources().getString(R.string.Key_Fullscreen), false)) {
+                getWindow().clearFlags(1024);
+            } else if (Build.VERSION.SDK_INT < 24 || !isInMultiWindowMode()) {
+                getWindow().setFlags(1024, 1024);
+            }
+            if (y.getBoolean(getResources().getString(R.string.Key_ForceLandscapeMode), true)) {
+                setRequestedOrientation(0);
+            } else {
+                setRequestedOrientation(-1);
+            }
+            B0(getIntent());
+        } catch (Error | Exception e2) {
+            e2.printStackTrace();
+        }
+    }
+
+    @Override // com.e39.ak.e39ibus.app.j2.a.e2
+    public void p(String str) {
+    }
+
+    public boolean q0(Context context) {
+        return PreferenceManager.getDefaultSharedPreferences(context).getBoolean("WIDGET_ACTIVE", false);
+    }
+
+    void r0(SharedPreferences sharedPreferences) throws Throwable {
+        try {
+            new com.e39.ak.e39ibus.app.t2.a(this).c(new File(Environment.getExternalStorageDirectory().toString() + "/I-BUS_App_Settings/I-BUS_App_Settings.xml"));
+            String string = sharedPreferences.getString(getString(R.string.Key_Theme), "Dark");
+            x = string;
+            V(string);
+            this.a0 = new Timer();
+            this.o0 = new j1();
+            G = p0(getApplicationContext(), Locale.ENGLISH);
+            o1.m2 = Integer.parseInt(sharedPreferences.getString(getString(R.string.key_texttime), "3"));
+            o1.S0 = sharedPreferences.getString(getString(R.string.Key_language), Locale.getDefault().getLanguage());
+            o1.T0 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_BC), "0"));
+            String string2 = sharedPreferences.getString(getString(R.string.key_bc_screen), "disabled");
+            com.e39.ak.e39ibus.app.j2.a.M0 = string2;
+            o1.O4 = !Objects.equals(string2, "disabled");
+            UsbService.A = Integer.parseInt(sharedPreferences.getString(getString(R.string.key_flowcontrol), "1"));
+            int i2 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_Comfort_number), "0"));
+            o1.u1 = i2;
+            if (i2 == 0) {
+                o1.v1 = false;
+            } else {
+                o1.v1 = true;
+            }
+            int i3 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_Turn_Light), "0"));
+            o1.y2 = i3;
+            if (i3 == 0) {
+                o1.s1 = false;
+            } else {
+                o1.s1 = true;
+            }
+            C = sharedPreferences.getString(getString(R.string.Key_PDC_image), "");
+            int i4 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_automatic_close), "0"));
+            o1.Z1 = i4;
+            if (i4 == 0) {
+                o1.Y1 = false;
+            } else {
+                o1.Y1 = true;
+            }
+            o1.U4 = sharedPreferences.getBoolean(getString(R.string.Key_mirrorfold), false);
+            k2.j = sharedPreferences.getBoolean(getString(R.string.key_showsunroof), true);
+            o1.l5 = sharedPreferences.getBoolean(getString(R.string.Key_ShutDown), false);
+            o1.I4 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_ComingHomeMemo), "0"));
+            o1.J4 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_LeavingHomeMemo), "0"));
+            String string3 = getString(R.string.Key_ComingHome);
+            o1.j5 = sharedPreferences.getBoolean(getString(R.string.Key_LeavingHome), false);
+            o1.i5 = sharedPreferences.getBoolean(string3, false);
+            com.e39.ak.e39ibus.app.j2.a.l0 = sharedPreferences.getBoolean(getString(R.string.Key_ShowResetButtons), false);
+            o1.z5 = sharedPreferences.getBoolean(getString(R.string.Key_automatic_Code), false);
+            try {
+                o1.y5 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_Code), "0"));
+                com.e39.ak.e39ibus.app.j2.a.H0 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_FuelLevel_Max), "65"));
+            } catch (NumberFormatException e2) {
+                e2.printStackTrace();
+            }
+            o1.W4 = sharedPreferences.getBoolean(getString(R.string.Key_showvolume), false);
+            o1.v5 = sharedPreferences.getBoolean(getString(R.string.Key_OBDScreenOn), false);
+            o1.Y4 = sharedPreferences.getBoolean(getString(R.string.Key_comfortclose), false);
+            o1.b0 = Double.parseDouble(sharedPreferences.getString(getString(R.string.key_oil_factor), "1.0"));
+            o1.v2 = Double.parseDouble(sharedPreferences.getString(getString(R.string.Key_VoltageCalc), "1.0"));
+            getString(R.string.Key_Code);
+            o1.z5 = sharedPreferences.getBoolean(getString(R.string.Key_automatic_Code), false);
+            String string4 = getString(R.string.Key_Mileage_Req);
+            HashSet hashSet = new HashSet();
+            if (sharedPreferences.getBoolean(string4, true)) {
+                hashSet.add(getString(R.string.Mileage_Req_title));
+                hashSet.add(getString(R.string.IgnitionRequest));
+                hashSet.add(getString(R.string.CoolantRequest));
+                hashSet.add(getString(R.string.IKE_StatusRequest));
+                sharedPreferences.edit().putStringSet(getString(R.string.Key_IKERequests), hashSet).apply();
+            }
+            o1.g1 = sharedPreferences.getStringSet(getString(R.string.Key_IKERequests), hashSet).toString();
+            o1.b2 = sharedPreferences.getBoolean(getString(R.string.key_automatic_open), false);
+            o1.G3 = sharedPreferences.getBoolean(getString(R.string.key_automatic_open2), false);
+            com.e39.ak.e39ibus.app.j2.a.N0 = sharedPreferences.getBoolean(getString(R.string.key_doorsopen), true);
+            o1.V0 = sharedPreferences.getBoolean(getString(R.string.key_automatic_mirror_driver), false);
+            boolean z2 = sharedPreferences.getBoolean(getString(R.string.key_automatic_mirror), false);
+            o1.G4 = z2;
+            o1.X0 = z2;
+            o1.e4 = Integer.parseInt(sharedPreferences.getString(getString(R.string.key_mirror_time), "2000"));
+            o1.f4 = Integer.parseInt(sharedPreferences.getString(getString(R.string.key_mirror_time_driver), "2000"));
+            o1.l2 = sharedPreferences.getString(getString(R.string.Key_ike_text), "BMW-IBUS");
+            o1.k2 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_ike_gong), "0"));
+            o1.W3 = sharedPreferences.getBoolean(getString(R.string.Key_auc), false);
+            o1.P0 = sharedPreferences.getBoolean("PDC", false);
+            com.e39.ak.e39ibus.app.j2.e.c0 = sharedPreferences.getBoolean(getString(R.string.Key_PDC_front), true);
+            o1.U0 = sharedPreferences.getBoolean(getString(R.string.Key_PDC_switch), false);
+            o1.R3 = sharedPreferences.getBoolean(getString(R.string.Key_PDC_switch2), false);
+            o1.d0 = sharedPreferences.getString(getString(R.string.key_oil_calc), "logarithm");
+            com.e39.ak.e39ibus.app.j2.a.r0 = sharedPreferences.getString(getString(R.string.Key_unit_speed), "km/h");
+            com.e39.ak.e39ibus.app.j2.a.A0 = sharedPreferences.getString(getString(R.string.Key_unit_time), "24h");
+            com.e39.ak.e39ibus.app.j2.a.v0 = sharedPreferences.getString(getString(R.string.Key_unit_consumption), "l/100");
+            com.e39.ak.e39ibus.app.j2.a.t0 = sharedPreferences.getString(getString(R.string.Key_unit_range), "km");
+            com.e39.ak.e39ibus.app.j2.a.w0 = sharedPreferences.getString(getString(R.string.Key_unit_temperature), "°C");
+            boolean z3 = sharedPreferences.getBoolean(getString(R.string.Key_Coolant_Colors), true);
+            o1.U = z3;
+            o1.W = z3;
+            int i5 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_Coolant_temperature), "95"));
+            o1.h2 = i5;
+            o1.Y = i5;
+            o1.h2 = i5 + 15;
+            o1.i2 = o1.Y - 15;
+            o1.i1 = sharedPreferences.getBoolean(getString(R.string.Key_SetClockDate), true);
+            o1.e1 = sharedPreferences.getBoolean(getString(R.string.Key_PDCToIKE), false);
+            o1.j1 = sharedPreferences.getBoolean(getString(R.string.Key_ShowVoltage), true);
+            o1.k1 = sharedPreferences.getBoolean(getString(R.string.Key_ShowFuelLevel), true);
+            o1.w5 = sharedPreferences.getBoolean(getString(R.string.Key_ShowPower), true);
+            o1.I2 = sharedPreferences.getBoolean(getString(R.string.Key_CorneringComfortBlink), false);
+            o1.t1 = sharedPreferences.getBoolean(getString(R.string.Key_CorneringLightAlwaysOn), false);
+            com.e39.ak.e39ibus.app.f1.a.f5055a = sharedPreferences.getBoolean(getString(R.string.key_DSPStartAtEngineStart), false);
+            o1.h1 = sharedPreferences.getInt("OdometerTrip", 0);
+            Set<String> setEmptySet = Collections.emptySet();
+            String string5 = getString(R.string.Key_DRL);
+            try {
+                o1.c3 = sharedPreferences.getStringSet(getString(R.string.Key_DRL), setEmptySet).toString();
+                w = sharedPreferences.getStringSet(getString(R.string.key_GPS_data), setEmptySet).toString();
+                System.out.println(w);
+                if (Objects.equals(w, "[]") && !sharedPreferences.getBoolean("NOTFIRSTSTART", false)) {
+                    HashSet hashSet2 = new HashSet();
+                    hashSet2.add("altitude");
+                    hashSet2.add("speed");
+                    sharedPreferences.edit().putStringSet(getString(R.string.key_GPS_data), hashSet2).apply();
+                    w = "[altitude,speed]";
+                }
+            } catch (ClassCastException e3) {
+                e3.printStackTrace();
+                o1.c3 = sharedPreferences.getString(getString(R.string.Key_DRL), "");
+            }
+            if (!o1.c3.contains("[")) {
+                sharedPreferences.edit().putStringSet(string5, setEmptySet).apply();
+            }
+            o1.H2 = Integer.parseInt(sharedPreferences.getString(getString(R.string.key_DRL_ignition), "1"));
+            String str = o1.c3;
+            if (str.contains("parkfront")) {
+                o1.d3 = true;
+            } else {
+                o1.d3 = false;
+            }
+            if (str.contains("parkrear")) {
+                o1.i3 = true;
+            } else {
+                o1.i3 = false;
+            }
+            if (str.contains("fog")) {
+                o1.e3 = true;
+            } else {
+                o1.e3 = false;
+            }
+            if (str.contains("ambient")) {
+                o1.j3 = true;
+            } else {
+                o1.j3 = false;
+            }
+            if (!o1.d3 && !o1.i3 && !o1.e3 && !o1.j3) {
+                o1.e();
+            } else if (!o1.n.f5554d && o1.L0 >= o1.H2) {
+                o1.f();
+            }
+            o1.Z = sharedPreferences.getBoolean(getString(R.string.Key_AuxHeat), false);
+            com.e39.ak.e39ibus.app.f1.a.f5061g = sharedPreferences.getInt(getString(R.string.Key_DSP_start_level), 30);
+            k1.f5412b = Float.parseFloat(sharedPreferences.getString(getString(R.string.Key_FuelFactor), "1"));
+            if (sharedPreferences.getBoolean(getString(R.string.Key_MmodelFactor), false)) {
+                k1.f5413c = 1.2f;
+            } else {
+                k1.f5413c = 1.0f;
+            }
+            k1.f5414d = Float.parseFloat(sharedPreferences.getString(getString(R.string.Key_OilAmFactor), "1.0"));
+            k1.f5415e = Float.parseFloat(sharedPreferences.getString(getString(R.string.Key_ViscoFactor), "1.05"));
+            if (sharedPreferences.getBoolean(getString(R.string.Key_OdoFactor), false)) {
+                k1.f5416f = 1.05f;
+            } else {
+                k1.f5416f = 1.0f;
+            }
+            if (sharedPreferences.getBoolean(getString(R.string.Key_GearboxFactor), false)) {
+                k1.f5417g = 1.05f;
+            } else {
+                k1.f5417g = 1.0f;
+            }
+            com.e39.ak.e39ibus.app.j2.a.m0 = sharedPreferences.getString(getString(R.string.Key_OBC_margin), "30/50/50");
+            com.e39.ak.e39ibus.app.j2.a.n0 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_Progress_transparency), "0"));
+            q2.p = sharedPreferences.getBoolean(getString(R.string.Key_PowerUnit), true);
+            q2.j = Double.parseDouble(sharedPreferences.getString(getString(R.string.Key_CWValue), "0.29"));
+            q2.k = Double.parseDouble(sharedPreferences.getString(getString(R.string.Key_FrontalArea), "2.17"));
+            q2.l = Double.parseDouble(sharedPreferences.getString(getString(R.string.Key_AirDensity), "1.2"));
+            q2.n = Double.parseDouble(sharedPreferences.getString(getString(R.string.Key_RollingResistance), "0.015"));
+            q2.o = Double.parseDouble(sharedPreferences.getString(getString(R.string.Key_EarthAcceleration), "9.81"));
+            q2.u = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_CarWeight), "1700"));
+            q2.r = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_MaximumPower), "170"));
+            com.e39.ak.e39ibus.app.j2.a.E0 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_Enginge_speed_max), "6500"));
+            com.e39.ak.e39ibus.app.j2.a.G0 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_RPM_gong), "3000"));
+            o1.L5 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_Shutdown_telegram), "0"));
+            o1.O5 = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_SunroofTelegram), "1"));
+            o1.T2 = sharedPreferences.getString(getString(R.string.Key_OpenCloseTelegram), "E39/1");
+            q2.q = sharedPreferences.getBoolean(getString(R.string.Key_HeightCalc), false);
+            com.e39.ak.e39ibus.app.j2.a.F0 = sharedPreferences.getBoolean(getString(R.string.Key_Warning_Gong), false);
+            com.e39.ak.e39ibus.app.j2.a.D0 = sharedPreferences.getBoolean(getString(R.string.Key_MIDRequests), false);
+            o1.A5 = sharedPreferences.getBoolean(getString(R.string.Key_SWBap), false);
+            com.e39.ak.e39ibus.app.m1.a.e0 = Boolean.valueOf(sharedPreferences.getBoolean(getString(R.string.Key_ExpertMode), false));
+            o1.R0 = sharedPreferences.getBoolean(getString(R.string.Key_BFD), false);
+            o1.m1 = sharedPreferences.getBoolean(getString(R.string.Key_Popup_music_broadcasts), false);
+            o1.B5 = sharedPreferences.getBoolean(getString(R.string.Key_IKE_music_broadcasts), false);
+            com.e39.ak.e39ibus.app.j2.a.o0 = sharedPreferences.getString(getString(R.string.Key_FontSize), "medium");
+            o1.c2 = sharedPreferences.getInt(getString(R.string.Key_TurnLight_OT), 1000);
+            o1.T = sharedPreferences.getInt(getString(R.string.Key_IKE_scroll_speed), 500);
+            o1.d2 = sharedPreferences.getInt(getString(R.string.Key_CloseWindows), 0);
+            v1.F0 = (boolean[][]) Array.newInstance((Class<?>) boolean.class, 100, 23);
+            v1.G0 = new int[100];
+            o1.Y2 = sharedPreferences.getBoolean("HBSequenz", false);
+            o1.Z2 = sharedPreferences.getInt("Timerarray_seq_save" + String.valueOf(0) + "_size", 0);
+            o1.v = sharedPreferences.getBoolean(getString(R.string.Key_ReverseVolumeActive), false);
+            o1.N1 = sharedPreferences.getInt(getString(R.string.Key_ReverseVolume), 10);
+            com.e39.ak.e39ibus.app.f1.a.t = sharedPreferences.getBoolean(getString(R.string.Key_FixedRadioVolume), false);
+            o1.O1 = sharedPreferences.getInt(getString(R.string.Key_BFDOnTime), 3000);
+            com.e39.ak.e39ibus.app.f1.a.s = sharedPreferences.getInt(getString(R.string.Key_DSP_second_start_delay), 3);
+            o1.D5 = sharedPreferences.getStringSet(getString(R.string.Key_DABBroadcasts), setEmptySet).toString();
+            o1.Q2 = sharedPreferences.getBoolean(getString(R.string.Key_MirrorDoors), false);
+            o1.r2 = sharedPreferences.getStringSet(getString(R.string.Key_ConvertOBCUnits), setEmptySet).toString();
+            o1.t2 = sharedPreferences.getBoolean(getString(R.string.Key_MPGUSA), true);
+            String string6 = sharedPreferences.getStringSet(getString(R.string.Key_CHStart), setEmptySet).toString();
+            o1.s2 = string6;
+            if (Objects.equals(string6, "[]") && !sharedPreferences.getBoolean("NOTFIRSTSTART", false)) {
+                HashSet hashSet3 = new HashSet();
+                hashSet3.add("2");
+                sharedPreferences.edit().putStringSet(getString(R.string.Key_CHStart), hashSet3).apply();
+                o1.s2 = "[2]";
+            }
+            com.e39.ak.e39ibus.app.j2.a.y0 = sharedPreferences.getString(getString(R.string.Key_FuelLevelUnit), "l");
+            DisplayMetrics displayMetrics = getResources().getDisplayMetrics();
+            double d2 = (sharedPreferences.getInt(getString(R.string.Key_ToolbarSize), 60) * displayMetrics.heightPixels) / displayMetrics.densityDpi;
+            Double.isNaN(d2);
+            x2.f0 = (int) (d2 / 2.5d);
+            o1.l1 = sharedPreferences.getBoolean(getString(R.string.Key_ShowWarmUp), true);
+            o1.c5 = sharedPreferences.getInt(getString(R.string.Key_ComfortCloseDuration), 3000);
+            o1.y = sharedPreferences.getBoolean(getString(R.string.Key_ReverseVolumePDC), false);
+            o1.P5 = sharedPreferences.getBoolean(getString(R.string.Key_SDVC), false);
+            k2.f5426i = sharedPreferences.getBoolean(getString(R.string.Key_Bonnet), true);
+            com.e39.ak.e39ibus.app.j2.a.R0 = sharedPreferences.getBoolean(getString(R.string.Key_ShowWarnings), true);
+            o1.N4 = sharedPreferences.getBoolean(getString(R.string.Key_PDCDisplay), true);
+            o1.C5 = sharedPreferences.getBoolean(getString(R.string.Key_SwitchTitleArtist), false);
+            o1.X4 = sharedPreferences.getBoolean(getString(R.string.Key_VolumeSpeaker), true);
+            o1.a5 = sharedPreferences.getBoolean(getString(R.string.Key_SunroofComfortClose), true);
+            com.e39.ak.e39ibus.app.j2.a.Q0 = Objects.equals(sharedPreferences.getString(getString(R.string.Key_TrackInfoPosition), "top"), "top");
+            com.e39.ak.e39ibus.app.j2.a.O0 = !Objects.equals(sharedPreferences.getString(getString(R.string.Key_TrackInfoPosition), "top"), "disabled") && sharedPreferences.getBoolean(getString(R.string.Key_TrackInfo), true);
+            com.e39.ak.e39ibus.app.j2.a.P0 = sharedPreferences.getBoolean(getString(R.string.Key_TrackControlButtons), true);
+            o1.Z4 = sharedPreferences.getBoolean(getString(R.string.Key_E46ComfortCloseTest), false);
+            o1.x5 = sharedPreferences.getBoolean(getString(R.string.Key_ShowMileage), true);
+            o1.H3 = sharedPreferences.getBoolean(getString(R.string.key_automatic_open3), false);
+            o1.b5 = sharedPreferences.getBoolean(getString(R.string.Key_ComfortCloseWindows), true);
+            o1.M4 = sharedPreferences.getBoolean(getString(R.string.Key_PDCPopUp), false);
+            o1.j2 = Integer.valueOf(sharedPreferences.getString(getString(R.string.Key_MileageAdaption), "0")).intValue();
+            o1.O0 = sharedPreferences.getBoolean(getString(R.string.Key_E38LM), false);
+            o1.m5 = sharedPreferences.getBoolean(getString(R.string.Key_ExternVA), false);
+            o1.f3 = sharedPreferences.getBoolean(getString(R.string.Key_HighWayLights), false);
+            o1.h3 = sharedPreferences.getInt(getString(R.string.Key_HighWayLights_value), Objects.equals(com.e39.ak.e39ibus.app.j2.a.r0, "mph") ? 70 : 110);
+            k2.l = sharedPreferences.getBoolean(getString(R.string.Key_ShowOpenRearWindows), true);
+            q2.f5722a = Integer.parseInt(sharedPreferences.getString(getString(R.string.Key_MaximumTorque), "300"));
+            if (sharedPreferences.getBoolean("isV7", false)) {
+                UsbService.w = true;
+                com.e39.ak.e39ibus.app.t1.c.K(true);
+            }
+            o1.f0 = sharedPreferences.getFloat("OilLevelMin", 0.55f);
+            o1.g0 = sharedPreferences.getFloat("OilLevelMax", 0.15f);
+            k2.f5425h = sharedPreferences.getBoolean("SHDStatus", false);
+            o1.V4 = sharedPreferences.getBoolean(getString(R.string.Key_MirrorUnfoldingEngine), false);
+        } catch (Exception e4) {
+            e4.printStackTrace();
+            runOnUiThread(new o());
+        }
+    }
+
+    public void s0() {
+        try {
+            if (!Objects.equals(w, "disabled") || o1.w5) {
+                if (A == null) {
+                    A = (LocationManager) getSystemService("location");
+                }
+                boolean zIsProviderEnabled = true;
+                try {
+                    zIsProviderEnabled = A.isProviderEnabled("gps");
+                } catch (Exception unused) {
+                }
+                if (zIsProviderEnabled || y.getBoolean("noGPSMessage", false)) {
+                    return;
+                }
+                try {
+                    new Handler().postDelayed(new c0(), 2000L);
+                } catch (Exception e2) {
+                    e2.printStackTrace();
+                }
+            }
+        } catch (Error | Exception unused2) {
+        }
+    }
+
+    public void sendViewToBack(View view) {
+        ViewGroup viewGroup = (ViewGroup) view.getParent();
+        if (viewGroup != null) {
+            viewGroup.removeView(view);
+            viewGroup.addView(view, 0);
+        }
+    }
+
+    public void u0(String str) {
+        if (Objects.equals(str, "")) {
+            return;
+        }
+        new Thread(new b0(str)).start();
+    }
+
+    public void v0() {
+        try {
+            if (y.getString(getString(R.string.Key_QuickLaunchSize), "1").equals("0")) {
+                return;
+            }
+            ((FrameLayout) findViewById(R.id.container)).removeView(this.g0);
+        } catch (Exception e2) {
+            e2.printStackTrace();
+        }
+    }
+    public void y0() {
+        byte b2;
+        String string = y.getString(getString(R.string.Key_Theme), "Dark");
+        switch (string.hashCode()) {
+            case -1650372460:
+                if (!string.equals("Yellow")) {
+                    b2 = -1;
+                } else {
+                    b2 = 5;
+                }
+                break;
+            case 82033:
+                if (!string.equals("Red")) {
+                    b2 = -1;
+                } else {
+                    b2 = 2;
+                }
+                break;
+            case 2073722:
+                if (!string.equals("Blue")) {
+                    b2 = -1;
+                } else {
+                    b2 = 3;
+                }
+                break;
+            case 69066467:
+                if (!string.equals("Green")) {
+                    b2 = -1;
+                } else {
+                    b2 = 4;
+                }
+                break;
+            case 73417974:
+                if (!string.equals("Light")) {
+                    b2 = -1;
+                } else {
+                    b2 = 0;
+                }
+                break;
+            case 83549193:
+                if (!string.equals("White")) {
+                    b2 = -1;
+                } else {
+                    b2 = 1;
+                }
+                break;
+            default:
+                b2 = -1;
+                break;
+        }
+        int i2 = R.color.color_amber;
+        int i3 = R.color.white;
+        if (b2 == 0) {
+            i3 = R.color.black;
+        } else if (b2 == 1) {
+            i2 = R.color.white;
+        } else if (b2 == 2) {
+            i2 = R.color.red;
+        } else if (b2 == 3) {
+            i2 = R.color.blue;
+        } else if (b2 == 4) {
+            i2 = R.color.green;
+        } else if (b2 == 5) {
+            i2 = R.color.yellow;
+        }
+        int iC = androidx.core.content.a.c(this, i3);
+        int iC2 = androidx.core.content.a.c(this, i2);
+        ColorStateList colorStateList = new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked}, new int[]{android.R.attr.state_enabled}, new int[]{android.R.attr.state_pressed}, new int[]{android.R.attr.state_focused}, new int[]{android.R.attr.state_pressed}}, new int[]{iC, iC, iC, iC, iC});
+        ColorStateList colorStateList2 = new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked}, new int[]{android.R.attr.state_enabled}, new int[]{android.R.attr.state_pressed}, new int[]{android.R.attr.state_focused}, new int[]{android.R.attr.state_pressed}}, new int[]{iC2, iC2, iC2, iC2, iC2});
+        this.R.setItemTextColor(colorStateList);
+        this.R.setItemIconTintList(colorStateList2);
+    }
+
+    void z0(String str) {
+        View viewInflate = getLayoutInflater().inflate(R.layout.custom_toast, (ViewGroup) findViewById(R.id.custom_toast_container));
+        ((TextView) viewInflate.findViewById(R.id.text)).setText(str);
+        Toast toast = new Toast(this);
+        toast.setGravity(16, 0, 150);
+        toast.setDuration(1);
+        toast.setView(viewInflate);
+        toast.show();
+    }
+}

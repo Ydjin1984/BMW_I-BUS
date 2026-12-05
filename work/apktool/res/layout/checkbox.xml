@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@android:color/transparent" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:rowCount="2" android:columnCount="2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:layout_gravity="start|bottom" android:id="@id/starttext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="20.0dp" />
+        <CheckBox android:layout_gravity="start|bottom" android:id="@id/checkboxaccept" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/accept" android:layout_below="@id/starttext" android:layout_marginStart="20.0dp" style="@style/spinnerItemStyle" />
+        <CheckBox android:id="@id/checkboxdisable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/dont_show_again" android:layout_below="@id/checkboxaccept" android:layout_marginStart="20.0dp" style="@style/spinnerItemStyle" />
+        <Button android:id="@id/buttonattention" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/ok" android:layout_below="@id/checkboxdisable" android:layout_alignStart="@id/checkboxaccept" />
+    </RelativeLayout>
+</ScrollView>

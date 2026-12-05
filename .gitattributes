@@ -1,0 +1,17 @@
+# Скрипты должны остаться с LF: иначе bash в CI не запустит их.
+* text=auto eol=lf
+
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+# Двоичные файлы
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.ttf binary
+*.apk binary
+*.jks binary
+*.zip binary
+*.exe binary
+*.deb binary

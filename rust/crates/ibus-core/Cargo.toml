@@ -1,0 +1,10 @@
+[package]
+name = "ibus-core"
+description = "Ядро протокола BMW I-Bus и адаптера Resler: кадры, адреса устройств, команды, состояние автомобиля."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+
+[dev-dependencies]

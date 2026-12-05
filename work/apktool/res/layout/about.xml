@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/activity_e" android:background="@color/color_amber" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/toolbar3" android:background="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="30.0dp" app:navigationIcon="?homeAsUpIndicator" app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <RelativeLayout android:id="@id/layoutabout" android:background="@color/colorPrimaryDark" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/activity_vertical_margin" android:layout_below="@id/toolbar3" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <ImageView android:id="@id/appicon" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="50.0sp" android:src="@drawable/logo_nobg" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/appicon1" android:visibility="invisible" android:layout_width="50.0sp" android:layout_height="match_parent" android:src="@drawable/logo_nobg" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/appicon2" android:visibility="invisible" android:layout_width="50.0sp" android:layout_height="match_parent" android:src="@drawable/logo_nobg" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <ImageView android:id="@id/appicon3" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="50.0sp" android:src="@drawable/logo_nobg" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/logofull" android:layout_width="match_parent" android:layout_height="50.0sp" android:src="@drawable/logo_full_no_bg" />
+            <TextView android:textSize="14.0dp" android:id="@id/developer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="by Adrian Kittner" />
+            <TextView android:textSize="18.0dp" android:id="@id/build" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 2.1.2.1" />
+            <TextView android:textSize="18.0dp" android:id="@id/firmware" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Firmware 7.2.1.12" />
+            <TextView android:textSize="18.0dp" android:id="@id/vin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VIN AB12345" />
+            <TextView android:textSize="18.0dp" android:id="@id/unlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BC + DSP + MODUL freigeschaltet" />
+            <TextView android:textSize="@dimen/font_button_12" android:id="@id/textView4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/Thanks" />
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <Button android:textColor="@color/colorPrimaryDark" android:id="@id/changelog" android:background="@drawable/button_dark" android:layout_width="100.0dp" android:layout_height="30.0dp" android:layout_margin="5.0dp" android:text="Changelog" />
+                <Button android:textColor="@color/colorPrimaryDark" android:id="@id/website" android:background="@drawable/button_dark" android:layout_width="100.0dp" android:layout_height="30.0dp" android:layout_margin="5.0dp" android:text="Website" android:layout_toEndOf="@id/changelog" />
+            </RelativeLayout>
+        </LinearLayout>
+        <Button android:textColor="@color/colorPrimaryDark" android:id="@id/donate" android:background="@drawable/button_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/Donate" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+        <Button android:textColor="@color/colorPrimaryDark" android:id="@id/contact" android:background="@drawable/button_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/Contact" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" />
+        <Button android:textColor="@color/colorPrimaryDark" android:id="@id/icons" android:background="@drawable/button_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="icons" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        <Button android:textColor="@color/colorPrimaryDark" android:id="@id/log" android:background="@drawable/button_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/SendLog" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <Button android:textColor="@color/colorPrimaryDark" android:id="@id/wiki" android:background="@drawable/button_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="Wiki" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="none">
+        <item android:icon="@drawable/bmw_m5_e39_front" android:id="@id/nav_mainscreen" android:title="@string/nav_obc" />
+        <item android:icon="@drawable/speed_icon" android:id="@id/nav_sportmode" android:title="@string/SportMode" />
+        <item android:icon="@android:drawable/ic_menu_manage" android:id="@id/nav_faultmemory" android:title="@string/FaultMemory" />
+        <item android:icon="@drawable/laptop_icon" android:id="@id/nav_coding" android:title="@string/title_activity_coding" />
+        <item android:icon="@drawable/info_icon" android:id="@id/nav_vehicle_info" android:title="@string/title_activity_vehicle" />
+        <item android:icon="@drawable/light_icon" android:id="@id/nav_light_control" android:title="@string/nav_light_control" />
+        <item android:icon="@drawable/lautsprecher_icon" android:id="@id/nav_dsp" android:title="@string/nav_dsp" />
+        <item android:icon="@drawable/download_icon" android:id="@id/nav_update" android:title="@string/nav_update" />
+    </group>
+    <group>
+        <item android:icon="@android:drawable/ic_menu_preferences" android:id="@id/nav_settings" android:title="@string/action_settings" />
+        <item android:icon="@drawable/ibus_icon_nobg" android:id="@id/nav_unlock" android:title="@string/action_unlock" />
+        <item android:icon="@drawable/about" android:id="@id/nav_about" android:title="@string/title_activity_info" />
+    </group>
+</menu>

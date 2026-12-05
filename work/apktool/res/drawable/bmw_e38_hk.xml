@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="350.0dp" android:width="500.0dp" android:viewportWidth="500.0" android:viewportHeight="350.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#00000000" android:pathData="m413.4,111c17.1,32.7 18.5,102.1 -1.7,133.9" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeAlpha="1.0" />
+    <path android:fillColor="#00000000" android:pathData="m479.1,115.2c3.9,40.5 5.8,81.7 -0.5,126.2" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeAlpha="1.0" />
+    <path android:fillColor="#00000000" android:pathData="M485.1,178.6a1.9,5.1 0,1 0,3.7 0a1.9,5.1 0,1 0,-3.7 0z" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeAlpha="1.0" android:fillAlpha="1.0" />
+    <path android:fillColor="#00000000" android:pathData="m412.6,110.8c21.2,-0.6 44.3,2.6 66.5,4.4" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeAlpha="1.0" />
+    <path android:fillColor="#00000000" android:pathData="m411.6,244.9c21.2,0.6 44.8,-1.8 67,-3.6" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeAlpha="1.0" />
+    <path android:fillColor="#00000000" android:pathData="m478.6,241.3c2.3,-0.4 4.6,-0.6 7.6,-3.9" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeAlpha="1.0" />
+    <path android:fillColor="#00000000" android:pathData="m479.1,115.2c2.4,0.9 4.6,1.1 7.3,4.3" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeAlpha="1.0" />
+    <path android:fillColor="#00000000" android:pathData="m486.3,119.4c4.4,45.1 4.3,84.5 -0.2,118.3" android:strokeColor="#ff5e00" android:strokeWidth="3.0" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeAlpha="1.0" />
+</vector>

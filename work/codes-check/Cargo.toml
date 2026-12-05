@@ -1,0 +1,12 @@
+[package]
+name = "codes-check"
+description = "Проверочный крейт для сгенерированного src/codes.rs (не часть основного workspace)."
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "ibus_core"
+path = "src/lib.rs"
+
+[dependencies]

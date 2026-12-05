@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="MaximumTorque">
+        <item>165</item>
+        <item>180</item>
+        <item>175</item>
+        <item>200</item>
+        <item>190</item>
+        <item>245</item>
+        <item>280</item>
+        <item>210</item>
+        <item>245</item>
+        <item>300</item>
+        <item>360</item>
+        <item>320</item>
+        <item>345</item>
+        <item>420</item>
+        <item>440</item>
+        <item>480</item>
+        <item>500</item>
+        <item>280</item>
+        <item>230</item>
+        <item>280</item>
+        <item>350</item>
+        <item>390</item>
+        <item>410</item>
+        <item>410</item>
+        <item>560</item>
+    </string-array>
+    <string-array name="PowerEngineSpeed">
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>5900</item>
+        <item>5600</item>
+        <item>5600</item>
+        <item>6200</item>
+        <item>6100</item>
+        <item>6800</item>
+        <item>8000</item>
+        <item>5800</item>
+        <item>6000</item>
+        <item>5800</item>
+        <item>5600</item>
+        <item>5800</item>
+        <item>6600</item>
+        <item>4100</item>
+        <item>4900</item>
+        <item>4700</item>
+        <item>4150</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>2000</item>
+    </string-array>
+    <string-array name="WB_array">
+        <item>單次閃爍</item>
+        <item>雙次閃爍</item>
+    </string-array>
+    <string-array name="ZFactor1">
+        <item>0.74</item>
+        <item>0.74</item>
+        <item>0.76</item>
+        <item>0.84</item>
+        <item>0.95</item>
+        <item>0.9</item>
+        <item>0.89</item>
+        <item>0.95</item>
+        <item>0.93</item>
+        <item>0.93</item>
+        <item>0.89</item>
+        <item>0.9</item>
+        <item>0.86</item>
+        <item>0.84</item>
+        <item>0.85</item>
+        <item>0.89</item>
+        <item>0.85</item>
+        <item>0.85</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.83</item>
+        <item>0.83</item>
+        <item>0.88</item>
+        <item>0.8</item>
+    </string-array>
+    <string-array name="ZFactor2">
+        <item>0.75</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.65</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.65</item>
+        <item>0.69</item>
+        <item>0.85</item>
+        <item>0.7</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.72</item>
+        <item>0.78</item>
+        <item>0.5</item>
+        <item>0.43</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.48</item>
+        <item>0.4</item>
+    </string-array>
+    <string-array name="coming_home_lights_array">
+        <item>選擇</item>
+        <item>前小燈</item>
+        <item>後小燈</item>
+        <item>氣氛燈</item>
+        <item>霧燈</item>
+        <item>遠光燈</item>
+        <item>近光燈</item>
+        <item>煞車燈</item>
+        <item>牌照燈</item>
+        <item>倒車燈</item>
+        <item>後霧燈</item>
+    </string-array>
+    <string-array name="coming_home_time_array">
+        <item>0秒</item>
+        <item>30秒</item>
+        <item>60秒</item>
+        <item>90秒</item>
+        <item>120秒</item>
+        <item>150秒</item>
+    </string-array>
+    <array name="empty_array" />
+    <string-array name="light_array">
+        <item>方向燈</item>
+        <item>左前方向燈</item>
+        <item>右前方向燈</item>
+        <item>左後方向燈</item>
+        <item>右後方向燈</item>
+        <item>左前小燈</item>
+        <item>右前小燈</item>
+        <item>左後小燈</item>
+        <item>右後小燈</item>
+        <item>左遠光燈</item>
+        <item>右遠光燈</item>
+        <item>左近光燈</item>
+        <item>右近光燈</item>
+        <item>左前霧燈</item>
+        <item>右前霧燈</item>
+        <item>左後霧燈</item>
+        <item>右後霧燈</item>
+        <item>左邊煞車燈</item>
+        <item>右邊煞車燈</item>
+        <item>第三煞車燈</item>
+        <item>左邊倒車燈</item>
+        <item>右邊倒車燈</item>
+        <item>牌照燈</item>
+        <item>氣氛燈</item>
+    </string-array>
+    <string-array name="listentries_Close">
+        <item>關閉功能</item>
+        <item>15 kph</item>
+        <item>20 kph</item>
+        <item>25 kph</item>
+        <item>30 kph</item>
+    </string-array>
+    <string-array name="listentries_Close_mph">
+        <item>關閉功能</item>
+        <item>10 mph</item>
+        <item>15 mph</item>
+        <item>20 mph</item>
+        <item>25 mph</item>
+    </string-array>
+    <string-array name="listentries_DRL">
+        <item>前小燈</item>
+        <item>霧燈</item>
+        <item>後小燈</item>
+        <item>氣氛燈</item>
+    </string-array>
+    <string-array name="listentries_EngineType">
+        <item>M43B16</item>
+        <item>M43B18</item>
+        <item>N42B18</item>
+        <item>N42B20</item>
+        <item>M52B20</item>
+        <item>M52B25</item>
+        <item>M25B28</item>
+        <item>M54B22</item>
+        <item>M54B25</item>
+        <item>M54B30</item>
+        <item>S54B32</item>
+        <item>M62B35</item>
+        <item>M62B35TU</item>
+        <item>M62B44</item>
+        <item>M62B44TU</item>
+        <item>M62B46</item>
+        <item>S62B50</item>
+        <item>M47D20</item>
+        <item>M51D25</item>
+        <item>M51D25TU</item>
+        <item>M57D30 VFL</item>
+        <item>M57D30 FL</item>
+        <item>M57D30 E39</item>
+        <item>M57D30 E46</item>
+        <item>M67D39</item>
+    </string-array>
+    <string-array name="listentries_GPS">
+        <item>地址</item>
+        <item>高度</item>
+        <item>時速</item>
+        <item>指南針</item>
+    </string-array>
+    <string-array name="listentries_PDC">
+        <item>BMW E38 四門轎車</item>
+        <item>BMW E39 四門轎車</item>
+        <item>BMW E39 五門旅行車</item>
+        <item>BMW E46 三門掀背車</item>
+        <item>BMW E46 敞篷車</item>
+        <item>BMW E46 雙門跑車</item>
+        <item>BMW E46 四門轎車</item>
+        <item>BMW E46 五門旅行車</item>
+        <item>BMW E53 X5</item>
+        <item>BMW E83 X3</item>
+        <item>BMW E85 Z4 跑车</item>
+        <item>BMW E86 Z4 雙門跑車</item>
+        <item>Range Rover L322</item>
+    </string-array>
+    <string-array name="listentries_bc">
+        <item>高階BC旅程電腦</item>
+        <item>高階BC旅程電腦 wide</item>
+        <item>低階BC旅程電腦</item>
+        <item>高階BC旅程電腦 old</item>
+        <item>低階BC旅程電腦 old</item>
+        <item>Splitscreen</item>
+    </string-array>
+    <string-array name="listentries_comfort">
+        <item>關閉功能</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="listentries_cornerl">
+        <item>關閉功能</item>
+        <item>up to 40 kph</item>
+        <item>up to 60 kph</item>
+        <item>up to 80 kph</item>
+        <item>開啟功能</item>
+    </string-array>
+    <string-array name="listentries_cornerl_mph">
+        <item>關閉功能</item>
+        <item>up to 30 mph</item>
+        <item>up to 50 mph</item>
+        <item>up to 80 mph</item>
+        <item>開啟功能</item>
+    </string-array>
+    <string-array name="listentries_drlstart">
+        <item>一階</item>
+        <item>二階</item>
+    </string-array>
+    <string-array name="listentries_flowcontrol">
+        <item>@string/CTS_off</item>
+        <item>CTS</item>
+    </string-array>
+    <string-array name="listentries_fontsize">
+        <item>超小</item>
+        <item>小</item>
+        <item>中</item>
+        <item>大</item>
+        <item>超大</item>
+    </string-array>
+    <string-array name="listentries_fuelOpTemp">
+        <item>汽油</item>
+        <item>柴油</item>
+        <item>瓦斯</item>
+    </string-array>
+    <string-array name="listentries_gong">
+        <item>只顯示文字</item>
+        <item>顯示文字+警示聲</item>
+        <item>指示燈+顯示文字</item>
+        <item>指示燈閃爍+顯示文字</item>
+        <item>警示聲+指示燈+顯示文字</item>
+    </string-array>
+    <string-array name="listentries_ikescreen">
+        <item>關閉功能</item>
+        <item>時速</item>
+        <item>水溫</item>
+        <item>油溫</item>
+        <item>電壓</item>
+    </string-array>
+    <string-array name="listentries_memo_cominghome">
+        <item>記憶模組2</item>
+        <item>記憶模組3</item>
+        <item>記憶模組4</item>
+        <item>記憶模組5</item>
+        <item>記憶模組6</item>
+    </string-array>
+    <string-array name="listentries_oil">
+        <item>淡出</item>
+        <item>LCM 2/3</item>
+        <item>LCM 4</item>
+        <item>eKombi</item>
+        <item>Deep OBD</item>
+    </string-array>
+    <string-array name="listentries_oilAmountOpTemp">
+        <item>少於5L</item>
+        <item>大於5L</item>
+        <item>大於7L</item>
+    </string-array>
+    <string-array name="listentries_oilVisOpTemp">
+        <item>0W30</item>
+        <item>5W30</item>
+        <item>0W40</item>
+        <item>5W40</item>
+        <item>10WX</item>
+    </string-array>
+    <string-array name="listentries_prog">
+        <item>時間</item>
+        <item>日期</item>
+        <item>油耗表1</item>
+        <item>油耗表2</item>
+        <item>剩餘油量可行駛距離</item>
+        <item>目的地行駛里程</item>
+        <item>目的地預計抵達時間</item>
+        <item>超速警示</item>
+        <item>平均時速</item>
+        <item>計時碼表</item>
+        <item>計時器1</item>
+        <item>計時器2</item>
+    </string-array>
+    <string-array name="listentries_texttime">
+        <item>0秒</item>
+        <item>3秒</item>
+        <item>5秒</item>
+        <item>7秒</item>
+        <item>9秒</item>
+    </string-array>
+    <string-array name="listentries_theme">
+        <item>黑色</item>
+        <item>淺色</item>
+        <item>白色</item>
+        <item>紅色</item>
+        <item>藍色</item>
+        <item>綠色</item>
+        <item>黃色的</item>
+    </string-array>
+    <string-array name="listentries_unit_consumption">
+        <item>L/100</item>
+        <item>MPG</item>
+        <item>km/L</item>
+    </string-array>
+    <string-array name="listentries_unit_distance">
+        <item>英里</item>
+        <item>公里</item>
+    </string-array>
+    <string-array name="listentries_unit_speed">
+        <item>km/h</item>
+        <item>MPH</item>
+    </string-array>
+    <string-array name="listentries_unit_temperatur">
+        <item>°C</item>
+        <item>°F</item>
+    </string-array>
+    <string-array name="listentries_unit_time">
+        <item>24h</item>
+        <item>12h</item>
+    </string-array>
+    <string-array name="us_sidemark_array">
+        <item>不做動</item>
+        <item>做動</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@android:color/transparent" android:padding="30.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:rowCount="2" android:columnCount="2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_bc_values_20" android:layout_gravity="start|bottom" android:id="@id/warning" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="30.0dp" android:buttonTint="@color/color_amber" />
+        <TextView android:textSize="@dimen/font_bc_values_20" android:layout_gravity="start|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/SelectServiceDateKilometers" android:buttonTint="@color/color_amber" />
+        <LinearLayout android:id="@id/picker" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/warning" android:layout_marginStart="40.0dp">
+            <NumberPicker android:id="@id/service_numberpicker" android:layout_width="wrap_content" android:layout_height="100.0dp" android:layout_weight="1.0" />
+            <DatePicker android:id="@id/service_datepicker" android:layout_width="wrap_content" android:layout_height="100.0dp" android:layout_weight="1.0" android:calendarViewShown="false" android:datePickerMode="spinner" />
+        </LinearLayout>
+        <CheckBox android:id="@id/rb_kilometers" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Kilometers" android:layout_below="@id/picker" />
+        <CheckBox android:id="@id/rb_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Month" android:layout_below="@id/picker" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</ScrollView>

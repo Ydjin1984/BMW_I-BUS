@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/expert" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListView android:id="@id/LogList" android:layout_width="match_parent" android:layout_height="wrap_content" android:stackFromBottom="true" android:transcriptMode="alwaysScroll" android:layout_above="@id/buttonibus" android:layout_alignParentTop="true" />
+    <Button android:id="@id/buttonibus" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="I-Bus" android:layout_alignParentBottom="true" android:layout_alignParentStart="true" />
+    <Button android:id="@id/buttonsend" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/SendLog" android:layout_alignParentBottom="true" android:layout_toEndOf="@id/buttonibus" />
+    <Button android:id="@id/buttonstop" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Stop" android:layout_alignParentBottom="true" android:layout_toStartOf="@id/buttondelete" />
+    <Button android:id="@id/buttondelete" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/DeleteButton" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    <Button android:id="@id/buttontest" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TELEGRAMM TESTEN" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

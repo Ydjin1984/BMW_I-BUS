@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="MaximumTorque">
+        <item>165</item>
+        <item>180</item>
+        <item>175</item>
+        <item>200</item>
+        <item>190</item>
+        <item>245</item>
+        <item>280</item>
+        <item>210</item>
+        <item>245</item>
+        <item>300</item>
+        <item>360</item>
+        <item>320</item>
+        <item>345</item>
+        <item>420</item>
+        <item>440</item>
+        <item>480</item>
+        <item>500</item>
+        <item>280</item>
+        <item>230</item>
+        <item>280</item>
+        <item>350</item>
+        <item>390</item>
+        <item>410</item>
+        <item>410</item>
+        <item>560</item>
+    </string-array>
+    <string-array name="PowerEngineSpeed">
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>5900</item>
+        <item>5600</item>
+        <item>5600</item>
+        <item>6200</item>
+        <item>6100</item>
+        <item>6800</item>
+        <item>8000</item>
+        <item>5800</item>
+        <item>6000</item>
+        <item>5800</item>
+        <item>5600</item>
+        <item>5800</item>
+        <item>6600</item>
+        <item>4100</item>
+        <item>4900</item>
+        <item>4700</item>
+        <item>4150</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>2000</item>
+    </string-array>
+    <string-array name="WB_array">
+        <item>impulsion unique</item>
+        <item>Impulsion double</item>
+    </string-array>
+    <string-array name="ZFactor1">
+        <item>0.74</item>
+        <item>0.74</item>
+        <item>0.76</item>
+        <item>0.84</item>
+        <item>0.95</item>
+        <item>0.9</item>
+        <item>0.89</item>
+        <item>0.95</item>
+        <item>0.93</item>
+        <item>0.93</item>
+        <item>0.89</item>
+        <item>0.9</item>
+        <item>0.86</item>
+        <item>0.84</item>
+        <item>0.85</item>
+        <item>0.89</item>
+        <item>0.85</item>
+        <item>0.85</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.83</item>
+        <item>0.83</item>
+        <item>0.88</item>
+        <item>0.8</item>
+    </string-array>
+    <string-array name="ZFactor2">
+        <item>0.75</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.65</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.65</item>
+        <item>0.69</item>
+        <item>0.85</item>
+        <item>0.7</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.72</item>
+        <item>0.78</item>
+        <item>0.5</item>
+        <item>0.43</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.48</item>
+        <item>0.4</item>
+    </string-array>
+    <string-array name="coming_home_lights_array">
+        <item>Select</item>
+        <item>Park light AV</item>
+        <item>Park light AR</item>
+        <item>Lumière ambiante</item>
+        <item>Feux de brouillard</item>
+        <item>Feux de route</item>
+        <item>Feux de croisement</item>
+        <item>Clignotant</item>
+        <item>"Lumière de plaque d'immatriculation"</item>
+        <item>Feux de recul</item>
+        <item>Phares antibrouillard arrière</item>
+    </string-array>
+    <string-array name="coming_home_time_array">
+        <item>0 s</item>
+        <item>30 s</item>
+        <item>60 s</item>
+        <item>90 s</item>
+        <item>120 s</item>
+        <item>150 s</item>
+    </string-array>
+    <array name="empty_array" />
+    <string-array name="light_array">
+        <item>Sélectionnez la lumière</item>
+        <item>Indicateur avant gauche</item>
+        <item>Indicateur avant droit</item>
+        <item>Indicateur arrière gauche</item>
+        <item>Indicateur arrière droit</item>
+        <item>Feu de stationnement avant gauche</item>
+        <item>Feu de stationnement avant droit</item>
+        <item>Feu de stationnement arrière gauche</item>
+        <item>La lumière du parc revient à droite</item>
+        <item>Feu de route gauche</item>
+        <item>Feu de route droit</item>
+        <item>Feu de croisement à gauche</item>
+        <item>Feu de croisement à droite</item>
+        <item>Feu antibrouillard à gauche</item>
+        <item>Feu antibrouillard droit</item>
+        <item>Feu antibrouillard arrière gauche</item>
+        <item>Feu antibrouillard arrière droit</item>
+        <item>Feu de stop gauche</item>
+        <item>Feu de stop droit</item>
+        <item>Troisième feu stop</item>
+        <item>Feu de recul à gauche</item>
+        <item>Feu de recul à droite</item>
+        <item>"Lumière de plaque d'immatriculation"</item>
+        <item>Lumière ambiante</item>
+    </string-array>
+    <string-array name="listentries_Close">
+        <item>Desactivé</item>
+        <item>15 KM/h</item>
+        <item>20 KM/h</item>
+        <item>25 KM/h</item>
+        <item>30 KM/h</item>
+    </string-array>
+    <string-array name="listentries_Close_mph">
+        <item>Disabled</item>
+        <item>10 mph</item>
+        <item>15 mph</item>
+        <item>20 mph</item>
+        <item>25 mph</item>
+    </string-array>
+    <string-array name="listentries_DRL">
+        <item>Park light AV</item>
+        <item>Feux de brouillard</item>
+        <item>Park light AR</item>
+        <item>Lumière ambiante</item>
+    </string-array>
+    <string-array name="listentries_EngineType">
+        <item>M43B16</item>
+        <item>M43B18</item>
+        <item>N42B18</item>
+        <item>N42B20</item>
+        <item>M52B20</item>
+        <item>M52B25</item>
+        <item>M25B28</item>
+        <item>M54B22</item>
+        <item>M54B25</item>
+        <item>M54B30</item>
+        <item>S54B32</item>
+        <item>M62B35</item>
+        <item>M62B35TU</item>
+        <item>M62B44</item>
+        <item>M62B44TU</item>
+        <item>M62B46</item>
+        <item>S62B50</item>
+        <item>M47D20</item>
+        <item>M51D25</item>
+        <item>M51D25TU</item>
+        <item>M57D30 VFL</item>
+        <item>M57D30 FL</item>
+        <item>M57D30 E39</item>
+        <item>M57D30 E46</item>
+        <item>M67D39</item>
+    </string-array>
+    <string-array name="listentries_GPS">
+        <item>Adresse</item>
+        <item>Altitude</item>
+        <item>Vitesse</item>
+        <item>Boussole</item>
+    </string-array>
+    <string-array name="listentries_PDC">
+        <item>BMW E38 Saloon</item>
+        <item>BMW E39 Saloon</item>
+        <item>BMW E39 Touring</item>
+        <item>BMW E46 Compact</item>
+        <item>BMW E46 Cabriolet</item>
+        <item>BMW E46 Coupé</item>
+        <item>BMW E46 Saloon</item>
+        <item>BMW E46 Touring</item>
+        <item>BMW E53 X5</item>
+        <item>BMW E83 X3</item>
+        <item>BMW E85 Z4 Roadster</item>
+        <item>BMW E86 Z4 Coupé</item>
+        <item>Range Rover L322</item>
+    </string-array>
+    <string-array name="listentries_bc">
+        <item>BC High</item>
+        <item>BC High wide</item>
+        <item>BC Low</item>
+        <item>Old BC high design</item>
+        <item>Old BC low design</item>
+        <item>Splitscreen</item>
+    </string-array>
+    <string-array name="listentries_comfort">
+        <item>Desactivé</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="listentries_cornerl">
+        <item>Desactivé</item>
+        <item>"jusqu'à 40 km / h"</item>
+        <item>"jusqu'à 60 km / h"</item>
+        <item>"jusqu'à 80 km / h"</item>
+        <item>Toujours sur</item>
+    </string-array>
+    <string-array name="listentries_cornerl_mph">
+        <item>Disabled</item>
+        <item>up to 30 mph</item>
+        <item>up to 50 mph</item>
+        <item>up to 80 mph</item>
+        <item>Always on</item>
+    </string-array>
+    <string-array name="listentries_drlstart">
+        <item>Stage 1</item>
+        <item>Stage 2</item>
+    </string-array>
+    <string-array name="listentries_flowcontrol">
+        <item>@string/CTS_off</item>
+        <item>CTS</item>
+    </string-array>
+    <string-array name="listentries_fontsize">
+        <item>Très petit</item>
+        <item>Petit</item>
+        <item>Moyen</item>
+        <item>Grand</item>
+        <item>Tres Grand</item>
+    </string-array>
+    <string-array name="listentries_fuelOpTemp">
+        <item>Essence</item>
+        <item>Gazole</item>
+        <item>Gpl</item>
+    </string-array>
+    <string-array name="listentries_gong">
+        <item>Juste du texte</item>
+        <item>Gong et texte</item>
+        <item>Flèche et texte</item>
+        <item>flèches clignotantes et texte</item>
+        <item>Gong, flèches et texte</item>
+    </string-array>
+    <string-array name="listentries_ikescreen">
+        <item>Desactivé</item>
+        <item>Vitesse</item>
+        <item>Antigel</item>
+        <item>Temp Huile</item>
+        <item>Voltage</item>
+    </string-array>
+    <string-array name="listentries_memo_cominghome">
+        <item>Memo 2</item>
+        <item>Memo 3</item>
+        <item>Memo 4</item>
+        <item>Memo 5</item>
+        <item>Memo 6</item>
+    </string-array>
+    <string-array name="listentries_oil">
+        <item>Disparaître</item>
+        <item>LCM 2/3</item>
+        <item>LCM 4</item>
+        <item>eKombi</item>
+        <item>Deep OBD</item>
+    </string-array>
+    <string-array name="listentries_oilAmountOpTemp">
+        <item>Moins de 5 L</item>
+        <item>Plus de 5 L</item>
+        <item>Plus de 7 L</item>
+    </string-array>
+    <string-array name="listentries_oilVisOpTemp">
+        <item>0W30</item>
+        <item>5W30</item>
+        <item>0W40</item>
+        <item>5W40</item>
+        <item>10WX</item>
+    </string-array>
+    <string-array name="listentries_prog">
+        <item>Heure</item>
+        <item>Date</item>
+        <item>Conso 1</item>
+        <item>Conso 2</item>
+        <item>Autonomie</item>
+        <item>Distance</item>
+        <item>Arrivé</item>
+        <item>Limite</item>
+        <item>Vitesse moyenne</item>
+        <item>Chronomètre</item>
+        <item>Timer 1</item>
+        <item>Timer 2</item>
+    </string-array>
+    <string-array name="listentries_texttime">
+        <item>0 s</item>
+        <item>3 s</item>
+        <item>5 s</item>
+        <item>7 s</item>
+        <item>9 s</item>
+    </string-array>
+    <string-array name="listentries_theme">
+        <item>Foncé</item>
+        <item>Lumière</item>
+        <item>Blanc</item>
+        <item>Rouge</item>
+        <item>Bleu</item>
+        <item>Vert</item>
+        <item>Jaune</item>
+    </string-array>
+    <string-array name="listentries_unit_consumption">
+        <item>l/100</item>
+        <item>MPG</item>
+        <item>km/l</item>
+    </string-array>
+    <string-array name="listentries_unit_distance">
+        <item>mile</item>
+        <item>km</item>
+    </string-array>
+    <string-array name="listentries_unit_speed">
+        <item>km/h</item>
+        <item>mph</item>
+    </string-array>
+    <string-array name="listentries_unit_temperatur">
+        <item>°C</item>
+        <item>°F</item>
+    </string-array>
+    <string-array name="listentries_unit_time">
+        <item>24h</item>
+        <item>12h</item>
+    </string-array>
+    <string-array name="us_sidemark_array">
+        <item>Desactivé</item>
+        <item>Activé</item>
+    </string-array>
+</resources>

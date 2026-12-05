@@ -1,0 +1,130 @@
+package androidx.constraintlayout.widget;
+
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.os.Build;
+import android.util.AttributeSet;
+import android.view.ViewGroup;
+
+/* JADX INFO: compiled from: Constraints.java */
+/* JADX INFO: loaded from: classes.dex */
+public class e extends ViewGroup {
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    d f1021b;
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // android.view.ViewGroup
+    /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
+    public a generateDefaultLayoutParams() {
+        return new a(-2, -2);
+    }
+
+    @Override // android.view.ViewGroup
+    /* JADX INFO: renamed from: b, reason: merged with bridge method [inline-methods] */
+    public a generateLayoutParams(AttributeSet attributeSet) {
+        return new a(getContext(), attributeSet);
+    }
+
+    public d getConstraintSet() {
+        if (this.f1021b == null) {
+            this.f1021b = new d();
+        }
+        this.f1021b.h(this);
+        return this.f1021b;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    protected void onLayout(boolean z, int i2, int i3, int i4, int i5) {
+    }
+
+    @Override // android.view.ViewGroup
+    protected ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
+        return new ConstraintLayout.b(layoutParams);
+    }
+
+    /* JADX INFO: compiled from: Constraints.java */
+    public static class a extends ConstraintLayout.b {
+        public float A0;
+        public float B0;
+        public float C0;
+        public float D0;
+        public float E0;
+        public float F0;
+        public float G0;
+        public float H0;
+        public float I0;
+        public float w0;
+        public boolean x0;
+        public float y0;
+        public float z0;
+
+        public a(int i2, int i3) {
+            super(i2, i3);
+            this.w0 = 1.0f;
+            this.x0 = false;
+            this.y0 = 0.0f;
+            this.z0 = 0.0f;
+            this.A0 = 0.0f;
+            this.B0 = 0.0f;
+            this.C0 = 1.0f;
+            this.D0 = 1.0f;
+            this.E0 = 0.0f;
+            this.F0 = 0.0f;
+            this.G0 = 0.0f;
+            this.H0 = 0.0f;
+            this.I0 = 0.0f;
+        }
+
+        public a(Context context, AttributeSet attributeSet) {
+            super(context, attributeSet);
+            this.w0 = 1.0f;
+            this.x0 = false;
+            this.y0 = 0.0f;
+            this.z0 = 0.0f;
+            this.A0 = 0.0f;
+            this.B0 = 0.0f;
+            this.C0 = 1.0f;
+            this.D0 = 1.0f;
+            this.E0 = 0.0f;
+            this.F0 = 0.0f;
+            this.G0 = 0.0f;
+            this.H0 = 0.0f;
+            this.I0 = 0.0f;
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, i.j4);
+            int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
+            for (int i2 = 0; i2 < indexCount; i2++) {
+                int index = typedArrayObtainStyledAttributes.getIndex(i2);
+                if (index == i.k4) {
+                    this.w0 = typedArrayObtainStyledAttributes.getFloat(index, this.w0);
+                } else if (index == i.v4) {
+                    if (Build.VERSION.SDK_INT >= 21) {
+                        this.y0 = typedArrayObtainStyledAttributes.getFloat(index, this.y0);
+                        this.x0 = true;
+                    }
+                } else if (index == i.s4) {
+                    this.A0 = typedArrayObtainStyledAttributes.getFloat(index, this.A0);
+                } else if (index == i.t4) {
+                    this.B0 = typedArrayObtainStyledAttributes.getFloat(index, this.B0);
+                } else if (index == i.r4) {
+                    this.z0 = typedArrayObtainStyledAttributes.getFloat(index, this.z0);
+                } else if (index == i.p4) {
+                    this.C0 = typedArrayObtainStyledAttributes.getFloat(index, this.C0);
+                } else if (index == i.q4) {
+                    this.D0 = typedArrayObtainStyledAttributes.getFloat(index, this.D0);
+                } else if (index == i.l4) {
+                    this.E0 = typedArrayObtainStyledAttributes.getFloat(index, this.E0);
+                } else if (index == i.m4) {
+                    this.F0 = typedArrayObtainStyledAttributes.getFloat(index, this.F0);
+                } else if (index == i.n4) {
+                    this.G0 = typedArrayObtainStyledAttributes.getFloat(index, this.G0);
+                } else if (index == i.o4) {
+                    this.H0 = typedArrayObtainStyledAttributes.getFloat(index, this.H0);
+                } else if (index == i.u4 && Build.VERSION.SDK_INT >= 21) {
+                    this.I0 = typedArrayObtainStyledAttributes.getFloat(index, this.I0);
+                }
+            }
+            typedArrayObtainStyledAttributes.recycle();
+        }
+    }
+}

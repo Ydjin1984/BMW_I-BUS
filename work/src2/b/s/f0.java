@@ -1,0 +1,25 @@
+package b.s;
+
+import android.annotation.SuppressLint;
+import android.view.View;
+
+/* JADX INFO: compiled from: ViewUtilsApi22.java */
+/* JADX INFO: loaded from: classes.dex */
+class f0 extends e0 {
+    private static boolean f3508h = true;
+
+    f0() {
+    }
+
+    @Override // b.s.i0
+    @SuppressLint({"NewApi"})
+    public void e(View view, int i2, int i3, int i4, int i5) {
+        if (f3508h) {
+            try {
+                view.setLeftTopRightBottom(i2, i3, i4, i5);
+            } catch (NoSuchMethodError unused) {
+                f3508h = false;
+            }
+        }
+    }
+}

@@ -1,0 +1,46 @@
+f5739a	1	I-BUS-Kollision	6
+f5739a	2	kein polling des DSP	6
+f5739a	4	kein I-BUS Echo am DSP	6
+f5739a	5	unbekannten Diagnosebefehl erhalten	6
+f5739a	255	unbekannter Fehlerort	6
+f5740b	1	Fehler DSP_1	7
+f5740b	2	Fehler DSP_2	7
+f5740b	3	Fehler externes RAM	7
+f5740b	4	Checksummenfehler Controller-Flash	7
+f5740b	5	Checksummenfehler im internen EEPROM	7
+f5740b	6	Checksummenfehler im externen EEPROM (Lear)	7
+f5740b	7	Checksummenfehler im externen EEPROM (BMW)	7
+f5740b	8	Initialisierungsfehler AK-Receiver	7
+f5740b	9	Uebertemperatur InRoom1 - Subwooferabschaltung	7
+f5740b	16	Uebertemperatur InRoom2 - Endstufenabschaltung	7
+f5740b	17	Uebertemperatur Schaltnetzteil - Subwooferabschaltung	7
+f5740b	18	Unterspannung Klemme 30 bei Selbsttest erkannt	7
+f5740b	19	Unterspannung Radio ein bei Selbsttest erkannt	7
+f5740b	255	unbekannter Fehlerort	7
+f5741c	1	Fehler DSP_1	8
+f5741c	2	Fehler DSP_2	8
+f5741c	3	Fehler externes RAM	8
+f5741c	4	Checksummenfehler Controller-Flash	8
+f5741c	5	Checksummenfehler im internen EEPROM	8
+f5741c	6	Checksummenfehler im externen EEPROM (Lear)	8
+f5741c	7	Checksummenfehler im externen EEPROM (BMW)	8
+f5741c	8	Initialisierungsfehler AK-Receiver	8
+f5741c	9	Uebertemperatur 1 - Subwooferabschaltung	8
+f5741c	16	Uebertemperatur 2 - Notabschaltung	8
+f5741c	18	Unterspannung Klemme 30 bei Selbsttest erkannt	8
+f5741c	19	Unterspannung Radio ein bei Selbsttest erkannt	8
+f5741c	255	unbekannter Fehlerort	8
+f5742d	1	Fehler DSP Funktion links	9
+f5742d	2	Fehler DSP Funktion rechts	9
+f5742d	3	Fehler externes RAM links	9
+f5742d	4	Fehler externes RAM rechts	9
+f5742d	5	DSP konnte nicht initialisiert werden	9
+f5742d	6	Unterspannung Klemme 30 bei Selbsttest erkannt	9
+f5742d	7	Unterspannung Radio ein bei Selbsttest erkannt	9
+f5742d	8	Uebertemperatur SW-Kanal abgeschaltet	9
+f5742d	9	Checksummenfehler im internen EEPROM (UTL)	9
+f5742d	16	Checksummenfehler im externen EEPROM (UTL)	9
+f5742d	17	Checksummenfehler im externen EEPROM (BMW)	9
+f5742d	255	unbekannter Fehlerort	9
+f5743e	0	Fehler momentan nicht vorhanden	10
+f5743e	32	Fehler momentan vorhanden	10

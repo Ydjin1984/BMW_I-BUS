@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/colorPrimaryDark" android:paddingLeft="@dimen/activity_horizontal_margin" android:paddingTop="@dimen/activity_vertical_margin" android:paddingRight="@dimen/activity_horizontal_margin" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TableLayout android:background="@color/colorPrimary" android:layout_width="match_parent" android:layout_height="match_parent" android:stretchColumns="*" android:shrinkColumns="*">
+        <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2.0">
+            <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:layout_gravity="start|center" android:id="@id/range" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Range" />
+            <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/range_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="500" />
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/range_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Range_unit" android:layout_toEndOf="@id/range_value" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Speed" />
+            <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/speed_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="65" />
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/speed_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Speed_unit" android:layout_toEndOf="@id/speed_value" />
+            </RelativeLayout>
+        </TableRow>
+        <TableRow>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="0" android:layout_row="1" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/temperature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Outdoor_Temperature" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/temp_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/temp_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Outdoor_Temperature_unit" android:layout_toEndOf="@id/temp_value" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="1" android:layout_row="1" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/RPM" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/RPM" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <ProgressBar android:id="@id/progressBarrpm" android:layout_width="120.0dp" android:layout_height="@dimen/font_bc_22" android:progress="30" android:layout_centerVertical="true" android:scaleY="5.0" style="?android:progressBarStyleHorizontal" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/rpm_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2100" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/rpm_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/RPM_unit" android:layout_toEndOf="@id/rpm_value" />
+                </RelativeLayout>
+            </LinearLayout>
+        </TableRow>
+        <TableRow>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="0" android:layout_row="2" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/consumption1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Consumption1" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/cons1_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10.6" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/cons1_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Consumption1_unit" android:layout_toEndOf="@id/cons1_value" />
+                    <Button android:textSize="@dimen/font_button_12" android:textColor="@color/colorPrimaryDark" android:id="@id/button1" android:background="@drawable/button_dark" android:layout_width="60.0dp" android:layout_height="25.0dp" android:text="@string/reset" android:layout_toEndOf="@id/cons1_unit" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="1" android:layout_row="2" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/fuellevel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fuellevel" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <ProgressBar android:id="@id/progressBar3" android:layout_width="120.0dp" android:layout_height="@dimen/font_bc_22" android:progress="70" android:scaleY="5.0" style="?android:progressBarStyleHorizontal" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/fuellevel_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="45" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/fuellevel_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fuellevel_unit" android:layout_toEndOf="@id/fuellevel_value" />
+                </RelativeLayout>
+            </LinearLayout>
+        </TableRow>
+        <TableRow>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="0" android:layout_row="3" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:layout_gravity="start" android:id="@id/consumption2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Consumption2" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/cons2_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="8.9" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/cons2_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Consumption1_unit" android:layout_toEndOf="@id/cons2_value" />
+                    <Button android:textSize="@dimen/font_button_12" android:textColor="@color/colorPrimaryDark" android:id="@id/button2" android:background="@drawable/button_dark" android:layout_width="60.0dp" android:layout_height="25.0dp" android:text="@string/reset" android:layout_toEndOf="@id/cons2_unit" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="1" android:layout_row="3" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/voltage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Voltage" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/voltage_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="14.1" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/voltage_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Voltage_unit" android:layout_toEndOf="@id/voltage_value" />
+                </RelativeLayout>
+            </LinearLayout>
+        </TableRow>
+        <TableRow>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="0" android:layout_row="4" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/AVG_Speed" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/avg_speed_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="46" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/avg_speed_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/AVG_Speed_unit" android:layout_toEndOf="@id/avg_speed_value" />
+                    <Button android:textSize="@dimen/font_button_12" android:textColor="@color/colorPrimaryDark" android:id="@id/button3" android:background="@drawable/button_dark" android:layout_width="60.0dp" android:layout_height="25.0dp" android:text="@string/reset" android:layout_toEndOf="@id/avg_speed_unit" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="1" android:layout_row="4" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/oil_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Oil_Temp" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <ProgressBar android:id="@id/progressBar2" android:layout_width="120.0dp" android:layout_height="@dimen/font_bc_22" android:progress="85" android:scaleY="5.0" style="?android:progressBarStyleHorizontal" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/oil_temp_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/oil_temp_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Oil_Temp_unit" android:layout_toEndOf="@id/oil_temp_value" />
+                </RelativeLayout>
+            </LinearLayout>
+        </TableRow>
+        <TableRow>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="0" android:layout_row="5" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/KM" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Mileage" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_gravity="fill_horizontal" android:background="@drawable/cell_bckgr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/KM_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Mileage_value" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/KM_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Mileage_unit" android:layout_toLeftOf="@id/KM_value" android:layout_toEndOf="@id/KM_value" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_column="1" android:layout_row="5" android:layout_columnWeight="1.0">
+                <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/cool_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Cooling_Temperature" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <ProgressBar android:id="@id/progressBar" android:layout_width="120.0dp" android:layout_height="@dimen/font_bc_22" android:progress="80" android:scaleY="5.0" style="?android:progressBarStyleHorizontal" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/cool_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="90" />
+                    <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/white" android:id="@id/cool_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Cooling_Temperature_unit" android:layout_toEndOf="@id/cool_value" />
+                </RelativeLayout>
+            </LinearLayout>
+        </TableRow>
+    </TableLayout>
+    <ImageView android:id="@id/Open_Doors" android:layout_width="200.0dp" android:layout_height="90.0dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" app:srcCompat="@drawable/e39_limo" />
+    <TextView android:textColor="@color/white" android:id="@id/location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/location" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    <Button android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/dspbutton" android:background="@drawable/button_border" android:layout_width="80.0dp" android:layout_height="30.0dp" android:text="@string/nav_dsp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

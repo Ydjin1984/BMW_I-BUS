@@ -1,0 +1,171 @@
+f5760a	10	RAM-Fehler des Mikro-Prozessors	6
+f5760a	11	ROM-Fehler des Mikro-Prozessors	6
+f5760a	12	EEPROM-Fehler des Mikro-Prozessors	6
+f5760a	13	redundante Eingaenge melden Widerspruch	6
+f5760a	14	PowerMOS-Statusleitung 1 staendig aktiv	6
+f5760a	15	PowerMOS-Statusleitung 2 staendig aktiv	6
+f5760a	16	PowerMOS-Statusleitung 3 staendig aktiv	6
+f5760a	17	Reserve Block 1	6
+f5760a	20	Bremslichtschalter, Leitung offen	6
+f5760a	21	Bremslichtschalter, Kurzschluss gegen Masse	6
+f5760a	22	LWR-Potentiometer offen	6
+f5760a	23	Dimmer-Potentiometer offen	6
+f5760a	24	Verbindung zum AHM ist gestoert	6
+f5760a	25	BLK-Schalter / Leitung, Kurzschluss gegen Masse	6
+f5760a	26	FL-/LH-Schalter, Kurzschluss gegen Masse	6
+f5760a	27	Reserve Block 2	6
+f5760a	28	Reserve Block 2	6
+f5760a	29	Reserve Block 2	6
+f5760a	30	Fehler am Treiberbaustein LWR	6
+f5760a	31	Ansteuerung Q21/Q22 LWR	6
+f5760a	32	Ansteuerung Q11/Q12 LWR	6
+f5760a	33	Reserve Block 3	6
+f5760a	40	thermischer Oelsensor defekt	6
+f5760a	41	Reserve Block 4	6
+f5760a	42	Reserve Block 4	6
+f5760a	50	eine Klemme 30 fehlt	6
+f5760a	51	Klemme R fehlt	6
+f5760a	52	Klemme 15 fehlt	6
+f5760a	53	Reserve Block 5	6
+f5760a	54	Reserve Block 5	6
+f5760a	60	Fehler Kommunikation mit Regen/Licht - Sensor	6
+f5760a	61	Energiesparmode aktiv	6
+f5760a	62	Fehler ALC Steuergerät	6
+f5760a	63	Reserve Block 6	6
+f5760a	64	Reserve Block 6	6
+f5760a	70	sporadischer Fehler beim Ansteuern des LWR-Treibers	6
+f5760a	71	Reserve Block 7	6
+f5760a	72	Reserve Block 7	6
+f5760a	73	Reserve Block 7	6
+f5760a	80	EEPROM CCM	6
+f5760a	81	Panzertuer offen	6
+f5760a	82	Bremsfluessigkeit pruefen	6
+f5760a	83	Oeldruck Motor	6
+f5760a	84	Kuehlwassertemperatur	6
+f5760a	85	Katalysator zu heiss	6
+f5760a	86	Einspritzanlage	6
+f5760a	87	Niveauregulierung	6
+f5760a	88	Motornotprogramm	6
+f5760a	89	Getriebenotprogramm	6
+f5760a	90	Bremsbelaege	6
+f5760a	91	Waschwasserstand	6
+f5760a	92	Luftanlage pruefen	6
+f5760a	93	Feuerloeschanlage pruefen	6
+f5760a	94	Funkschluessel-Batterie	6
+f5760a	95	Kuehlwasser pruefen	6
+f5760a	96	Oelstand Motor, TOG	6
+f5760a	97	Reifen defekt	6
+f5760a	98	SBE-MRS-Fehler	6
+f5760a	99	Getriebe ueberhitzt	6
+f5760a	100	Reserve Block 9	6
+f5760a	101	Reserve Block 9	6
+f5760a	102	Reserve Block 9	6
+f5760a	103	Reserve Block 9	6
+f5760a	104	Reserve Block 9	6
+f5760a	105	Reserve Block 9	6
+f5760a	106	Reserve Block 9	6
+f5760a	107	Reserve Block 9	6
+f5760a	108	Reserve Block 9	6
+f5760a	109	Reserve Block 9	6
+f5760a	110	Reserve Block A	6
+f5760a	120	Abblendlicht links defekt	6
+f5760a	121	Abblendlicht rechts defekt	6
+f5760a	122	Standlicht vorne links defekt	6
+f5760a	123	Standlicht vorne rechts defekt	6
+f5760a	124	Blinker vorne links defekt	6
+f5760a	125	Blinker vorne rechts defekt	6
+f5760a	126	Nebelscheinwerfer rechts defekt	6
+f5760a	127	Nebelscheinwerfer links defekt	6
+f5760a	128	Fernlicht links defekt	6
+f5760a	129	Fernlicht rechts defekt	6
+f5760a	140	Ruecklicht links defekt	6
+f5760a	141	Ruecklicht rechts defekt	6
+f5760a	142	Ruecklicht innen links defekt	6
+f5760a	143	Ruecklicht innen rechts defekt	6
+f5760a	144	Blinker hinten links defekt	6
+f5760a	145	Blinker hinten rechts defekt	6
+f5760a	146	Bremslicht links defekt	6
+f5760a	147	Bremslicht rechts defekt	6
+f5760a	148	Nebelschlusslicht links defekt	6
+f5760a	149	Nebelschlusslicht rechts defekt	6
+f5760a	150	Rueckfahrscheinwerfer links defekt	6
+f5760a	151	Rueckfahrscheinwerfer rechts defekt	6
+f5760a	152	Bremslicht mitte defekt	6
+f5760a	153	Kennzeichenlicht defekt	6
+f5760a	255	unbekannter Fehlerort	6
+f5761b	10	RAM-Fehler des Mikro-Prozessors	7
+f5761b	11	ROM-Fehler des Mikro-Prozessors	7
+f5761b	12	EEPROM-Fehler des Mikro-Prozessors	7
+f5761b	13	Diagnose-Leitung U12/2 defekt	7
+f5761b	14	Diagnose-Leitung U12/1 defekt	7
+f5761b	15	Diagnose-Leitung U11/2 defekt	7
+f5761b	16	Kl. 30 A fehlerhaft	7
+f5761b	17	Kl. 30 B fehlerhaft	7
+f5761b	18	Diagnose-Leitung U11/1 defekt	7
+f5761b	19	Diagnose-Leitung U10 defekt	7
+f5761b	20	Leitung Bremslichtschalter, Unterbrechung	7
+f5761b	21	Leitung Bremslichtschalter, Kurzschluss gegen Masse	7
+f5761b	22	Leitung / Schalter Blinker, Kurzschluss gegen Masse	7
+f5761b	23	Leitung / Schalter Fernlicht/Lichthupe, Kurzschluss gegen Masse	7
+f5761b	24	Verbindung zum AHM ist gestoert	7
+f5761b	25	Abblendlichtschalter- Eingaenge widerspruechlich	7
+f5761b	26	Reserve Block 2	7
+f5761b	27	Reserve Block 2	7
+f5761b	30	Steuergeraetefehler im LWR-Teil	7
+f5761b	31	Spulen Schrittmotoren defekt	7
+f5761b	32	Reserve Block 3	7
+f5761b	33	LWR, vorderer Beladungssensor Unterbrechung	7
+f5761b	34	LWR, vorderer Beladungssensor Kurzschluss nach Masse	7
+f5761b	35	LWR, hinterer Beladungssensor Unterbrechung	7
+f5761b	36	LWR, hinterer Beladungssensor Kurzschluss nach Masse	7
+f5761b	37	Reserve Block 3	7
+f5761b	40	Klemme R fehlt	7
+f5761b	41	Klemme 15 fehlt	7
+f5761b	42	LWR-Poti defekt	7
+f5761b	43	Dimmer-Poti defekt	7
+f5761b	44	Reserve Block 4	7
+f5761b	45	Reserve Block 4	7
+f5761b	46	Reserve Block 4	7
+f5761b	47	Reserve Block 4	7
+f5761b	50	Bremslicht Mitte defekt	7
+f5761b	51	Positionslicht rechts vorn defekt	7
+f5761b	52	Bremslicht (E46/5 > 09/01: Schlusslicht) links defekt	7
+f5761b	53	Bremslicht (E46/5 > 09/01: Schlusslicht) rechts defekt	7
+f5761b	54	Blinker links vorn defekt	7
+f5761b	55	Blinker rechts vorn defekt	7
+f5761b	56	Positionslicht links vorn defekt	7
+f5761b	57	Fernlicht  (E85 > 01/06: Positionslicht vorn) links defekt	7
+f5761b	58	Fernlicht  (E85 > 01/06: Positionslicht vorn) rechts defekt	7
+f5761b	59	Schlusslicht (E46/5 > 09/01: Bremslicht) links defekt	7
+f5761b	60	Kennzeichenlicht defekt	7
+f5761b	61	Schlusslicht (E46/5 > 09/01: Bremslicht) rechts defekt	7
+f5761b	62	Nebelschlusslicht (E46/4 > 09/01: Schlusslicht 2 links,  E85US > 01/06: zweistufiges Bremslicht links) defekt	7
+f5761b	63	Blinker links hinten defekt	7
+f5761b	64	Blinker rechts hinten defekt	7
+f5761b	65	Abblendlicht rechts defekt	7
+f5761b	66	Abblendlicht links defekt	7
+f5761b	67	Zusatzblinker links defekt	7
+f5761b	68	Zusatzblinker rechts defekt	7
+f5761b	69	Schlusslicht 2 (E85: Blinker vorn) rechts defekt	7
+f5761b	70	Schlusslicht 3 (E85: Blinker vorn) links defekt	7
+f5761b	71	Schlusslicht 3 (E85 > 01/06: zweistufiges Bremslicht) rechts defekt	7
+f5761b	72	ein Scheinwerfer nicht aktiviert wegen Blendgefahr durch Kurvenlicht	7
+f5761b	73	Reserve Block 7	7
+f5761b	74	Anhaenger, Blinker links defekt	7
+f5761b	75	Anhaenger, Blinker rechts defekt	7
+f5761b	76	Reserve Block 7	7
+f5761b	77	Reserve Block 7	7
+f5761b	80	sporadischer Fehler bei Ansteuerung LWR-Treiber	7
+f5761b	81	FWT-Mode	7
+f5761b	255	unbekannter Fehlerort	7
+f5762c	0	Bremslichtschalter defekt	8
+f5762c	1	Leitung Dimmerpoti, Unterbrechung	8
+f5762c	2	Klemme 15	8
+f5762c	3	Klemme 30, A oder B fehlt	8
+f5762c	4	Kommunikation Anhaengermodul unterbrochen	8
+f5762c	5	LM-interner Datenbus defekt	8
+f5762c	6	LM-interne Schalterabfrageschaltung defekt	8
+f5762c	7	LM-interne Versorgungsspannung fehlerhaft	8
+f5762c	255	unbekannte Fehlerart	8
+f5763d	0	Fehler momentan nicht vorhanden	9
+f5763d	32	Fehler momentan vorhanden	9

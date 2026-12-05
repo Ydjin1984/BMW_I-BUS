@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/cd_ayout" android:paddingTop="30.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" android:paddingStart="@dimen/font_bc_22" android:paddingEnd="@dimen/font_bc_22">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageButton android:textSize="@dimen/font_button_12" android:id="@id/cd_rewind" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:src="@android:drawable/ic_media_rew" android:text="@string/set" android:layout_weight="0.2" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/cd_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CD" android:layout_weight="0.2" android:textAlignment="center" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <ImageButton android:textSize="@dimen/font_button_12" android:id="@id/cd_fastforward" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:src="@android:drawable/ic_media_ff" android:text="@string/set" android:layout_weight="0.2" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageButton android:textSize="@dimen/font_button_12" android:id="@id/cd_previous" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:src="@android:drawable/ic_media_previous" android:text="@string/set" android:layout_weight="0.2" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <ImageButton android:textSize="@dimen/font_button_12" android:id="@id/cd_play" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:src="@android:drawable/ic_media_play" android:text="@string/set" android:layout_weight="0.2" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <ImageButton android:textSize="@dimen/font_button_12" android:id="@id/cd_next" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:src="@android:drawable/ic_media_next" android:text="@string/set" android:layout_weight="0.2" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <Button android:textSize="@dimen/font_bc_values_20" android:id="@id/cd_1" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="1" android:layout_weight="0.1" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <Button android:textSize="@dimen/font_bc_values_20" android:id="@id/cd_2" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="2" android:layout_weight="0.1" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <Button android:textSize="@dimen/font_bc_values_20" android:id="@id/cd_3" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="3" android:layout_weight="0.1" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <Button android:textSize="@dimen/font_bc_values_20" android:id="@id/cd_4" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="4" android:layout_weight="0.1" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <Button android:textSize="@dimen/font_bc_values_20" android:id="@id/cd_5" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="5" android:layout_weight="0.1" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <Button android:textSize="@dimen/font_bc_values_20" android:id="@id/cd_6" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="6" android:layout_weight="0.1" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <Button android:textSize="@dimen/font_button_12" android:id="@id/cd_stop" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="STOP" android:layout_weight="0.2" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+            <Button android:textSize="@dimen/font_button_12" android:id="@id/cd_random" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="Random" android:layout_weight="0.2" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp" android:layout_above="@id/delete_cc" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp">
+        <RelativeLayout android:background="@color/darkergrey" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_control" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/CheckControlMessages" android:textAlignment="center" />
+            <ImageView android:id="@id/alert_check_control" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_alert" android:layout_below="@id/check_control" android:layout_marginStart="@dimen/font_button_12" />
+            <TextView android:textStyle="bold" android:gravity="center" android:id="@id/check_ok" android:background="@android:color/holo_green_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:layout_below="@id/check_control" android:textAlignment="center" android:layout_marginStart="@dimen/font_button_12" />
+            <TextView android:gravity="center" android:id="@id/check_ok_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/NoFaults" android:layout_below="@id/check_control" android:textAlignment="center" android:layout_marginStart="@dimen/font_button_12" android:layout_toEndOf="@id/check_ok" />
+            <TextView android:textStyle="bold" android:id="@id/check_control_messages" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/check_control" android:layout_marginStart="@dimen/font_button_12" android:layout_toEndOf="@id/alert_check_control" />
+        </RelativeLayout>
+    </ScrollView>
+    <Button android:id="@id/delete_cc" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dp" android:text="@string/DeleteButton" android:layout_alignParentBottom="true" android:layout_marginEnd="30.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

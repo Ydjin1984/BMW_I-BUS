@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="150.0sp" android:paddingEnd="150.0sp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="500.0dp" android:layout_height="match_parent" android:layout_centerHorizontal="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <SeekBar android:id="@id/seekBar_Room" android:layout_width="200.0sp" android:layout_height="wrap_content" android:progressDrawable="@drawable/seekbar_background_volume" android:thumb="@drawable/custom_thumb" android:layout_weight="5.0" android:rotation="-90.0" />
+            <TextView android:id="@id/Hz80" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/room" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <SeekBar android:id="@id/seekBar_Echo" android:layout_width="200.0sp" android:layout_height="wrap_content" android:progressDrawable="@drawable/seekbar_background_volume" android:thumb="@drawable/custom_thumb" android:layout_weight="5.0" android:rotation="-90.0" />
+            <TextView android:id="@id/Hz200" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/echo" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

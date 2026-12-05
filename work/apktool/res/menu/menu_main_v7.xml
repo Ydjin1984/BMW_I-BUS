@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_v7_state" android:orderInCategory="1" android:title="@string/ModuleStates" app:showAsAction="never" />
+    <item android:id="@id/action_v7_settings" android:orderInCategory="2" android:title="@string/V7Settings" app:showAsAction="never" />
+    <item android:icon="@android:drawable/ic_menu_preferences" android:id="@id/action_settings" android:orderInCategory="3" android:title="@string/action_settings" app:showAsAction="ifRoom" />
+    <item android:id="@id/action_unlock" android:orderInCategory="4" android:title="@string/action_unlock" app:showAsAction="never" />
+    <item android:id="@id/action_info" android:orderInCategory="5" android:title="@string/action_info" app:showAsAction="never" />
+</menu>

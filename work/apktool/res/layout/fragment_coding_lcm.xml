@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="horizontal" android:id="@id/scollviewlcm" android:padding="10.0dp" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TableLayout android:orientation="vertical" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TableRow android:id="@id/row2" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/grey" android:id="@id/LCM_ident" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_weight="0.1" />
+        </TableRow>
+        <TableRow android:id="@id/row3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:textColor="@color/grey" android:id="@id/success" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_weight="0.1" />
+        </TableRow>
+        <TableRow android:id="@id/row4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/sidemarker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/US_Sidemarker" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinnerUS_Sidemark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/warnblink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Warninglights" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinnerWB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/cominghome" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Coming_home" android:layout_weight="1.0" />
+        </TableRow>
+        <TableRow android:id="@id/row7" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/cominghome_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Coming_home_time" android:layout_weight="0.1" android:layout_marginStart="@dimen/font_bc_values_20" />
+            <Spinner android:id="@id/spinnerComingHomeTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </TableRow>
+        <TableRow android:id="@id/row8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_values_20" android:id="@id/cominghome_lights" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Coming_home_lights" android:layout_weight="0.1" android:layout_marginStart="@dimen/font_bc_values_20" />
+            <Spinner android:id="@id/spinnerComingHomeLights" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </TableRow>
+        <TableRow android:id="@id/row9" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/drl_high_beam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/DRLhighbeam" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinnerDRLHighBeam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </TableRow>
+        <TableRow android:id="@id/row10" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <EditText android:textSize="@dimen/font_bc_22" android:id="@id/drl_highbeam_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:hint="Max 50 %" android:maxLength="2" android:layout_weight="0.1" android:inputType="number" android:imeOptions="actionDone" android:layout_marginStart="@dimen/font_bc_values_20" />
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/drl_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%" android:layout_weight="1.0" />
+        </TableRow>
+        <TableRow android:id="@id/row11" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/DRL_DAN" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/DRL_DAN" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_DRL_DAN" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/DRL_ECE" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/DRL_ECE" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_DRL_ECE" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row13" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/Park_light_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/park_lights_turn_signal" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_Park_light_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row14" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/LED_rear_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/LED_tail_light" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_LED_rear_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row15" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/us_brakelight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/US_Brake_light" android:layout_weight="0.1" />
+            <Spinner android:id="@id/spinner_us_bl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:spinnerMode="dropdown" />
+        </TableRow>
+        <TableRow android:id="@id/row16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/turnlight_voltage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Voltage_dimmed_turn_signal" android:layout_weight="0.1" />
+            <SeekBar android:id="@id/seekbar_turnsignal_voltage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </TableRow>
+        <TableRow android:id="@id/row17" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/font_button_12">
+            <TextView android:textSize="@dimen/font_bc_22" android:id="@id/brakelight_voltage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Voltage_brake_lights" android:layout_weight="0.1" />
+            <SeekBar android:id="@id/seekbar_brake_light_voltage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        </TableRow>
+    </TableLayout>
+</ScrollView>

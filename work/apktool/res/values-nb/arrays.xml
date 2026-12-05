@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="MaximumTorque">
+        <item>165</item>
+        <item>180</item>
+        <item>175</item>
+        <item>200</item>
+        <item>190</item>
+        <item>245</item>
+        <item>280</item>
+        <item>210</item>
+        <item>245</item>
+        <item>300</item>
+        <item>360</item>
+        <item>320</item>
+        <item>345</item>
+        <item>420</item>
+        <item>440</item>
+        <item>480</item>
+        <item>500</item>
+        <item>280</item>
+        <item>230</item>
+        <item>280</item>
+        <item>350</item>
+        <item>390</item>
+        <item>410</item>
+        <item>410</item>
+        <item>560</item>
+    </string-array>
+    <string-array name="PowerEngineSpeed">
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>6000</item>
+        <item>5900</item>
+        <item>5600</item>
+        <item>5600</item>
+        <item>6200</item>
+        <item>6100</item>
+        <item>6800</item>
+        <item>8000</item>
+        <item>5800</item>
+        <item>6000</item>
+        <item>5800</item>
+        <item>5600</item>
+        <item>5800</item>
+        <item>6600</item>
+        <item>4100</item>
+        <item>4900</item>
+        <item>4700</item>
+        <item>4150</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>4000</item>
+        <item>2000</item>
+    </string-array>
+    <string-array name="WB_array">
+        <item>enkelpuls</item>
+        <item>dobbelpuls</item>
+    </string-array>
+    <string-array name="ZFactor1">
+        <item>0.74</item>
+        <item>0.74</item>
+        <item>0.76</item>
+        <item>0.84</item>
+        <item>0.95</item>
+        <item>0.9</item>
+        <item>0.89</item>
+        <item>0.95</item>
+        <item>0.93</item>
+        <item>0.93</item>
+        <item>0.89</item>
+        <item>0.9</item>
+        <item>0.86</item>
+        <item>0.84</item>
+        <item>0.85</item>
+        <item>0.89</item>
+        <item>0.85</item>
+        <item>0.85</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.8</item>
+        <item>0.83</item>
+        <item>0.83</item>
+        <item>0.88</item>
+        <item>0.8</item>
+    </string-array>
+    <string-array name="ZFactor2">
+        <item>0.75</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.7</item>
+        <item>0.65</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.6</item>
+        <item>0.65</item>
+        <item>0.69</item>
+        <item>0.85</item>
+        <item>0.7</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.71</item>
+        <item>0.72</item>
+        <item>0.78</item>
+        <item>0.5</item>
+        <item>0.43</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.4</item>
+        <item>0.42</item>
+        <item>0.48</item>
+        <item>0.4</item>
+    </string-array>
+    <string-array name="coming_home_lights_array">
+        <item>Velg</item>
+        <item>Parkeringslys foran</item>
+        <item>Parkeringslys bak</item>
+        <item>Omgivelseslys</item>
+        <item>Tåkelys</item>
+        <item>Fjernlys</item>
+        <item>Nærlys</item>
+        <item>Bremselys</item>
+        <item>Skiltlys</item>
+        <item>Ryggelys</item>
+        <item>Bakre tåkelys</item>
+    </string-array>
+    <string-array name="coming_home_time_array">
+        <item>0 s</item>
+        <item>30 s</item>
+        <item>60 s</item>
+        <item>90 s</item>
+        <item>120 s</item>
+        <item>150 s</item>
+    </string-array>
+    <array name="empty_array" />
+    <string-array name="light_array">
+        <item>Velg lys</item>
+        <item>Blinklys foran venstre</item>
+        <item>Blinklys foran høyre</item>
+        <item>Blinklys bak venstre</item>
+        <item>Blinklys bak høyre</item>
+        <item>Parkeringslys foran venstre</item>
+        <item>Parkeringslys foran høyre</item>
+        <item>Parkeringslys bak venstre</item>
+        <item>Parkeringslys bak høyre</item>
+        <item>Fjernlys ventre</item>
+        <item>Fjernlys Høyre</item>
+        <item>Nærlys venstre</item>
+        <item>Nærlys høyre</item>
+        <item>Tåkelys venstre</item>
+        <item>Tåkelys høyre</item>
+        <item>Bakre tåkelys venstre</item>
+        <item>Bakre tåkelys høyre</item>
+        <item>Bremselys venstre</item>
+        <item>Bremselys høyre</item>
+        <item>Tredje bremselys</item>
+        <item>Ryggelys venstre</item>
+        <item>Ryggelys høyre</item>
+        <item>Skiltlys</item>
+        <item>Omgivelseslys</item>
+    </string-array>
+    <string-array name="listentries_Close">
+        <item>Av</item>
+        <item>15 km/t</item>
+        <item>20 km/t</item>
+        <item>25 km/t</item>
+        <item>30 km/t</item>
+    </string-array>
+    <string-array name="listentries_Close_mph">
+        <item>Av</item>
+        <item>10 mi/t</item>
+        <item>15 mi/t</item>
+        <item>20 mi/t</item>
+        <item>25 mi/t</item>
+    </string-array>
+    <string-array name="listentries_DRL">
+        <item>Parkeringslys foran</item>
+        <item>Tåkelys</item>
+        <item>Parkeringslys bak</item>
+        <item>Omgivelseslys</item>
+    </string-array>
+    <string-array name="listentries_EngineType">
+        <item>M43B16</item>
+        <item>M43B18</item>
+        <item>N42B18</item>
+        <item>N42B20</item>
+        <item>M52B20</item>
+        <item>M52B25</item>
+        <item>M25B28</item>
+        <item>M54B22</item>
+        <item>M54B25</item>
+        <item>M54B30</item>
+        <item>S54B32</item>
+        <item>M62B35</item>
+        <item>M62B35TU</item>
+        <item>M62B44</item>
+        <item>M62B44TU</item>
+        <item>M62B46</item>
+        <item>S62B50</item>
+        <item>M47D20</item>
+        <item>M51D25</item>
+        <item>M51D25TU</item>
+        <item>M57D30 VFL</item>
+        <item>M57D30 FL</item>
+        <item>M57D30 E39</item>
+        <item>M57D30 E46</item>
+        <item>M67D39</item>
+    </string-array>
+    <string-array name="listentries_GPS">
+        <item>Adresse</item>
+        <item>Høydemeter</item>
+        <item>Hastighet</item>
+        <item>Kompass</item>
+    </string-array>
+    <string-array name="listentries_PDC">
+        <item>BMW E38 Sedan</item>
+        <item>BMW E39 Sedan</item>
+        <item>BMW E39 Touring</item>
+        <item>BMW E46 Compact</item>
+        <item>BMW E46 Cabriolet</item>
+        <item>BMW E46 Coupé</item>
+        <item>BMW E46 Sedan</item>
+        <item>BMW E46 Touring</item>
+        <item>BMW E53 X5</item>
+        <item>BMW E83 X3</item>
+        <item>BMW E85 Z4 Roadster</item>
+        <item>BMW E86 Z4 Coupé</item>
+        <item>Range Rover L322</item>
+    </string-array>
+    <string-array name="listentries_bc">
+        <item>BC High</item>
+        <item>BC High wide</item>
+        <item>BC Low</item>
+        <item>Old BC high design</item>
+        <item>Old BC low design</item>
+        <item>Splitscreen</item>
+    </string-array>
+    <string-array name="listentries_comfort">
+        <item>Av</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="listentries_cornerl">
+        <item>Av</item>
+        <item>Opptil 40 km/t</item>
+        <item>Opptil 60 km/t</item>
+        <item>Opptil 80 km/t</item>
+        <item>Alltid på</item>
+    </string-array>
+    <string-array name="listentries_cornerl_mph">
+        <item>Av</item>
+        <item>Opptil 30 mi/t</item>
+        <item>Opptil 50 mi/t</item>
+        <item>Opptil 80 mi/t</item>
+        <item>Alltid på</item>
+    </string-array>
+    <string-array name="listentries_drlstart">
+        <item>Steg 1</item>
+        <item>Steg 2</item>
+    </string-array>
+    <string-array name="listentries_flowcontrol">
+        <item>@string/CTS_off</item>
+        <item>CTS</item>
+    </string-array>
+    <string-array name="listentries_fontsize">
+        <item>Veldig liten</item>
+        <item>Liten</item>
+        <item>Medium</item>
+        <item>Stor</item>
+        <item>Veldig stor</item>
+    </string-array>
+    <string-array name="listentries_fuelOpTemp">
+        <item>Bensin</item>
+        <item>Diesel</item>
+        <item>Gass</item>
+    </string-array>
+    <string-array name="listentries_gong">
+        <item>Kun tekst</item>
+        <item>Gong og tekst</item>
+        <item>Piler og tekst</item>
+        <item>blinkende piler og tekst</item>
+        <item>Gong, piler og tekst</item>
+    </string-array>
+    <string-array name="listentries_ikescreen">
+        <item>Av</item>
+        <item>Fart</item>
+        <item>Kjølevæsketemperatur</item>
+        <item>Oljetemperatur</item>
+        <item>Batterispenning</item>
+    </string-array>
+    <string-array name="listentries_memo_cominghome">
+        <item>Minne 2</item>
+        <item>Minne 3</item>
+        <item>Minne 4</item>
+        <item>Minne 5</item>
+        <item>Minne 6</item>
+    </string-array>
+    <string-array name="listentries_oil">
+        <item>Ton ut</item>
+        <item>LCM 2/3</item>
+        <item>LCM 4</item>
+        <item>eKombi</item>
+        <item>Deep OBD</item>
+    </string-array>
+    <string-array name="listentries_oilAmountOpTemp">
+        <item>Mindre enn 5 L</item>
+        <item>Mer enn 5 L</item>
+        <item>Mer enn 7 L</item>
+    </string-array>
+    <string-array name="listentries_oilVisOpTemp">
+        <item>0W30</item>
+        <item>5W30</item>
+        <item>0W40</item>
+        <item>5W40</item>
+        <item>10WX</item>
+    </string-array>
+    <string-array name="listentries_prog">
+        <item>Klokkeslett</item>
+        <item>Dato</item>
+        <item>Forbruk 1</item>
+        <item>Forbruk 2</item>
+        <item>Rekkevidde</item>
+        <item>Distanse</item>
+        <item>Ankomst</item>
+        <item>Grense</item>
+        <item>Gj.snittsfart</item>
+        <item>Stoppeklokke</item>
+        <item>Tid 1</item>
+        <item>Tid 2</item>
+    </string-array>
+    <string-array name="listentries_texttime">
+        <item>0 s</item>
+        <item>3 s</item>
+        <item>5 s</item>
+        <item>7 s</item>
+        <item>9 s</item>
+    </string-array>
+    <string-array name="listentries_theme">
+        <item>Mørk</item>
+        <item>Lys</item>
+        <item>Hvit</item>
+        <item>Rød</item>
+        <item>Blå</item>
+        <item>Grønn</item>
+        <item>Gul</item>
+    </string-array>
+    <string-array name="listentries_unit_consumption">
+        <item>L/100</item>
+        <item>MPG</item>
+        <item>km/L</item>
+    </string-array>
+    <string-array name="listentries_unit_distance">
+        <item>miles</item>
+        <item>km</item>
+    </string-array>
+    <string-array name="listentries_unit_speed">
+        <item>km/t</item>
+        <item>mi/t</item>
+    </string-array>
+    <string-array name="listentries_unit_temperatur">
+        <item>°C</item>
+        <item>°F</item>
+    </string-array>
+    <string-array name="listentries_unit_time">
+        <item>24t</item>
+        <item>12t</item>
+    </string-array>
+    <string-array name="us_sidemark_array">
+        <item>inaktiv</item>
+        <item>aktiv</item>
+    </string-array>
+</resources>

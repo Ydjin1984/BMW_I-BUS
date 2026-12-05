@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=I-BUS RE
+GenericName=BMW I-Bus Diagnostics
+Comment=Диагностика BMW по шине I-Bus и адаптеру Resler
+Comment[en]=BMW I-Bus diagnostics over Resler USB adapter
+Exec=ibus-re
+TryExec=ibus-re
+Icon=ibus-re
+Terminal=false
+Categories=Utility;X-Diagnostic;Automotive;
+Keywords=BMW;I-Bus;Resler;diagnostics;диагностика;
+StartupNotify=true
+StartupWMClass=ibus-re

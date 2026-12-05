@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:id="@id/codingfragment" android:paddingTop="10.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Spinner android:id="@id/controlunit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:spinnerMode="dropdown" />
+    <androidx.appcompat.widget.SwitchCompat android:textColor="@color/colorPrimaryDark" android:id="@id/codingextended" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/codingpanicbutton" android:layout_alignBottom="@id/codingpanicbutton" android:layout_toEndOf="@id/controlunit" />
+    <Button android:textColor="@color/colorPrimaryDark" android:id="@id/codingpanicbutton" android:background="@drawable/button_dark" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20.0dp" android:text="@string/button_serie" android:layout_toEndOf="@id/codingextended" />
+    <ScrollView android:id="@id/codingcontainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/spacecoding" android:layout_below="@id/controlunit" />
+    <Space android:id="@id/spacecoding" android:layout_width="wrap_content" android:layout_height="10.0sp" android:layout_above="@id/buttons" />
+    <LinearLayout android:id="@id/buttons" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <Button android:id="@id/readcodebutton" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Read_Code_data" android:layout_weight="0.3" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+        <Button android:id="@id/resetcodingbutton" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reset" android:layout_weight="0.2" />
+        <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.1" />
+        <Button android:id="@id/writecodebutton" android:background="@drawable/button_border" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Write_Code_data" android:layout_weight="0.3" />
+    </LinearLayout>
+</RelativeLayout>

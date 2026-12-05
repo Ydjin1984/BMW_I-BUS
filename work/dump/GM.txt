@@ -1,0 +1,570 @@
+f5744a	180	Energiesparmode gesetzt	6
+f5744a	1	Sicherung Fensterheber hinten	6
+f5744a	2	Sicherung Innenraumbeleuchtung	6
+f5744a	3	Sicherung DWA-Horn	6
+f5744a	4	Leitung Klemme R am GM III	6
+f5744a	8	Codierung Block 0 nicht erfolgt	6
+f5744a	9	Codierung Block 1 oder Block 2 nicht erfolgt	6
+f5744a	10	Codierung Block 0 nicht korrekt	6
+f5744a	11	Codierung Block 1 oder Block 2 nicht korrekt	6
+f5744a	48	Wischerschalter, Potentiometer	6
+f5744a	49	Wischermotor blockiert, Rueckstellkontakt, Wischerrelais	6
+f5744a	50	Wascherpumpe Unterbrechung	6
+f5744a	51	Kurzschluss Wascherpumpe	6
+f5744a	52	Unterbrechung ADV-Motor	6
+f5744a	53	Kurzschluss ADV-Motor	6
+f5744a	54	Nockenschalter	6
+f5744a	55	Unterbrechung Ansteuerung SIR, DRM 2	6
+f5744a	56	Unterbrechung Ansteuerung SRA, DRM 2	6
+f5744a	57	Relaiskleber nach U-Batt im DRM 2	6
+f5744a	72	Leitung WI1 Kurzschluss gegen U-Batt oder Wischerrelais 1	6
+f5744a	73	Leitung WI1 Unterbrechung oder Wischerrelais 1	6
+f5744a	74	Leitung WI2 Kurzschluss gegen U-Batt oder Wischerrelais 2	6
+f5744a	75	Leitung WI2 Unterbrechung oder Wischerrelais 2	6
+f5744a	64	Leitungsunterbrechung Innenraumbeleuchtung	6
+f5744a	65	Kurzschluss Innenraumbeleuchtung	6
+f5744a	66	Kurzschluss VA	6
+f5744a	68	Leitungsunterbrechung Tuerschlossheizung	6
+f5744a	69	Kurzschluss Tuerschlossheizung	6
+f5744a	70	Unterbrechung OEH oder Zuleitung	6
+f5744a	71	Kurzschluss OEH oder Zuleitung	6
+f5744a	80	Relaiskleber Signal MER nach U-Batt im GM III	6
+f5744a	81	Relaiskleber Signal MER nach Masse im GM III	6
+f5744a	82	Relaiskleber Signal MVR nach U-Batt im GM III	6
+f5744a	83	Relaiskleber Signal MVR nach Masse im GM III	6
+f5744a	84	Relaiskleber Signal MZS nach U-Batt im GM III	6
+f5744a	85	Relaiskleber Signal MZS nach Masse im GM III	6
+f5744a	86	Relaiskleber Signal MERHK nach U-Batt im GM III	6
+f5744a	87	Relaiskleber Signal MERHK nach Masse im GM III	6
+f5744a	88	Crash-Sensor dauernd aktiv	6
+f5744a	89	ZV-Antrieb FT unterbrochen	6
+f5744a	90	ZV-Antrieb BT unterbrochen	6
+f5744a	91	ZV-Antrieb FT kurzgeschlossen	6
+f5744a	92	ZV-Antrieb BT kurzgeschlossen	6
+f5744a	93	ZV-Antrieb FT oder Leitung STZVFT defekt	6
+f5744a	94	ZV-Antrieb BT oder Leitung STZVBT defekt	6
+f5744a	96	Relaiskleber Signal MFFA nach U-Batt im PM FT	6
+f5744a	97	Relaiskleber Signal MFFA nach Masse im PM FT	6
+f5744a	98	Relaiskleber Signal MFFZ nach U-Batt im PM FT	6
+f5744a	99	Relaiskleber Signal MFFZ nach Masse im PM FT	6
+f5744a	100	Relaiskleber Signal MFBA nach U-Batt im PM BT	6
+f5744a	101	Relaiskleber Signal MFBA nach Masse im PM BT	6
+f5744a	102	Relaiskleber Signal MFBZ nach U-Batt im PM BT	6
+f5744a	103	Relaiskleber Signal MFBZ nach Masse im PM BT	6
+f5744a	104	Relaiskleber Signal MFFHA nach U-Batt im GM III	6
+f5744a	105	Relaiskleber Signal MFFHA nach Masse im GM III	6
+f5744a	106	Relaiskleber Signal MFFHZ nach U-Batt im GM III	6
+f5744a	107	Relaiskleber Signal MFFHZ nach Masse im GM III	6
+f5744a	108	Relaiskleber Signal MFBHA nach U-Batt im GM III	6
+f5744a	109	Relaiskleber Signal MFBHA nach Masse im GM III	6
+f5744a	110	Relaiskleber Signal MFBHZ nach U-Batt im GM III	6
+f5744a	111	Relaiskleber Signal MFBHZ nach Masse im GM III	6
+f5744a	112	PM Schalterblock	6
+f5744a	124	SHD-Motor blockiert oder PM SHD defekt	6
+f5744a	126	SHD-Schalter oder Zuleitungen NIO	6
+f5744a	127	PM SHD defekt (Relais)	6
+f5744a	128	Unterbrechung Servoventil oder Leitungen	6
+f5744a	129	Kurzschluss Servoventil oder Leitungen	6
+f5744a	130	Leitung Tacho A oder IKE fehlt	6
+f5744a	131	Leitung Tacho A oder IKE unplausibel	6
+f5744a	145	Kurzschluss Signal DWAH oder Leitungen	6
+f5744a	146	Neigungsgeber: Sicherung oder Leitung	6
+f5744a	147	DWA-LED: Kurzschluss gegen U-Batt oder Leitung DWAL	6
+f5744a	148	DWA-LED: Unterbrechung oder Leitung DWAL, KL30	6
+f5744a	149	Innenraumschutz: Sicherung oder Leitung	6
+f5744a	150	Innenraumschutz hinten: Sicherung oder Leitung	6
+f5744a	160	Unterbrechung Spiegelheizung FT oder Leitungen	6
+f5744a	161	Kurzschluss Spiegelheizung FT oder Leitungen	6
+f5744a	162	Unterbrechung Spiegelheizung BT oder Leitungen	6
+f5744a	163	Kurzschluss Spiegelheizung BT oder Leitungen	6
+f5744a	164	Spiegel FT, Potentiometer Vertikal oder Leitungen	6
+f5744a	165	Spiegel FT, Potentiometer Horizontal oder Leitungen	6
+f5744a	166	Spiegel BT, Potentiometer Vertikal oder Leitungen	6
+f5744a	167	Spiegel BT, Potentiometer Horizontal oder Leitungen	6
+f5744a	168	Unterbrechung Spiegelmotor FT Vertikal	6
+f5744a	169	Kurzschluss Spiegelmotor FT Vertikal	6
+f5744a	170	Unterbrechung Spiegelmotor FT Horizontal	6
+f5744a	171	Kurzschluss Spiegelmotor FT Horizontal	6
+f5744a	172	Unterbrechung Spiegelmotor BT Vertikal	6
+f5744a	173	Kurzschluss Spiegelmotor BT Vertikal	6
+f5744a	174	Unterbrechung Spiegelmotor BT Horizontal	6
+f5744a	175	Kurzschluss Spiegelmotor BT Horizontal	6
+f5744a	176	Unterbrechung Spiegelmotor FT Einklappen	6
+f5744a	177	Kurzschluss Spiegelmotor FT Einklappen	6
+f5744a	178	Unterbrechung Spiegelmotor BT Einklappen	6
+f5744a	179	Kurzschluss Spiegelmotor BT Einklappen	6
+f5744a	192	FS Laengsverstellung: Uebertragungsfehler	6
+f5744a	193	FS Laengsverstellung: Kurzschluss	6
+f5744a	194	FS Laengsverstellung: Blockierung vorne	6
+f5744a	195	FS Laengsverstellung: Blockierung hinten	6
+f5744a	196	FS Sitzhoehe: Uebertragungsfehler	6
+f5744a	197	FS Sitzhoehe: Kurzschluss	6
+f5744a	198	FS Sitzhoehe: Blockierung oben	6
+f5744a	199	FS Sitzhoehe: Blockierung unten	6
+f5744a	200	FS Sitzneigung: Uebertragungsfehler	6
+f5744a	201	FS Sitzneigung: Kurzschluss	6
+f5744a	202	FS Sitzneigung: Blockierung oben	6
+f5744a	203	FS Sitzneigung: Blockierung unten	6
+f5744a	204	FS Sitzlehne: Uebertragungsfehler	6
+f5744a	205	FS Sitzlehne: Kurzschluss	6
+f5744a	206	FS Sitzlehne: Blockierung vorne	6
+f5744a	207	FS Sitzlehne: Blockierung hinten	6
+f5744a	208	FS Kopfstuetze: Uebertragungsfehler	6
+f5744a	209	FS Kopfstuetze: Kurzschluss	6
+f5744a	210	FS Kopfstuetze: Blockierung oben	6
+f5744a	211	FS Kopfstuetze: Blockierung unten	6
+f5744a	212	FS Sitztiefe: Uebertragungsfehler	6
+f5744a	213	FS Sitztiefe: Kurzschluss	6
+f5744a	214	FS Sitztiefe: Blockierung oben	6
+f5744a	215	FS Sitztiefe: Blockierung unten	6
+f5744a	216	FS Lehnenkopf: Uebertragungsfehler	6
+f5744a	217	FS Lehnenkopf: Kurzschluss	6
+f5744a	218	FS Lehnenkopf: Blockierung vorne	6
+f5744a	219	FS Lehnenkopf: Blockierung hinten	6
+f5744a	220	LS Neigung: Uebertragungsfehler	6
+f5744a	221	LS Neigung: Kurzschluss	6
+f5744a	222	LS Neigung: Blockierung oben	6
+f5744a	223	LS Neigung: Blockierung unten	6
+f5744a	224	LS Laengsverstellung: Uebertragungsfehler	6
+f5744a	225	LS Laengsverstellung: Kurzschluss	6
+f5744a	226	LS Laengsverstellung: Blockierung vorne	6
+f5744a	227	LS Laengsverstellung: Blockierung hinten	6
+f5744a	228	BFS Laengsverstellung: Uebertragungsfehler	6
+f5744a	229	BFS Laengsverstellung: Kurzschluss	6
+f5744a	230	BFS Laengsverstellung: Blockierung vorne	6
+f5744a	231	BFS Laengsverstellung: Blockierung hinten	6
+f5744a	232	BFS Sitzhoehe: Uebertragungsfehler	6
+f5744a	233	BFS Sitzhoehe: Kurzschluss	6
+f5744a	234	BFS Sitzhoehe: Blockierung oben	6
+f5744a	235	BFS Sitzhoehe: Blockierung unten	6
+f5744a	236	BFS Sitzneigung: Uebertragungsfehler	6
+f5744a	237	BFS Sitzneigung: Kurzschluss	6
+f5744a	238	BFS Sitzneigung: Blockierung oben	6
+f5744a	239	BFS Sitzneigung: Blockierung unten	6
+f5744a	240	BFS Sitzlehne: Uebertragungsfehler	6
+f5744a	241	BFS Sitzlehne: Kurzschluss	6
+f5744a	242	BFS Sitzlehne: Blockierung vorne	6
+f5744a	243	BFS Sitzlehne: Blockierung hinten	6
+f5744a	244	BFS Kopfstuetze: Uebertragungsfehler	6
+f5744a	245	BFS Kopfstuetze: Kurzschluss	6
+f5744a	246	BFS Kopfstuetze: Blockierung oben	6
+f5744a	247	BFS Kopfstuetze: Blockierung unten	6
+f5744a	248	BFS Sitztiefe: Uebertragungsfehler	6
+f5744a	249	BFS Sitztiefe: Kurzschluss	6
+f5744a	250	BFS Sitztiefe: Blockierung oben	6
+f5744a	251	BFS Sitztiefe: Blockierung unten	6
+f5744a	252	BFS Lehnenkopf: Uebertragungsfehler	6
+f5744a	253	BFS Lehnenkopf: Kurzschluss	6
+f5744a	254	BFS Lehnenkopf: Blockierung vorne	6
+f5744a	255	BFS Lehnenkopf: Blockierung hinten	6
+f5744a	0	unbekannter Fehlerort	6
+f5745b	0	sporadischer Fehler	7
+f5745b	32	statischer Fehler	7
+f5746c	0	Fehler aktiv	8
+f5746c	128	Fehler inaktiv	8
+f5747d	180	Energiesparmode gesetzt	9
+f5747d	1	Sicherung Fensterheber hinten	9
+f5747d	2	Sicherung Innenraumbeleuchtung	9
+f5747d	4	Leitung Klemme R am GM III	9
+f5747d	8	Codierung Block 0 nicht erfolgt	9
+f5747d	9	Codierung Block 1 oder Block 2 nicht erfolgt	9
+f5747d	10	Codierung Block 0 nicht korrekt	9
+f5747d	11	Codierung Block 1 oder Block 2 nicht korrekt	9
+f5747d	48	Wischerschalter, Potentiometer	9
+f5747d	50	Wascherpumpe Unterbrechung	9
+f5747d	49	Wischermotor blockiert, Rueckstellkontakt, Wischerrelais	9
+f5747d	51	Kurzschluss Wascherpumpe	9
+f5747d	56	Leitung SRA Unterbrechung oder Relais SRA 	9
+f5747d	57	Relaiskleber nach U-Batt im DRM 2	9
+f5747d	72	Leitung WI1 Kurzschluss gegen U-Batt oder Wischerrelais 1	9
+f5747d	73	Leitung WI1 Unterbrechung oder Wischerrelais 1	9
+f5747d	74	Leitung WI2 Kurzschluss gegen U-Batt oder Wischerrelais 2	9
+f5747d	75	Leitung WI2 Unterbrechung oder Wischerrelais 2	9
+f5747d	64	Leitungsunterbrechung Innenraumbeleuchtung	9
+f5747d	65	Kurzschluss Innenraumbeleuchtung	9
+f5747d	66	Kurzschluss VA	9
+f5747d	70	Unterbrechung OEH oder Zuleitung	9
+f5747d	71	Kurzschluss OEH oder Zuleitung	9
+f5747d	80	Relaiskleber Signal MER nach U-Batt im GM III	9
+f5747d	81	Relaiskleber Signal MER nach Masse im GM III	9
+f5747d	82	Relaiskleber Signal MVR nach U-Batt im GM III	9
+f5747d	83	Relaiskleber Signal MVR nach Masse im GM III	9
+f5747d	84	Relaiskleber Signal MZS nach U-Batt im GM III	9
+f5747d	85	Relaiskleber Signal MZS nach Masse im GM III	9
+f5747d	86	Relaiskleber Signal MERHK nach U-Batt im GM III	9
+f5747d	87	Relaiskleber Signal MERHK nach Masse im GM III	9
+f5747d	88	Crash-Sensor dauernd aktiv	9
+f5747d	89	ZV-Antrieb FT unterbrochen	9
+f5747d	90	ZV-Antrieb BT unterbrochen	9
+f5747d	91	ZV-Antrieb FT kurzgeschlossen	9
+f5747d	92	ZV-Antrieb BT kurzgeschlossen	9
+f5747d	96	Relaiskleber Signal MFFA nach U-Batt im PM FT	9
+f5747d	97	Relaiskleber Signal MFFA nach Masse im PM FT	9
+f5747d	98	Relaiskleber Signal MFFZ nach U-Batt im PM FT	9
+f5747d	99	Relaiskleber Signal MFFZ nach Masse im PM FT	9
+f5747d	100	Relaiskleber Signal MFBA nach U-Batt im PM BT	9
+f5747d	101	Relaiskleber Signal MFBA nach Masse im PM BT	9
+f5747d	102	Relaiskleber Signal MFBZ nach U-Batt im PM BT	9
+f5747d	103	Relaiskleber Signal MFBZ nach Masse im PM BT	9
+f5747d	104	Relaiskleber Signal MFFHA nach U-Batt im GM III	9
+f5747d	105	Relaiskleber Signal MFFHA nach Masse im GM III	9
+f5747d	106	Relaiskleber Signal MFFHZ nach U-Batt im GM III	9
+f5747d	107	Relaiskleber Signal MFFHZ nach Masse im GM III	9
+f5747d	108	Relaiskleber Signal MFBHA nach U-Batt im GM III	9
+f5747d	109	Relaiskleber Signal MFBHA nach Masse im GM III	9
+f5747d	110	Relaiskleber Signal MFBHZ nach U-Batt im GM III	9
+f5747d	111	Relaiskleber Signal MFBHZ nach Masse im GM III	9
+f5747d	112	PM Schalterblock	9
+f5747d	124	SHD-Motor blockiert oder PM SHD defekt	9
+f5747d	126	SHD-Schalter oder Zuleitungen NIO	9
+f5747d	127	PM SHD defekt (Relais)	9
+f5747d	128	Unterbrechung Servoventil oder Leitungen	9
+f5747d	129	Kurzschluss Servoventil oder Leitungen	9
+f5747d	130	Leitung ABS-Signal oder IKE fehlt	9
+f5747d	131	Leitung ABS-Signal oder IKE unplausibel	9
+f5747d	146	Neigungsgeber: Sicherung oder Leitung	9
+f5747d	147	DWA-LED: Kurzschluss gegen U-Batt oder Leitung DWAL	9
+f5747d	148	DWA-LED: Unterbrechung oder Leitung DWAL, KL30	9
+f5747d	149	Innenraumschutz: Sicherung oder Leitung	9
+f5747d	160	Unterbrechung Spiegelheizung FT oder Leitungen	9
+f5747d	161	Kurzschluss Spiegelheizung FT oder Leitungen	9
+f5747d	162	Unterbrechung Spiegelheizung BT oder Leitungen	9
+f5747d	163	Kurzschluss Spiegelheizung BT oder Leitungen	9
+f5747d	164	Spiegel FT, Potentiometer Vertikal oder Leitungen	9
+f5747d	165	Spiegel FT, Potentiometer Horizontal oder Leitungen	9
+f5747d	166	Spiegel BT, Potentiometer Vertikal oder Leitungen	9
+f5747d	167	Spiegel BT, Potentiometer Horizontal oder Leitungen	9
+f5747d	168	Unterbrechung Spiegelmotor FT Vertikal	9
+f5747d	169	Kurzschluss Spiegelmotor FT Vertikal	9
+f5747d	170	Unterbrechung Spiegelmotor FT Horizontal	9
+f5747d	171	Kurzschluss Spiegelmotor FT Horizontal	9
+f5747d	172	Unterbrechung Spiegelmotor BT Vertikal	9
+f5747d	173	Kurzschluss Spiegelmotor BT Vertikal	9
+f5747d	174	Unterbrechung Spiegelmotor BT Horizontal	9
+f5747d	175	Kurzschluss Spiegelmotor BT Horizontal	9
+f5747d	176	Unterbrechung Spiegelmotor FT Einklappen	9
+f5747d	177	Kurzschluss Spiegelmotor FT Einklappen	9
+f5747d	178	Unterbrechung Spiegelmotor BT Einklappen	9
+f5747d	179	Kurzschluss Spiegelmotor BT Einklappen	9
+f5747d	0	unbekannter Fehlerort	9
+f5748e	0	Interner Fehler im Grundmodul V: interne Spannung	10
+f5748e	4	Energiesparmode gesetzt	10
+f5748e	32	Interner Fehler im Grundmodul V: Prozessor Watchdog	10
+f5748e	33	Interner Fehler im Grundmodul V: Prozessor ROM	10
+f5748e	34	Interner Fehler im Grundmodul V: Taktgeber	10
+f5748e	35	Interner Fehler im Grundmodul V: EEPROM	10
+f5748e	71	Interner Fehler im Grundmodul V: Prozessor Interrupt	10
+f5748e	36	Zentralverriegelung Relais Verriegeln: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	10
+f5748e	37	Zentralverriegelung Relais Entriegeln: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	10
+f5748e	38	Zentralverriegelung Relais Sichern: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	10
+f5748e	39	Zentralverriegelung Relais Verriegeln Fahrertuer: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	10
+f5748e	40	Zentralverriegelung: Relais zieht nicht an bei Verriegeln	10
+f5748e	41	Zentralverriegelung: Relais zieht nicht an bei Entriegeln	10
+f5748e	42	Zentralverriegelung: Relais zieht nicht an bei Sichern	10
+f5748e	43	Zentralverriegelung: Relais zieht nicht an bei Verriegeln Fahrertuer	10
+f5748e	44	Fensterheber: Relais klebt bei Fahrertuer	10
+f5748e	45	Fensterheber: Relais klebt bei Beifahrertuer	10
+f5748e	46	Fensterheber: Relais klebt bei Fahrerseite hinten	10
+f5748e	47	Fensterheber: Relais klebt bei Beifahrerseite hinten	10
+f5748e	48	K-Bus oder Steuergeraet fuer Instrumenten-Kombination (Gateway)	10
+f5748e	68	Grundmodul V: uncodiert oder Codierung verloren	10
+f5748e	75	Interner Fehler im Grundmodul V: Checksum ROM	10
+f5748e	49	Wischerschalter (Potentiometer): Leitungsunterbrechung oder Kurzschluss gegen U-Batt	10
+f5748e	50	Wischerschalter (Potentiometer): Kurzschluss gegen Masse	10
+f5748e	51	Wischer: blockiert oder Rueckstellkontakt	10
+f5748e	54	Wischer: Relais oder Leitung fuer Wischer ein	10
+f5748e	55	Wischer: Relais fehlt oder Relais / Leitung fuer Wischerstufe 2	10
+f5748e	56	Wischer: Pumpe fuer Scheibenwaschen oder Behaelter leer	10
+f5748e	1	Wischer: Sicherung fuer Pumpe, Innenlicht, Verbraucherabschaltung	10
+f5748e	58	Wischer: Relais Pumpe oder Leitung fuer Scheinwerferreinigung	10
+f5748e	59	Innenlicht: Kurzschluss	10
+f5748e	72	Innenlicht: Leitungsunterbrechung	10
+f5748e	73	Verbraucherabschaltung 2: Kurzschluss gegen U-Batt	10
+f5748e	60	Verbraucherabschaltung 2: Kurzschluss gegen Masse	10
+f5748e	74	Verbraucherabschaltung 1: Kurzschluss gegen Masse	10
+f5748e	2	Zentralverriegelung: Sicherung	10
+f5748e	3	Zentralverriegelung: Crash-Eingang dauernd aktiv	10
+f5748e	69	Zentralverriegelung: Schlosskontakt Fahrertuer	10
+f5748e	70	Zentralverriegelung: Schlosskontakt Beifahrertuer	10
+f5748e	61	Zentralverriegelung: Kurzschluss oder Leitungsunterbrechung bei Antrieb Heckklappe	10
+f5748e	63	Zentralverriegelung: Kurzschluss gegen Masse oder Leitungsunterbrechung bei Relais fuer Entriegeln Heckscheibe	10
+f5748e	6	Diebstahlwarnanlage: Sirene, Funkinnenraumschutz, Neigungsgeber oder Leitung STDWA Kurzschluss gegen U-Batt	10
+f5748e	7	Diebstahlwarnanlage: Sirene, Funkinnenraumschutz, Neigungsgeber oder Leitung STDWA Kurzschluss gegen Masse oder Leitungsunterbrechung	10
+f5748e	65	Diebstahlwarnanlage: Neigungsgeber	10
+f5748e	66	Diebstahlwarnanlage: Innenraumschutz	10
+f5748e	67	Diebstahlwarnanlage: Innenraumschutz hinten	10
+f5748e	8	Fensterheber: Sicherung	10
+f5748e	9	Fensterheber: Unterbrechung Motor oder Relais Fahrertuer	10
+f5748e	10	Fensterheber: Unterbrechung Motor oder Relais Beifahrertuer	10
+f5748e	13	Fensterheber: Unterbrechung Einklemmschutzleiste oder Denormierung/Fehler EKS-Elektronik Fahrertuer	10
+f5748e	14	Fensterheber: Unterbrechung Einklemmschutzleiste oder Denormierung/Fehler EKS-Elektronik Beifahrertuer	10
+f5748e	11	Fensterheber: Unterbrechung Motor oder Relais Fahrerseite hinten	10
+f5748e	12	Fensterheber: Unterbrechung Motor oder Relais Beifahrerseite hinten	10
+f5748e	15	Fensterheber: Unterbrechung Einklemmschutzleiste oder Denormierung/Fehler EKS-Elektronik Fahrerseite hinten	10
+f5748e	16	Fensterheber: Unterbrechung Einklemmschutzleiste oder Denormierung/Fehler EKS-Elektronik Beifahrerseite hinten	10
+f5748e	76	Beifahrerspiegel: Interner Fehler: Timer Watchdog	10
+f5748e	77	Beifahrerspiegel: Unterbrechung Heizung	10
+f5748e	78	Beifahrerspiegel: Kurzschluss Heizung	10
+f5748e	79	Beifahrerspiegel: Potentiometer Achse 1/3	10
+f5748e	80	Beifahrerspiegel: Potentiometer Achse 2/4	10
+f5748e	81	Beifahrerspiegel: Unterbrechung Motor Achse 1/3	10
+f5748e	82	Beifahrerspiegel: Kurzschluss Motor Achse 1/3	10
+f5748e	83	Beifahrerspiegel: Unterbrechung Motor Achse 2/4	10
+f5748e	84	Beifahrerspiegel: Kurzschluss Motor Achse 2/4	10
+f5748e	85	Beifahrerspiegel: Unterbrechung Motor Einklappen	10
+f5748e	86	Beifahrerspiegel: Kurzschluss Motor Einklappen	10
+f5748e	91	Fahrerspiegel: Interner Fehler: Timer Watchdog	10
+f5748e	92	Fahrerspiegel: Unterbrechung Heizung	10
+f5748e	93	Fahrerspiegel: Kurzschluss Heizung	10
+f5748e	94	Fahrerspiegel: Potentiometer Achse 1/3	10
+f5748e	95	Fahrerspiegel: Potentiometer Achse 2/4	10
+f5748e	96	Fahrerspiegel: Unterbrechung Motor Achse 1/3	10
+f5748e	97	Fahrerspiegel: Kurzschluss Motor Achse 1/3	10
+f5748e	98	Fahrerspiegel: Unterbrechung Motor Achse 2/4	10
+f5748e	99	Fahrerspiegel: Kurzschluss Motor Achse 2/4	10
+f5748e	100	Fahrerspiegel: Unterbrechung Motor Einklappen	10
+f5748e	101	Fahrerspiegel: Kurzschluss Motor Einklappen	10
+f5748e	106	keine Antwort Schalterblock	10
+f5748e	107	keine Antwort Beifahrerspiegel	10
+f5748e	108	keine Antwort Fahrerspiegel	10
+f5748e	109	Fensterheberschalter VL Signal ungültig	10
+f5748e	110	Fensterheberschalter VR Signal ungültig	10
+f5748e	111	Fensterheberschalter HL Signal ungültig	10
+f5748e	112	Fensterheberschalter HR Signal ungültig	10
+f5748e	113	Spiegelverstellschalter (Horizontal) Signal ungültig	10
+f5748e	114	Spiegelverstellschalter (Vertikal) Signal ungültig	10
+f5748e	115	Linke Spritzdüsenheizung Kurzschluss gegen Masse	10
+f5748e	116	Linke Spritzdüsenheizung Leitungsunterbrechung	10
+f5748e	117	Rechte Spritzdüsenheizung Kurzschluss gegen Masse	10
+f5748e	118	Rechte Spritzdüsenheizung Leitungsunterbrechung	10
+f5748e	119	Vorfeldleuchte Kurzschluss gegen Masse oder Unterbrechung oder Kurzschluss gegen U-Batt	10
+f5748e	120	unbekannter Fehlerort	10
+f5749f	0	DATENBUS FEHLER	11
+f5749f	1	FAHRER-RELAIS NC FEHLER	11
+f5749f	2	GEMEINS. RELAIS NC FEHLER	11
+f5749f	3	RUHERELAIS NC FEHLER	11
+f5749f	4	SUPER-RELAIS NC FEHLER	11
+f5749f	5	FAH FEN HEBEN RELAIS NC FEHLER	11
+f5749f	6	FAH FEN HEBEN RELAIS NO FEHLER	11
+f5749f	7	FAH FEN SENKEN RELAIS NC FEHLER	11
+f5749f	8	FAH FEN SENKEN RELAIS NO FEHLER	11
+f5749f	9	BEIF FEN HEBEN RELAIS NC FEHLER	11
+f5749f	10	BEIF FEN HEBEN RELAIS NO FEHLER	11
+f5749f	11	BEIF FEN SENKEN RELAIS NC FEHLER	11
+f5749f	12	BEIF FEN SENKEN RELAIS NO FEHLER	11
+f5749f	13	FAHRER-RELAIS NO FEHLER	11
+f5749f	14	GEMEINS. RELAIS NO FEHLER	11
+f5749f	15	RUHERELAIS NO FEHLER	11
+f5749f	16	SUPER-RELAIS NO FEHLER	11
+f5749f	128	FAH FEN AUSGANG EIN FEHLER	11
+f5749f	129	BEIF FEN AUSGANG EIN FEHLER	11
+f5749f	130	FAH FEN AUSGANG AUS FEHLER	11
+f5749f	131	BEIF FEN AUSGANG AUS FEHLER	11
+f5749f	132	FRONTWISCHER EIN FEHLER	11
+f5749f	133	FRONTWISCHER GESCHW EIN FEHLER	11
+f5749f	134	FRISCHLUFT EIN FEHLER	11
+f5749f	135	UMLUFT EIN FEHLER O. FRISCHLUFT EIN FEHLER	11
+f5749f	137	HECKWISCHER EIN FEHLER	11
+f5749f	138	REGENSENSOR FEHLER	11
+f5749f	139	HHS EIN FEHLER	11
+f5749f	140	FRONTWISCHER AUS FEHLER	11
+f5749f	141	FRONTWISCHER GESCHW AUS FEHLER	11
+f5749f	142	FRISCHLUFT AUS FEHLER	11
+f5749f	143	UMLUFT AUS FEHLER	11
+f5749f	145	HECKWISCHER AUS FEHLER	11
+f5749f	147	HHS AUS FEHLER	11
+f5749f	148	FRONTWISCHER RÜCKMELD FEHLER	11
+f5749f	149	FRONTWISCHER BLOCKIERT FEHLER	11
+f5749f	150	HECKWISCHER BLOCKIERT FEHLER	11
+f5749f	154	KLIMAKOMPRESSOR FEHLER	11
+f5749f	155	HFS EIN FEHLER	11
+f5749f	156	HFS AUS FEHLER	11
+f5749f	170	BLINKER LINKS AUS FEHLER	11
+f5749f	172	BLINKER RECHTS AUS FEHLER	11
+f5749f	177	NSW EIN FEHLER	11
+f5749f	178	NSW AUS FEHLER	11
+f5749f	179	ZUSATZLEUCHTE EIN FEHLER	11
+f5749f	180	ZUSATZLEUCHTE AUS FEHLER	11
+f5749f	181	GEBLÄSEMOTOR EIN FEHLER	11
+f5749f	182	GEBLÄSEMOTOR AUS FEHLER	11
+f5749f	189	WASCHANLAGE EIN FEHLER	11
+f5749f	190	WASCHANLAGE AUS FEHLER	11
+f5749f	191	BBUS SCHÄRFEN ENTSCHÄRFEN EIN FEHLER	11
+f5749f	192	BBUS SCHÄRFEN ENTSCHÄRFEN AUS FEHLER	11
+f5749f	193	BBUS AKUST. ALARM EIN FEHLER	11
+f5749f	194	BBUS AKUST. ALARM AUS FEHLER	11
+f5749f	196	GEPÄCKR. ENTRIEG. AUS FEHLER	11
+f5749f	197	FAH FEN EINKLEMMSCHUTZ FEHLER	11
+f5749f	198	BEIF FEN EINKLEMMSCHUTZ FEHLER	11
+f5749f	255	Unbekannter Fehler	11
+f5750g	0	Interner Fehler: interne Spannung	12
+f5750g	1	Wischer: Sicherung fuer Pumpe, Innenlicht, Verbraucherabschaltung	12
+f5750g	2	Zentralverriegelung: Sicherung	12
+f5750g	3	Zentralverriegelung: Crash-Eingang dauernd aktiv/Crash-Sensor ausgelöst	12
+f5750g	4	Energiesparmode gesetzt	12
+f5750g	5	BC1rd Kodierung im Anlieferzustand	12
+f5750g	6	Diebstahlwarnanlage: Sirene Kurzschluss gegen U-Batt	12
+f5750g	7	Diebstahlwarnanlage: STDWA Kurzschluss gegen U-Batt	12
+f5750g	8	Fensterheber: Sicherung	12
+f5750g	9	Fensterheber: Unterbrechung Elektro-Motor oder Relais Fahrertuer	12
+f5750g	10	Fensterheber: Unterbrechung Elektro-Motor oder Relais Beifahrertuer	12
+f5750g	11	Fensterheber: Unterbrechung Elektro-Motor oder Relais Fahrerseite hinten	12
+f5750g	12	Fensterheber: Unterbrechung Elektro-Motor oder Relais Beifahrerseite hinten	12
+f5750g	13	Fensterheber: Unterbrechung Einklemmschutzleiste Fahrertuer	12
+f5750g	14	Fensterheber: Unterbrechung Einklemmschutzleiste Beifahrertuer	12
+f5750g	15	Fensterheber: Unterbrechung Einklemmschutzleiste Fahrerseite hinten	12
+f5750g	16	Fensterheber: Unterbrechung Einklemmschutzleiste Beifahrerseite hinten	12
+f5750g	32	Interner Fehler: Prozessor Watchdog	12
+f5750g	33	Interner Fehler: Prozessor ROM	12
+f5750g	34	Interner Fehler: Taktgeber	12
+f5750g	35	Interner Fehler: EEPROM schreiben	12
+f5750g	36	Zentralverriegelung Relais Verriegeln: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	12
+f5750g	37	Zentralverriegelung Relais Entriegeln: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	12
+f5750g	38	Zentralverriegelung Relais Sichern: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	12
+f5750g	39	Zentralverriegelung Relais Verriegeln Fahrertuer: Oeffnerkontakt unterbricht oder Schliesserkontakt klebt	12
+f5750g	40	Zentralverriegelung: Relais zieht nicht an bei Verriegeln	12
+f5750g	41	Zentralverriegelung: Relais zieht nicht an bei Entriegeln	12
+f5750g	42	Zentralverriegelung: Relais zieht nicht an bei Sichern	12
+f5750g	43	Zentralverriegelung: Relais zieht nicht an bei Verriegeln Fahrertuer	12
+f5750g	44	Fensterheber: Relais klebt bei Fahrertuer	12
+f5750g	45	Fensterheber: Relais klebt bei Beifahrertuer	12
+f5750g	48	K-Bus oder Steuergeraet fuer Instrumenten-Kombination (Gateway)	12
+f5750g	49	Wischerschalter (Potentiometer): Leitungsunterbrechung oder Kurzschluss gegen U-Batt	12
+f5750g	50	Wischerschalter (Potentiometer): Kurzschluss gegen Masse	12
+f5750g	51	Wischer vorne: blockiert oder Rueckstellkontakt	12
+f5750g	52	Wischer vorne: Relais oder Leitung WI1 Kurzschluss gegen U-Batt fuer Wischer ein	12
+f5750g	53	Wischer vorne: Relais oder Leitung WI2 Kurzschluss gegen U-Batt fuer Wischer ein	12
+f5750g	54	Wischer vorne: Relais fehlt oder Leitung fuer Wischer ein Kurzschluss gegen Masse oder Leitungsunterbrechung	12
+f5750g	55	Wischer vorne: Relais fehlt oder Leitung fuer Wischerstufe 2 Kurzschluss gegen Masse oder Leitungsunterbrechung	12
+f5750g	56	Wischer vorne: Pumpe fuer Scheibenwaschen oder Behaelter leer	12
+f5750g	57	Scheinwerferpumpe: Relais oder Leitung SRA Kurzschluss gegen U-Batt	12
+f5750g	58	Scheinwerferreinigung: Relais oder Leitung fuer Pumpe Kurzschluss gegen Masse oder Leitungsunterbrechung	12
+f5750g	59	Innenlicht: Kurzschluss	12
+f5750g	60	Zentralverriegelung: Leitungsunterbrechung bei Antrieb Heckklappe	12
+f5750g	61	Zentralverriegelung: Kurzschluss bei Antrieb Heckklappe	12
+f5750g	62	Heckscheibe: Aggregat oder Leitung RERHS Kurzschluss gegen U-Batt	12
+f5750g	63	Zentralverriegelung: Kurzschluss gegen Masse oder Leitungsunterbrechung bei Relais fuer Entriegeln Heckscheibe	12
+f5750g	64	Diebstahlwarnanlage: DWA-LED oder Leitung DWALED Kurzschluss gegen U-Batt	12
+f5750g	65	Diebstahlwarnanlage: Neigungsgeber	12
+f5750g	66	Diebstahlwarnanlage: Innenraumschutz	12
+f5750g	67	Diebstahlwarnanlage: Innenraumschutz hinten	12
+f5750g	68	BC1rd: uncodiert oder Codierung verloren	12
+f5750g	69	Zentralverriegelung: Schlosskontakt Fahrertuer ERFT und VRFT gleichzeitig aktiv	12
+f5750g	70	Zentralverriegelung: Schlosskontakt Beifahrertuer ERBT und VRBT gleichzeitig aktiv	12
+f5750g	71	Interner Fehler: Prozessor Interrupt	12
+f5750g	72	Innenlicht: Leitungsunterbrechung	12
+f5750g	74	Verbraucherabschaltung 1: Kurzschluss gegen Masse	12
+f5750g	75	Interner Fehler: Checksum ROM	12
+f5750g	76	MuW Master (vorn links): defekt	12
+f5750g	77	MuW Slave1 (vorn rechts): defekt	12
+f5750g	78	MuW Slave2 (hinten rechts):defekt	12
+f5750g	79	MuW Slave3 (hinten links): defekt	12
+f5750g	80	49VR: Blinker vorne rechts Kurzschluss	12
+f5750g	81	49VL: Blinker vorne links Kurzschluss	12
+f5750g	82	49HR+49ZR: Blinker hinten rechts und Zusatzblinker rechts Kurzschluss	12
+f5750g	83	49HL+49ZL: Blinker hinten links und Zusatzblinker links Kurzschluss	12
+f5750g	84	54R: Bremslicht rechts Kurzschluss	12
+f5750g	85	54L: Bremslicht links Kurzschluss	12
+f5750g	86	54M: Bremslicht Mitte Kurzschluss	12
+f5750g	87	55V RA Kurzschluss	12
+f5750g	88	55HR: Nebelschlusslicht rechts Kurzschluss	12
+f5750g	89	55HL: Nebelschlusslicht links Kurzschluss	12
+f5750g	90	56AR: Fernlicht rechts Kurzschluss	12
+f5750g	91	56AL: Fernlicht links Kurzschluss	12
+f5750g	92	56BR: Abblendlicht rechts Kurzschluss	12
+f5750g	93	56BL: Abblendlicht links Kurzschluss	12
+f5750g	94	56Z RA Kurzschluss	12
+f5750g	95	58VR/58IVR/58IHR: Standlicht vorne rechts oder Seitenmarkierungslicht vorne rechts oder Seitenmarkierungslicht hinten rechts Kurzschluss	12
+f5750g	96	58VL/58IVL/58IHL: Standlicht vorne links oder Seitenmarkierungslicht vorne links oder Seitenmarkierungslicht hinten links Kurzschluss	12
+f5750g	97	58HR: Schlusslicht rechts hinten Kurzschluss	12
+f5750g	98	58HL: Schlusslicht links hinten Kurzschluss	12
+f5750g	99	58K: Kennzeichenleuchte Kurzschluss	12
+f5750g	100	49VR: Blinker vorne rechts Unterbrechung	12
+f5750g	101	49VL: Blinker vorne links Unterbrechung	12
+f5750g	102	49HR: und 49ZR Blinker hinten rechts und Zusatzblinker rechts Unterbrechung	12
+f5750g	103	49HR: Blinker hinten rechts Unterbrechung	12
+f5750g	104	49ZR: Zusatzblinker rechts Unterbrechung	12
+f5750g	105	49HL und 49ZL Blinker hinten links und Zusatzblinker links Unterbrechung	12
+f5750g	106	49HL: Blinker hinten links Unterbrechung	12
+f5750g	107	49ZL: Zusatzblinker links Unterbrechung	12
+f5750g	108	54R: Bremslicht rechts Unterbrechung	12
+f5750g	109	54L: Bremslicht links Unterbrechung	12
+f5750g	110	54M: Bremslicht Mitte Unterbrechung	12
+f5750g	111	55V RA Unterbrechung	12
+f5750g	112	55HR: Nebelschlusslicht rechts Unterbrechung	12
+f5750g	113	55HL: Nebelschlusslicht links Unterbrechung	12
+f5750g	114	56AR: Fernlicht rechts Unterbrechung	12
+f5750g	115	56AL: Fernlicht links Unterbrechung	12
+f5750g	116	56BR: Abblendlicht rechts Unterbrechung	12
+f5750g	117	56BL: Abblendlicht links Unterbrechung	12
+f5750g	118	56Z RA Unterbrechung 	12
+f5750g	119	58VR: und 58IVR und 58IHR: Standlicht vorne rechts und Seitenmarkierungslicht vorne rechts und Seitenmarkierungslicht hinten rechts Unterbrechung	12
+f5750g	120	58VL: und 58IVL und 58IHL: Standlicht vorne links und Seitenmarkierungslicht vorne links und Seitenmarkierungslicht hinten links Unterbrechung	12
+f5750g	121	58HR: Schlusslicht rechts hinten Unterbrechung	12
+f5750g	122	58HL: Schlusslicht links hinten Unterbrechung	12
+f5750g	123	58K: Kennzeichenleuchte Unterbrechung	12
+f5750g	124	KRB: Kofferraumbeleuchtung Unterbrechung	12
+f5750g	125	KRB: Kofferraumbeleuchtung Kurzschluss	12
+f5750g	126	MFL12V: Versorgungsspannung MFL Kurzschluss gegen Masse	12
+f5750g	127	MFL12V: Versorgungsspannung MFL Unterbrechung oder Kurzschluss gegen U-Batt	12
+f5750g	128	HFS LED: Frontscheibenheizung LED Kurzschluss gegen Masse	12
+f5750g	129	HFS LED: Frontscheibenheizung LED Unterbrechung oder Kurzschluss gegen U-Batt	12
+f5750g	130	HFS RA: Frontscheibenheizung Relais Kurzschluss gegen U-Batt	12
+f5750g	131	HFS RA: Frontscheibenheizung Relais Unterbrechung oder Kurzschluss gegen Masse	12
+f5750g	132	55V RA: Nebelscheinwerfer Relais Kurzschluss gegen U-Batt	12
+f5750g	133	55V RA: Nebelscheinwerfer Relais Unterbrechung oder Kurzschluss gegen Masse	12
+f5750g	134	56Z RA: Zusatzscheinwerfer Relais Kurzschluss gegen U-Batt	12
+f5750g	135	56Z RA: Zusatzscheinwerfer Relais Unterbrechung oder Kurzschluss gegen Masse	12
+f5750g	136	WI H: Relais Wischer hinten Kurzschluss gegen U-Batt	12
+f5750g	137	WI H: Relais Wischer hinten Unterbrechung oder Kurzschluss gegen Masse	12
+f5750g	138	HHS RA: Heckscheibenheizung Relais Kurzschluss gegen U-Batt	12
+f5750g	139	HHS RA: Heckscheibenheizung Relais Unterbrechung oder Kurzschluss gegen Masse	12
+f5750g	140	GEBL RA: Gebläsemotor Relais Kurzschluss gegen U-Batt	12
+f5750g	142	GEBL RA: Gebläsemotor Relais Unterbrechung oder Kurzschluss gegen Masse	12
+f5750g	143	UML LED: Umluft LED Kurzschluss gegen Masse	12
+f5750g	144	UML LED: Umluft LED Unterbrechung oder Kurzschluss gegen U-Batt	12
+f5750g	145	HHS LED: Heckscheibenheizung LED Unterbrechung oder Kurzschluss gegen Masse	12
+f5750g	146	HHS LED: Heckscheibenheizung LED Kurzschluss gegen U-Batt	12
+f5750g	147	55 LED: Nebelschlusslicht LED Kurzschluss gegen Masse	12
+f5750g	148	55 LED: Nebelschlusslicht LED Unterbrechung oder Kurzschluss gegen U-Batt	12
+f5750g	149	DWALED: DWA LED Kurzschluss gegen Masse	12
+f5750g	150	DWALED: DWA LED Unterbrechung oder Kurzschluss gegen U-Batt	12
+f5750g	151	AC LED: Klimaanlage LED Kurzschluss gegen Masse	12
+f5750g	152	AC LED: Klimaanlage LED Unterbrechung oder Kurzschluss gegen U-Batt	12
+f5750g	153	Interner Fehler: ADC defekt	12
+f5750g	154	Trailer	12
+f5750g	155	Trailer BLK L	12
+f5750g	156	Trailer BLK R	12
+f5750g	157	Trailer BL	12
+f5750g	158	Trailer SL L	12
+f5750g	159	Trailer SL R	12
+f5750g	160	Trailer NSL RF	12
+f5750g	161	FUSE 30DW	12
+f5750g	162	FUSE 30PW	12
+f5750g	163	FUSE 30CDL	12
+f5750g	164	FUSE 30IB	12
+f5750g	165	FUSE 30A	12
+f5750g	166	FUSE 30B	12
+f5750g	167	FUSE 30E	12
+f5750g	178	Interner Fehler: EEPROM lesen	12
+f5750g	192	FLASH BEAM Schalter Kurzschluss	12
+f5750g	193	DIRECTION INDICATOR Schalter Kurzschluss	12
+f5750g	194	Bremslicht Schalter Kurzschluss	12
+f5750g	195	Umluft Motor FRISCH Kurzschluss	12
+f5750g	196	Umluft Motor UMLUFT Kurzschluss	12
+f5750g	200	Klima Kompressor antwortet nicht zum BC1	12
+f5750g	201	LWR Treiberfehler	12
+f5750g	202	LWR Spulenfehler	12
+f5750g	203	LWR vorderer Sensor Unterbrechung	12
+f5750g	204	LWR hinterer Sensor Unterbrechung	12
+f5750g	205	Wischer hinten: blockiert oder Rueckstellkontakt	12
+f5750g	206	Keine Rückmeldung vom Regensensor	12
+f5750g	207	IB2 Vorfeldleuchte Kurzschluss	12
+f5750g	208	IB2 Vorfeldleuchte Unterbrechung	12
+f5750g	209	WWA-LED: Kurzschluss	12
+f5750g	210	WWA-LED: Unterbrechung	12
+f5750g	211	Regen/Licht-Sensor: Fehler oder unplausibles Signal (FLC in Fail Save Mode)	12
+f5750g	231	58VR+58IVR+58IHR+58HR: mehrdeutige Fehlerkombination	12
+f5750g	232	58VL+58IVL+58IHL+58HL: mehrdeutige Fehlerkombination	12
+f5750g	235	58K+KRB: mehrdeutige Fehlerkombination	12
+f5750g	255	unbekannter Fehlerort	12
