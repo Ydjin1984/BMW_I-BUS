@@ -119,39 +119,36 @@ pub fn show(app: &mut App, ui: &mut Ui) {
 
         // --- Двигатель -----------------------------------------------------
         widgets::card(ui, vec2(mid_w, ROW1_H), |ui| {
+            // Плотнее остальных карточек: три шкалы и три строки должны
+            // уложиться в фиксированную высоту ряда, не вылезая за границу.
+            ui.spacing_mut().interact_size.y = 22.0;
             library_header(ui, "ДВИГАТЕЛЬ");
             bar(ui, "Охлаждающая", app.car.coolant, 120.0, ACCENT, "°C");
             bar(ui, "Масло", app.car.oil, 150.0, AMBER, "°C");
             bar(ui, "Впуск", app.car.intake, 80.0, ICE, "°C");
-            // Три строки «ключ — значение» занимают 3*18 + 2*10 = 74 px.
-            // Остаток высоты отдаём распорке: карточка выше своего содержимого,
-            // и без неё весь пустой низ собирался под последней строкой.
-            let rest = ui.available_height() - 74.0 - 6.0;
-            if rest > 0.0 {
-                ui.add_space(rest);
-            }
-            ui.add_space(6.0);
-            widgets::kv(ui, "Напряжение", &format!("{:.1} В", app.car.voltage));
-            widgets::kv(ui, "На улице", &format!("{:.1} °C", app.car.outside));
-            widgets::kv(ui, "В салоне", &format!("{:.1} °C", app.car.inside));
+            // Строки «ключ — значение» прижаты к низу карточки: раньше отступ
+            // считался по магическим «74 px», и при смене стиля строки уезжали
+            // за нижний край.
+            ui.with_layout(Layout::bottom_up(Align::Min), |ui| {
+                widgets::kv(ui, "В салоне", &format!("{:.1} °C", app.car.inside));
+                widgets::kv(ui, "На улице", &format!("{:.1} °C", app.car.outside));
+                widgets::kv(ui, "Напряжение", &format!("{:.1} В", app.car.voltage));
+            });
         });
 
         // --- Поездка -------------------------------------------------------
         widgets::card(ui, vec2(right_w, ROW1_H), |ui| {
+            ui.spacing_mut().interact_size.y = 22.0;
             library_header(ui, "ПОЕЗДКА");
             big_value(ui, &format!("{:.0}", app.car.range_km), "км запаса");
             ui.add_space(6.0);
             fuel_bar(ui, app.car.fuel_l / 70.0, &format!("{:.1} л", app.car.fuel_l));
-            // Четыре строки kv занимают 4*18 + 3*10 = 102 px — их прижимаем к низу.
-            let rest = ui.available_height() - 102.0 - 10.0;
-            if rest > 0.0 {
-                ui.add_space(rest);
-            }
-            ui.add_space(10.0);
-            widgets::kv(ui, "Расход", &format!("{:.1} л/100", app.car.consumption));
-            widgets::kv(ui, "Средний", &format!("{:.1} л/100", app.car.consumption_avg));
-            widgets::kv(ui, "Пробег", &format_groups(app.car.odo));
-            widgets::kv(ui, "Поездка", &format!("{:.1} км", app.car.trip_km));
+            ui.with_layout(Layout::bottom_up(Align::Min), |ui| {
+                widgets::kv(ui, "Поездка", &format!("{:.1} км", app.car.trip_km));
+                widgets::kv(ui, "Пробег", &format_groups(app.car.odo));
+                widgets::kv(ui, "Средний", &format!("{:.1} л/100", app.car.consumption_avg));
+                widgets::kv(ui, "Расход", &format!("{:.1} л/100", app.car.consumption));
+            });
         });
     });
 

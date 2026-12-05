@@ -51,7 +51,10 @@ try {
     [void][Win32Shot]::ShowWindow($h, $SW_RESTORE)
     [void][Win32Shot]::SetWindowPos($h, $HWND_TOPMOST, 0, 0, 0, 0, ($SWP_NOMOVE -bor $SWP_NOSIZE -bor $SWP_SHOWWINDOW))
     [void][Win32Shot]::SetForegroundWindow($h)
-    Start-Sleep -Milliseconds 600
+    # Размер окна задаётся снаружи: страница «Обзора» выше окна 1360x860,
+    # и без этого в снимок не попадёт нижний ряд карточек.
+    [void][Win32Shot]::SetWindowPos($h, $HWND_TOPMOST, 0, 0, $Width, $Height, ($SWP_NOMOVE -bor $SWP_SHOWWINDOW))
+    Start-Sleep -Milliseconds 700
     # Клиентская область, без рамки и тени окна: CopyFromScreen иначе захватывает
     # пиксели рабочего стола по краям (в снимок попадали чужие окна).
     $rc = New-Object Win32Shot+RECT

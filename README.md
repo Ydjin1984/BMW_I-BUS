@@ -1,17 +1,44 @@
-# I-BUS RE — реверс-инжиниринг I-BUS App и новое кроссплатформенное приложение
+# I-BUS RE
 
-Проект из двух частей:
+<p align="center">
+  <img src="assets/logo.png" alt="I-BUS RE" width="420">
+</p>
 
-1. **Разбор** оригинального Android-приложения `I-BUS_App_2.2.1.4.apk`
-   (`com.e39.ak.e39ibus.app`) до уровня исходного кода: строки деобфусцированы,
-   классам возвращены исходные имена, восстановлен протокол шины I-Bus и
-   USB-интерфейса Resler.
-2. **Новое приложение** `I-BUS RE` на Rust: ядро протокола + нативный GUI
-   (Windows сейчас, Linux/Android — тот же код), русский язык по умолчанию.
+<p align="center">
+  <a href="https://github.com/Ydjin1984/BMW_I-BUS/actions/workflows/build.yml"><img alt="build" src="https://github.com/Ydjin1984/BMW_I-BUS/actions/workflows/build.yml/badge.svg"></a>
+  <img alt="platforms" src="https://img.shields.io/badge/Windows%20·%20Linux%20·%20Android-x64%20%2F%20arm64-3D8BFF">
+  <img alt="rust" src="https://img.shields.io/badge/Rust-1.80%2B-black?logo=rust">
+</p>
 
----
+Реверс-инжиниринг оригинального Android-приложения **I-BUS App 2.2.1.4**
+(`com.e39.ak.e39ibus.app`) до уровня исходного кода и новое кроссплатформенное
+приложение **I-BUS RE** на Rust: ядро протокола шины BMW I-Bus, USB-интерфейс
+Resler V7 и нативный интерфейс на Windows, Linux и Android.
+
+## Установка
+
+Готовые установщики лежат в [релизах](https://github.com/Ydjin1984/BMW_I-BUS/releases)
+(их собирает GitHub Actions из этого репозитория).
+
+| Платформа | Файл | Как поставить |
+|---|---|---|
+| **Windows 10/11 x64** | `I-BUS-RE-Setup-<версия>-x64.exe` | запустить мастер: ярлык в «Пуск», установка в `Program Files`, удаление через «Программы и компоненты» |
+| Windows x64 без установки | `I-BUS-RE_<версия>_windows-x64-portable.zip` | распаковать, запустить `ibus-app.exe` |
+| **Linux x64** | `I-BUS-RE_<версия>_amd64.deb` | `sudo apt install ./I-BUS-RE_<версия>_amd64.deb` — появится в меню приложений |
+| Linux x64 без установки | `I-BUS-RE_<версия>_amd64.AppImage` | `chmod +x` и запустить |
+| **Android** (магнитола, телефон, планшет) arm64 | `I-BUS-RE_<версия>_android-arm64.apk` | открыть файл на устройстве, разрешить установку из этого источника |
+
+Иконка одна и та же во всех сборках — `assets/windows/ibus-app.ico` для Windows,
+PNG в `assets/linux/` для Linux, `mipmap-*` в `assets/android/` для Android.
+При запуске сначала показывается логотип без фона (2 секунды, пропускается
+клавишей или кликом), затем открывается интерфейс.
+
+<p align="center">
+  <img src="docs/screenshots/00-splash.png" alt="Экран запуска" width="720">
+</p>
 
 ## 1. Что уже сделано
+
 | Направление | Результат |
 |---|---|
 | DEX → исходники | JADX 1.5.6, 1695 файлов; строки расшифрованы (5109 подстановок, 4884 уникальные строки) |
@@ -23,52 +50,69 @@
 | Диагностика | память ошибок, 1545 кодов в 38 таблицах (`docs/diagnostics.md`, `docs/diagnostics-codes.md`) |
 | UI/настройки | 13 экранов, 302 настройки, полнота русского 47,9 % (`docs/ui-inventory.md`) |
 | Приложение | Rust: `ibus-core` (протокол, адаптации, 1545 кодов) + `ibus-app` (GUI) + `ibus-usb` (USB-OTG) + `ibus-android` (APK), 7 экранов, демо-режим и реальная шина |
+| Установщики | Inno Setup (Windows), `.deb` + AppImage (Linux), подписанный APK (Android) — сборка в GitHub Actions |
 
 ## 2. Структура репозитория
 
 ```
-E:\i-bus\
-├─ dist\ibus-app.exe          готовое приложение (Windows x64)
-├─ rust\                      исходники нового приложения
-│  ├─ crates\ibus-core\       протокол: кадры, адреса, команды, адаптации, база кодов
-│  ├─ crates\ibus-app\        GUI (egui/eframe): экраны, тема, транспорт (COM/USB)
-│  ├─ crates\ibus-usb\        USB-OTG на Android: JNI к android.hardware.usb, CH340
-│  └─ crates\ibus-android\    точка входа APK: NativeActivity + cdylib
-├─ docs\                      отчёт по реверс-инжинирингу
-├─ sources\                   декомпилированный оригинал (читаемый, со строками)
-└─ work\                      рабочие материалы: JADX, apktool, инструменты
+├─ rust/                        новый клиент на Rust
+│  ├─ crates/ibus-core/         протокол: кадры, адреса, команды, адаптации, база кодов
+│  ├─ crates/ibus-app/          GUI (egui/eframe): экраны, тема, заставка, транспорт
+│  ├─ crates/ibus-usb/          USB-OTG на Android: JNI к android.hardware.usb, CH340
+│  └─ crates/ibus-android/      точка входа APK: NativeActivity + cdylib
+├─ assets/                      исходники иконок и готовые наборы:
+│  ├─ src/                      ico-256.png, splash-original.png (от дизайнера)
+│  ├─ windows/ibus-app.ico      иконка EXE и установщика (16…256)
+│  ├─ linux/ibus-re-*.png       иконки для .desktop / AppImage
+│  ├─ android/mipmap-*/         значки APK
+│  └─ logo.png                  логотип без фона (экран запуска)
+├─ installer/                   установщики: windows/ibus-re.iss,
+│                               linux/ibus-re.desktop + build-packages.sh
+├─ android/ibus-release.jks     ключ подписи APK (обновления ставятся поверх)
+├─ tools/make-assets.py         пересборка всех иконок и логотипа из assets/src
+├─ scripts/                     сборка под Windows/Linux/Android, снимки экрана
+├─ docs/                        отчёт по реверс-инжинирингу
+├─ sources/                     декомпилированный оригинал (читаемый, со строками)
+└─ work/                        рабочие материалы: JADX, apktool, инструменты
 ```
 
 ## 3. Как собрать
 
 ```powershell
-# Windows (x64)
-cd E:\i-bus\rust
-cargo build --release -p ibus-app
-# результат: rust\target\release\ibus-app.exe
+# Windows (x64) + установщик Inno Setup
+pwsh -File scripts\build-windows.ps1
+# результат: dist\ibus-app.exe, dist\installers\I-BUS-RE-Setup-0.1.0-x64.exe
 ```
 
 ```bash
-# Linux (на Linux-машине; тот же код, eframe/winit)
-sudo apt install libx11-dev libxkbcommon-dev libwayland-dev libgl1-mesa-dev
-cargo build --release -p ibus-app
+# Linux: .deb + AppImage (нужен dpkg-dev)
+sudo apt install libx11-dev libxkbcommon-dev libwayland-dev libgl1-mesa-dev libudev-dev dpkg-dev
+cargo build --release -p ibus-app --manifest-path rust/Cargo.toml
+cp rust/target/release/ibus-app dist/ibus-app
+bash installer/linux/build-packages.sh dist/ibus-app
 # без Linux-машины: WSL + scripts/build-linux-wsl.sh (сборка и тесты),
 # scripts/capture-linux-wsl.sh (снимок окна под Xvfb)
 ```
 
 ```bash
-# Android (APK arm64). Скрипт сам создаёт ключ подписи в dist/android.
+# Android (APK arm64). Скрипт сам собирает недостающий ключ подписи.
 pwsh -File scripts\build-android.ps1      # Windows: SDK/NDK ставит setup-android-sdk.ps1
-../scripts/build-android.sh               # Linux/macOS
+bash scripts/build-android.sh             # Linux/macOS
 adb install -r dist/android/ibus-re.apk
 ```
 
-Требования: Rust 1.80+, для Windows ничего дополнительно (WebView/GTK не нужны —
-egui рисует сам).
+Иконки и логотип пересобираются одной командой (нужны Python 3 и Pillow):
+
+```bash
+python tools/make-assets.py
+```
+
+Требования: Rust 1.80+; для Windows ничего дополнительно (WebView/GTK не нужны —
+egui рисует сам), для установщика — Inno Setup 6.
 
 ## 4. Как пользоваться
 
-1. Подключите USB-адаптер Resler (CH340, `1A86:7523`) к компьютеру.
+1. Подключите USB-адаптер Resler (CH340, `1A86:7523`) к компьютеру или магнитоле.
 2. `Настройки → Порт` — выберите COM-порт, скорость 9600, поток RTS/CTS.
 3. «Подключиться». Приложение само начнёт опрос: скорость/обороты (каждые 400 мс),
    температура ОЖ (2 с), LCM/напряжение (1 с), температура БК (3 с).
@@ -129,10 +173,9 @@ egui рисует сам).
   `docs/resler-interface.md`) и прошивка адаптера. USB-OTG на Android
   **реализован** — JNI-слой `crates/ibus-usb` (без Java-кода в APK), см.
   `docs/android.md`.
-* Linux: бинарник **собран и запущен** — Ubuntu 24.04 в WSL, ELF x86-64 10,9 МБ,
-  кадр окна снят под Xvfb (`docs/screenshots/06-linux.png`), тесты там же зелёные.
-  Android: APK **собирается** (`dist/android/ibus-re.apk`, arm64, ~3 МБ, подписан),
-  установка и обмен с живым адаптером не проверялись.
+* Linux: бинарник собран и запущен (Ubuntu в WSL, Xvfb) — см.
+  `docs/screenshots/06-linux.png`. Android: APK собирается и подписывается,
+  установка на магнитолу и обмен с живым адаптером ещё не проверялись.
 
 ## 8. Документация
 
@@ -142,6 +185,7 @@ egui рисует сам).
   одометра, сведения о ТО и что через I-Bus в принципе недоступно.
 * [`docs/build.md`](docs/build.md) — что проверено по платформам (Windows,
   Linux, Android), команды сборки, состав тестов.
+* [`docs/android.md`](docs/android.md) — APK: NDK, ключ подписи, USB-OTG.
 
 ## 9. Скриншоты
 
@@ -153,9 +197,20 @@ egui рисует сам).
 |---|---|
 | ![0-100](docs/screenshots/03-sport.png) | ![Данные](docs/screenshots/04-data.png) |
 
-![Сервис](docs/screenshots/05-service.png)
+| Сервис | Настройки |
+|---|---|
+| ![Сервис](docs/screenshots/05-service.png) | ![Настройки](docs/screenshots/07-settings.png) |
 
-Тот же бинарник под Linux (Ubuntu 24.04 в WSL, Xvfb + программный Mesa —
-`scripts/capture-linux-wsl.sh`):
+| Журнал обмена | Тот же бинарник под Linux |
+|---|---|
+| ![Журнал](docs/screenshots/08-log.png) | ![Linux](docs/screenshots/06-linux.png) |
 
-![Linux](docs/screenshots/06-linux.png)
+Снимки сделаны скриптом `scripts/screenshot.ps1` (окно поднимается поверх,
+снимается клиентская область, размер окна задаётся параметрами).
+
+## 10. Лицензия и правовая оговорка
+
+Код нового приложения — MIT. Материалы разбора (`sources/`, `work/`, оригинальный
+APK) принадлежат правообладателю I-BUS App и выложены исключительно как результаты
+исследования для совместимости; для коммерческого использования требуется
+разрешение правообладателя.

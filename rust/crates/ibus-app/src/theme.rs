@@ -120,7 +120,14 @@ pub fn install(ctx: &egui::Context) {
     fonts.families.insert(FontFamily::Name("cond".into()), cond);
 
     ctx.set_fonts(fonts);
-    ctx.set_style(style());
+    // Тему фиксируем сами: иначе egui-winit подхватывает светлую тему системы
+    // и поля ввода (TextEdit берёт цвет из visuals.extreme_bg_color) становятся
+    // белыми на тёмном интерфейсе.
+    ctx.options_mut(|o| o.theme_preference = egui::ThemePreference::Dark);
+    ctx.set_theme(egui::Theme::Dark);
+    let s = style();
+    ctx.set_style_of(egui::Theme::Dark, s.clone());
+    ctx.set_style_of(egui::Theme::Light, s);
 }
 
 pub fn style() -> egui::Style {
