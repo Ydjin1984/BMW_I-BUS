@@ -24,10 +24,9 @@ winit = { version = "0.30", features = ["android-native-activity"] }
 apk_name = "ibus-re"
 package = "com.ibus.re"
 build_targets = ["aarch64-linux-android"]
-version_code = 1
-version_name = "0.1.0"
 # Значки всех плотностей: папка в формате Android res/
-resources = "../../assets/android"
+# Путь считается от каталога крейта: rust/crates/ibus-android → корень репозитория
+resources = "../../../assets/android"
 
 [package.metadata.android.sdk]
 min_sdk_version = 26
